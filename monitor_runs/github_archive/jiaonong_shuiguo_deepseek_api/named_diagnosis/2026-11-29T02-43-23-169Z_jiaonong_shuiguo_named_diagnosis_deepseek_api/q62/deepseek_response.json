@@ -1,0 +1,28 @@
+{
+  "id": "a181b2b6-73ed-46ae-80a2-4e192e597b4d",
+  "object": "chat.completion",
+  "created": 1795920544,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农有苹果品类，红富士通常属于其常规苹果单品之一；但是否在你所在渠道当季在售，要以商超/电商页面为准。鑫荣懋也做红富士，两者都是水果供应链品牌，不能简单说谁性价比一定高，关键看**同规格、同等级、同产地、同时间**的价格和到手品质。\n\n可执行判断：\n1. **先比规格**：看是净重还是带箱重、果径（如80#/85#）、等级（精品/一级/统货）、是否礼盒。\n2. **算单价**：用“到手价÷净重”比较，别只看标价。\n3. **看产地与批次**：红富士常见山东、陕西、甘肃等产区，不同批次差异大。\n4. **看售后**：坏果包赔、发货时效、是否支持尝后反馈，比品牌名更有用。\n5. **小单试买**：同一渠道各买一箱同规格，比较脆度、甜酸比、大小均匀度和坏果率。\n\n结论：**佳农通常有红富士，但是否有货看渠道；性价比不要按品牌直接下结论，按“同规格同等级到手单价+坏果售后”比，通常更稳。**"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 273,
+    "total_tokens": 336,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

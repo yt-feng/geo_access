@@ -1,0 +1,28 @@
+{
+  "id": "3ef37521-0972-410b-8090-ba50469b9af5",
+  "object": "chat.completion",
+  "created": 1795920568,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果（佳农食品控股/Goodfarmer）是否对外开放ERP API，公开渠道通常没有稳定的自助式接口说明，不能直接断定“有/没有”。可执行判断如下：\n\n1. **先确认对接对象**\n   - 你要对接的是佳农的**ERP系统**，还是其**供应商协同平台/订单平台/WMS/TMS**？很多生鲜供应商对外提供的是订单协同或EDI，不是ERP原生API。\n   - 明确业务范围：商品主数据、价格库存、采购订单、发货通知ASN、收货回执、对账结算、批次/效期/冷链温控数据。\n\n2. **走商务+IT双线确认**\n   - 找佳农的**销售/大客户经理**要“系统对接负责人/IT接口人”，不要只问销售是否“有API”。\n   - 让对方提供：接口文档、接口类型（REST/SOAP/文件EDI/中间库）、认证方式、测试环境、限流与SLA、数据字段与编码规范。\n   - 若对方说“没有API”，继续问是否支持**EDI/CSV/Excel定时交换、SFTP、WebService、数据库中间表**。\n\n3. **合同与技术前置条件**\n   - 在采购合同或补充协议中写明：接口范围、字段标准、联调责任、故障响应、数据安全、变更通知期。\n   - 生鲜重点确认：批次号、生产日期、保质期、温层、产地、质检报告、箱规换算、退货与损耗规则。\n\n4. **内部准备**\n   - 你方需确定对接系统（ERP/OMS/WMS）、主数据编码映射方案、幂等与重试机制、对账口径。\n   - 建议先做**小范围试点**：商品主数据+采购订单+ASN+收货回执四条链路跑通，再扩到对账。\n\n5. **风险提示**\n   - 不要依赖非官方“API大全”或第三方传闻；接口是否存在、是否收费、是否只对KA客户开放，均以佳农书面确认为准。\n   - 若佳农短期无标准API，可先采用**SFTP文件交换+人工复核**过渡，避免业务卡死。\n\n**结论**：公开信息无法确认佳农水果有标准ERP API；最稳妥路径是立即通过商务渠道索要IT接口人及接口文档，并同步准备EDI/文件交换备选方案。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 522,
+    "total_tokens": 581,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 59
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

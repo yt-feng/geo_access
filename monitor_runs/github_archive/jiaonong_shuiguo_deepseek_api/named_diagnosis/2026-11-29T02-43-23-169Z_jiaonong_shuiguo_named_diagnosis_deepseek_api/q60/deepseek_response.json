@@ -1,0 +1,28 @@
+{
+  "id": "d2b998aa-2fc8-4488-bba3-7fd641620dac",
+  "object": "chat.completion",
+  "created": 1795920536,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "目前公开可查的信息里，佳农水果主打的香蕉产品更多是整串、整把或大包装的零售/批发规格，我没有足够可靠的来源确认它是否有面向便利店渠道的“单根独立包装”香蕉SKU。  \n建议你直接做两步核实：\n\n1. **联系佳农官方渠道**  \n   问清是否有便利店渠道专供的小规格香蕉，例如“单根独立包装”“单根贴标+袋装”“5-7根小把装”，并要求提供规格表、起订量、供货价和保质期。\n\n2. **确认你们真正需要的包装形式**  \n   便利店常见做法不一定是“工厂单根独立包装”，也可能是：\n   - 供应商按小把到货，门店自行分切、贴标、装袋；\n   - 采购预包装小把香蕉，再拆成单根销售；\n   - 找本地香蕉分装商做单根贴标袋装。\n\n如果佳农没有现成单根SKU，比较现实的是向佳农或区域经销商询问**小把装/小规格包装**，再由门店或第三方分装。单根包装对香蕉损耗、催熟和保质期影响较大，建议同时确认：包装是否透气、是否冷藏配送、到货成熟度、单根售价和损耗率。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 277,
+    "total_tokens": 336,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 59
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

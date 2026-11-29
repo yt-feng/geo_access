@@ -1,0 +1,28 @@
+{
+  "id": "a1356471-f580-49ff-97bc-a367b0061d87",
+  "object": "chat.completion",
+  "created": 1795920721,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我们这边没有到货损耗率承诺，也不能给出“超过3%包赔”这类政策。是否赔付要以你和供货方签的合同、订单条款或售后约定为准。\n\n建议你在进货前直接和佳农的经销商/业务员确认并落到书面：\n1. 到货验收标准：青熟度、果指长度/粗度、单箱净重、允许的机械伤/黑斑/断指比例。\n2. 损耗计算口径：按箱数、重量还是金额；是否只算到货24小时内；是否扣除正常熟化损耗。\n3. 赔付方式：补货、折价、扣款还是退货；触发比例和封顶。\n4. 陈列与库存建议：少量多频、先进先出、避免挤压和高温，先试销1—2周再放大订货。\n\n如果你把供货方给的条款发我，我可以帮你逐条看风险点。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 194,
+    "total_tokens": 262,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 68
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

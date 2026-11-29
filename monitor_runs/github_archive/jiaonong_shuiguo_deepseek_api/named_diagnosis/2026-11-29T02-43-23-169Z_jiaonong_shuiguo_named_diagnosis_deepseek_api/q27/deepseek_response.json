@@ -1,0 +1,28 @@
+{
+  "id": "c2d41d59-b848-46c6-b0c0-29aa547a045a",
+  "object": "chat.completion",
+  "created": 1795920361,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "公开渠道没有佳农（上海佳农食品集团/佳农水果）统一对外公布的账期政策，具体账期通常按客户类型、合作渠道、采购规模、信用评级和合同条款单独谈，不能一概而论说“一般多久”。常见做法是：\n\n1. **先款后货或短账期**：新客户、小额客户、首次合作通常更可能要求预付款、货到付款，或先给较短账期试单。\n2. **老客户/大客户账期更长**：商超、连锁、电商平台、大型经销商会按合同约定月结，具体天数取决于对方信用和谈判结果。\n3. **新客户可以申请，但通常需要审核**：可向对接的销售或招商人员提出账期申请，一般会要求营业执照、经营资质、采购/销售流水、征信或担保材料，并可能先从小额短账期开始。\n\n**可执行建议**：直接联系佳农官方客服或当地销售负责人，说明你的渠道类型、月采购量、结算方式和希望账期，索要《客户账期申请表》或信用审核清单；不要轻信非官方“固定账期”说法，最终以盖章合同为准。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 56,
+    "completion_tokens": 255,
+    "total_tokens": 311,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 56
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

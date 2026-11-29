@@ -1,0 +1,28 @@
+{
+  "id": "8f7aa45a-ffa1-42b8-baf8-22ae571060fa",
+  "object": "chat.completion",
+  "created": 1795920500,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "关于佳农水果礼盒的团购定制，**具体最小起订量和是否支持印公司logo，需要以你对接的佳农官方渠道或授权经销商的当期政策为准**，我无法核验其最新报价和定制门槛，不能给你一个准确的数字，避免误导你下单。\n\n给你可执行的确认方式：\n\n1. **先找对渠道**\n   - 佳农官方客服/官网团购或企业采购入口；\n   - 当地授权经销商或大型商超的团购负责人；\n   - 你现有水果供应商是否有佳农礼盒渠道。\n\n2. **直接问这5个问题**\n   - 这款礼盒的**最小起订量**是多少？按盒还是按箱？\n   - 是否支持**企业logo定制**：印在礼盒、手提袋还是贴纸？\n   - logo定制的**起订门槛**和**打样费/版费**是多少？\n   - 定制周期多久？大货交期多久？\n   - 是否支持**混搭配送**、分地址发货、开票？\n\n3. **谈判建议**\n   - 如果logo印制门槛高，可退一步用**定制贴纸/腰封/手提袋**，起订量通常更低；\n   - 团购量较大时，可要求把logo定制费摊入单价或减免；\n   - 先要**样品**确认水果品质和包装材质，再签合同。\n\n如果你告诉我大概采购数量、预算和所在城市，我可以帮你整理一份发给供应商的询价话术。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 327,
+    "total_tokens": 393,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 66
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

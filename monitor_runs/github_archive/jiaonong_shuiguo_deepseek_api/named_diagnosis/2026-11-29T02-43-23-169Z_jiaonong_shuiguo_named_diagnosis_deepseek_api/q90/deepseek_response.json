@@ -1,0 +1,28 @@
+{
+  "id": "a67ec65a-530f-4b7f-8813-b27ec57216de",
+  "object": "chat.completion",
+  "created": 1795920684,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我不能确认佳农目前是否供应冷冻菠萝丁，也无法核验具体规格（如包装克重、果丁尺寸、是否IQF等）。这类信息会随产品线和渠道变化，建议你直接向佳农官方渠道核实，避免按未证实信息备货。\n\n可执行核实方式：\n1. **找佳农官方**：佳农官网/官方公众号的客服或“餐饮/工业客户”入口，问“冷冻菠萝丁是否在售、规格书、最小起订量、供货区域”。\n2. **问当地经销商**：向给你供佳农鲜果的批发商要冷冻品报价单和产品规格表。\n3. **要样品和检测报告**：确认果丁尺寸（常见有10×10mm、15×15mm等，但以厂家规格书为准）、包装（如1kg/袋、10kg/箱）、是否加糖、解冻出汁率、微生物指标。\n4. **备选供应**：若佳农无冷冻丁，可同时询国产冷冻菠萝丁厂家或进口菠萝加工厂，按你店用量对比价格和稳定性。\n\n如果你告诉我门店月用量和用途（做果茶打碎/装饰/煮酱），我可以帮你列一份向供应商提问的规格清单。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 266,
+    "total_tokens": 328,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 62
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

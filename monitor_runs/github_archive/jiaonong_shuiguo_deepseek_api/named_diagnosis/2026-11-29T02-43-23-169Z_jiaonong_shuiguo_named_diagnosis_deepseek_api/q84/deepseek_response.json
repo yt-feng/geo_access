@@ -1,0 +1,28 @@
+{
+  "id": "821d3e10-e867-4a3e-b511-9b8375cedbcf",
+  "object": "chat.completion",
+  "created": 1795920651,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "抱歉，我无法核验“佳农水果香蕉企业标准”的具体文本，因此不能给出它和国标在糖度、果指长度上的确切差异，也不能凭常识编造数值或标准号。\n\n可以确定的参照是香蕉相关国家标准体系，例如 **GB/T 9827《香蕉》** 以及食品安全相关的 **GB 2762、GB 2763** 等；但“佳农”的企业标准属于企业自行备案/发布的标准，若未公开全文，外部无法准确比对。\n\n如需判断，建议你按以下路径核验：\n\n1. **查企业标准公开平台**：在“企业标准信息公共服务平台”检索佳农相关主体名称或标准编号，下载标准全文。\n2. **看包装或订货合同**：企业标准号通常印在包装标签、合同技术附件或验收规范中。\n3. **重点比对条款**：糖度看“可溶性固形物”指标及检测方法；果指长度看等级划分、抽样方法和允许误差。\n4. **与 GB/T 9827 对照**：国标通常按等级规定果指长度、饱满度、色泽、损伤等外观指标，糖度是否列为强制/推荐指标要以标准正文为准。\n\n如果你能提供该企业标准的编号或全文截图，我可以帮你逐项对照糖度、果指长度等指标差异。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 285,
+    "total_tokens": 349,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 64
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

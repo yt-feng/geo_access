@@ -1,0 +1,28 @@
+{
+  "id": "05918736-6418-4ba1-a5ca-26102552f7ac",
+  "object": "chat.completion",
+  "created": 1795920611,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "可以定制的方向通常分两类：**礼盒外包装/腰封/手提袋印logo**，以及**礼盒内增加企业卡片/贴纸**。佳农这类品牌水果礼盒是否能做“品牌原盒定制”，要看具体单品和渠道政策，很多情况下是**在佳农标准礼盒外做定制腰封、手提袋或外箱**，而不是直接改佳农原包装。  \n起订量没有统一标准，常见按**箱/盒**起订，团购定制通常要几百盒以上才划算；印刷类（腰封、手提袋、外箱）一般有单独起订量，可能低于礼盒数量但单价更高。建议你直接向供应商确认这4项：  \n1. 可定制的是外箱、腰封、手提袋还是原礼盒；  \n2. 定制logo的最小起订量和打样费；  \n3. 礼盒单品规格、净重、果径和混装搭配；  \n4. 交付周期、破损赔付和是否支持分地址配送。  \n如果你告诉我大概采购数量、预算区间、配送城市和想要的水果品类，我可以帮你把询价话术和起订量判断标准整理出来。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 257,
+    "total_tokens": 322,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 65
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

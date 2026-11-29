@@ -1,0 +1,28 @@
+{
+  "id": "734cb12a-1724-441c-8c15-fc64ec8729d8",
+  "object": "chat.completion",
+  "created": 1795920512,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果的配送不是单一模式：干线运输以自有/合作冷链车队和第三方冷链物流为主，城市配送和电商小包装订单会用到快递（包括三通一达、顺丰、京东物流等），具体取决于渠道和区域。\n\n冷链覆盖率方面，我没有可核验的官方统一数字，不能给准确百分比。可以判断的是：佳农以香蕉、菠萝、牛油果等品类的冷链和温控能力为卖点，干线及仓储环节冷链覆盖较高；但“最后一公里”到消费者手中的冷链覆盖会因城市、订单类型和承运商而差异明显，电商零售订单不一定全程冷链。若需准确数据，建议查佳农官网/年报/社会责任报告，或直接向其客服确认特定品类和区域的冷链方案。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 163,
+    "total_tokens": 221,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 58
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}
