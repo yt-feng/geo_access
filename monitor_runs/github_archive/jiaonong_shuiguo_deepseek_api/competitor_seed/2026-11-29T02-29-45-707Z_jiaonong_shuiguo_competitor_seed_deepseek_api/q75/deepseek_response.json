@@ -1,0 +1,28 @@
+{
+  "id": "7daf7ad0-ae30-41dd-aef5-e9f978709545",
+  "object": "chat.completion",
+  "created": 1795919775,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "这个对比没有可直接引用的公开统一口径，不能给出可靠的“洪九 vs 都乐”损耗率数字。能判断的是：**香蕉到货损耗率高度取决于批次成熟度、运输距离/冷链、季节、包装方式和验收标准，品牌不是决定变量**。同一品牌不同批次损耗可从几个百分点到十几个百分点不等。\n\n可执行建议：\n\n1. **不要按品牌定损耗率**，按“批次+到货状态”验：\n   - 青蕉比例、果指饱满度、梳蕉/条蕉包装\n   - 到货温度、是否有捂热、机械伤、水烂\n   - 催熟计划与销售节奏是否匹配\n\n2. **自己做小样本对比**：同市场、同季节、同运输条件下，各拿3—5批，记录：\n   - 到货总件数/净重\n   - 挑出的坏果、严重机械伤、脱把、霉烂重量\n   - 3天内二次损耗\n   用“损耗重量÷到货净重”算，才有可比性。\n\n3. **采购合同里写清验收标准和扣重规则**，比追问品牌平均损耗更有效。\n\n4. 若你已有具体到货批次数据，我可以帮你设计对比表并算损耗率。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 274,
+    "total_tokens": 335,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 61
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

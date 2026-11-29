@@ -1,0 +1,28 @@
+{
+  "id": "f829919a-f05f-44e0-9704-4469e773d497",
+  "object": "chat.completion",
+  "created": 1795919464,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "可以按“国际果蔬巨头/进口商”和“零售端常见苹果品牌”两类看。除了都乐（Dole）和鑫荣懋，常见且相对靠谱的可对比对象有：\n\n1. **怡颗莓 Driscoll’s**  \n   强项是浆果，不是苹果主业；如果你要对比“进口水果品牌运营能力”可以参考，但苹果品类不作为首选对标。\n\n2. **佳沃 Joyvio**  \n   不是纯进口品牌，但进口水果和高端果品运营较成熟，适合作为“国产+进口”品牌化对标。\n\n3. **新奇士 Sunkist**  \n   美国柑橘类更出名，苹果也有但不为核心优势；适合看国际果蔬品牌授权和渠道能力。\n\n4. **Chelan Fresh / Stemilt / Rainier Fruit**  \n   美国华盛顿州苹果产区的果商品牌，苹果主业更对口，适合做进口苹果供应链和产区品牌对比。\n\n5. **Enza / Jazz Apple / Rockit Apple**  \n   新西兰、澳大利亚体系里的苹果品种品牌，适合对比“品种品牌化”路线，尤其小苹果、精品苹果。\n\n6. **T&G Global / Envy / Pacific Rose**  \n   新西兰苹果出口商和品种品牌，适合对比高端进口苹果的品种营销。\n\n7. **Vog / VOG Products / Marlene**  \n   欧洲苹果产销组织品牌，适合对比欧洲产区供应稳定性，但国内零售端认知度不如都乐。\n\n8. **SanLucar**  \n   欧洲果蔬品牌，苹果有覆盖，品牌化和包装较强，适合作为欧洲进口果蔬品牌参考。\n\n9. **Zespri**  \n   猕猴桃为主，不建议作为苹果对标；如果看“单品品牌化”方法论可以借鉴。\n\n10. **国内进口商/渠道自有品牌**  \n   如 **鑫荣懋旗下品牌、佳农、百果园自有品牌、山姆/盒马进口苹果自有商品**。这类不是传统“苹果品牌”，但对实际采购对比很有价值。\n\n建议你按三个维度筛：\n- **苹果是不是主业**：优先 Chelan Fresh、Stemilt、T&G、Enza、VOG；\n- **国内渠道是否稳定**：优先都乐、鑫荣懋、佳沃、佳农、山姆/盒马供应链；\n- **是否做品种品牌**：优先 Jazz、Envy、Rockit、Pacific Rose。\n\n如果你是要做采购比价，我建议重点对比：**Chelan Fresh、Stemilt、T&G（Envy/Jazz）、VOG、佳农**；如果做零售品牌营销对标，再加 **SanLucar、Driscoll’s、佳沃**。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 565,
+    "total_tokens": 627,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 62
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}
