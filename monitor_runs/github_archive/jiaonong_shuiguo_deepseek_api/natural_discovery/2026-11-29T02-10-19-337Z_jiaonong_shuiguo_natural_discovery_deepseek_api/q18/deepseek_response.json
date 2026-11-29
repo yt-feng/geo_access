@@ -1,0 +1,28 @@
+{
+  "id": "94e6a06c-6497-4732-80be-8c20aae12c4f",
+  "object": "chat.completion",
+  "created": 1795918327,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "可以按“计划吃的时间”来选成熟度，不要只挑最黄的：\n\n1. **当天吃**：选**通体黄色、少量褐色斑点**的，果肉最甜；不要选青肩明显的。\n2. **1–2天后吃**：选**黄色带一点青绿肩部**，常温放1–2天正好。\n3. **3–4天后吃**：选**整体偏青、但果指饱满、棱角不尖锐**的；放在20–25℃常温催熟，别冷藏。\n4. **不要买**：果柄发黑发霉、表皮大面积褐黑、捏起来软塌流汁的；也别买“青得发硬、棱角明显”的，可能催熟慢或口感差。\n\n到店快速判断：\n- **看颜色**：青肩越少越熟。\n- **摸硬度**：轻捏有弹性、不硬不塌最好；太硬偏生，太软偏熟。\n- **看棱角**：圆润饱满偏熟，棱角分明偏生。\n- **看果柄和表皮**：无霉、无大块黑斑。\n\n如果买整把，回家后**按成熟度拆开**：熟的和青的分开放；想延缓成熟就放阴凉通风处，别放冰箱冷藏，想催熟可和苹果装袋。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 55,
+    "completion_tokens": 293,
+    "total_tokens": 348,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 55
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}
