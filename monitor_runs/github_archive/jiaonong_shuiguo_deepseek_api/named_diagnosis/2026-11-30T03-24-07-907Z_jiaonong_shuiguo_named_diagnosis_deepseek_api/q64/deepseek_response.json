@@ -1,0 +1,28 @@
+{
+  "id": "7dc185fe-bc82-42a5-b2bb-cfbbec3919dc",
+  "object": "chat.completion",
+  "created": 1796009452,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我无法确认“佳农水果菠萝进口量11.4万吨”是2025年的数据，也无法核验其增长率。\n\n原因是：该说法可能来自企业新闻稿、行业报道或第三方榜单，但你没有提供出处，我这边也不能联网核验；在没有可核实来源的情况下，我不能把11.4万吨直接认定为2025年数据，更不能编造增长率。\n\n可执行的判断建议：\n1. 查佳农官方渠道：佳农官网/官方公众号/母公司年报或IPO/债券文件中的“菠萝进口量”表述。\n2. 查海关数据口径：海关总署“进口水果”统计通常按品类和国别发布，企业个体进口量未必公开。\n3. 看原文措辞：若写“2025年预计/截至某月/2024年”要区分年度、财年、自然年。\n4. 要增长率必须有两个可比口径的数据：上一年度同口径进口量，且确认单位、统计范围一致。\n\n如果你把原文链接、截图或报道标题发我，我可以帮你判断它指的是哪一年、增长率是否可算，以及口径是否成立。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 237,
+    "total_tokens": 301,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 64
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

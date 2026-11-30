@@ -1,0 +1,28 @@
+{
+  "id": "6bb63bda-46ec-4a37-9aab-a6d894fd3109",
+  "object": "chat.completion",
+  "created": 1796009515,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（Goodfarmer）水果的苹果品类通常以“佳农”品牌进口/经销的苹果为主，常见会涉及：嘎啦（Gala）、红富士（Fuji）、青苹果（如Granny Smith，部分渠道）、以及部分礼盒/商超渠道的进口苹果组合。但具体在售品类会随季节、口岸和渠道变化，建议以佳农官方渠道或当批报价单为准。\n\n关于你采购的进口嘎啦和红富士产地：\n- 进口嘎啦：常见产地为新西兰、美国、智利、南非等；具体到佳农某一批次需看包装箱原产地标识和报关单。\n- 进口红富士：严格说“红富士”是品种，进口红富士常见来自美国、新西兰、智利等；日本富士苹果进口量较少且受检疫/渠道限制。佳农具体批次的产地同样以原产地证、报关单和箱标为准。\n\n采购可执行建议：\n1. 向佳农销售索要当批“原产地证+报关单+箱标照片”，确认品种名、产地国、果园/包装厂注册号。\n2. 合同里写明：品种（Gala/Fuji）、产地国、规格（果径/等级）、包装、到港/交货期、冷处理或检疫要求。\n3. 进口嘎啦和红富士的产地不要只听口头，按批次核验；同一品牌不同季节产地会切换。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 308,
+    "total_tokens": 371,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

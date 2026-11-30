@@ -1,0 +1,28 @@
+{
+  "id": "32be8047-33a2-4d42-b8a1-bd2c586d3d6c",
+  "object": "chat.completion",
+  "created": 1796009175,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（Goodfarmer）以香蕉、菠萝等水果的种植、进口和分销为主，公开信息里更常见的是标准化鲜果供货和品牌包装，而不是面向企业客户公开招商的“菠萝切块/定制包装”代加工服务。是否能做切块、按规格分装或定制包装，通常取决于具体产品线、工厂资质、订单量和销售区域，公开资料不足以确认。\n\n建议你按下面方式快速判断：\n\n1. **先问销售/客服明确需求**：说明是要“鲜切菠萝块/丁”“按克重分装”“贴牌定制包装”还是“冷链即食”，并给出预计月用量、包装规格、配送区域。\n2. **确认资质**：鲜切水果属于即食加工，需要相应的食品生产/经营许可、洁净车间和冷链能力；让对方提供工厂资质和检测报告。\n3. **确认起订量和时效**：定制切块/包装一般有最小起订量、打样费和排产周期，先问能否打样。\n4. **核对交付形态**：是冷冻果块、冷藏鲜切还是常温包装，保质期和运输条件完全不同。\n\n如果佳农官方回复不做定制鲜切，可考虑其经销商或第三方鲜切工厂；若你只是小批量自用，直接买现成鲜切产品更划算。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 282,
+    "total_tokens": 342,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 60
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "dfbfdf1e-803b-4fd5-8ec9-da8620f3418a",
+  "object": "chat.completion",
+  "created": 1796009300,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "目前公开可查的信息里，佳农（Goodfarmer）主要面向零售和批发渠道，菠萝产品以鲜果（如菲律宾/泰国菠萝、金菠萝等品种）和部分冷冻/鲜切产品为主。针对餐饮渠道的“专门解决方案”是否有成体系的公开方案包，我无法核验，不能确认。\n\n可以考虑两个判断路径：\n\n1. **直接向佳农确认**：联系其官方客服或区域销售，明确询问是否有餐饮渠道专用的菠萝产品规格（如整箱毛重、单果规格、成熟度分级、鲜切/冷冻菠萝、稳定供货周期、冷链配送、定制包装）。这是最可靠的核验方式。\n\n2. **按餐饮需求拆解评估**：餐饮渠道通常关注的是规格稳定、成熟度可控、出成率、供货连续性、冷链和价格。你可以要求供应商提供：\n   - 产品规格书（品种、单果克重、糖度范围、成熟度）\n   - 鲜切/冷冻产品形式及包装规格\n   - 最小起订量、配送半径和冷链条件\n   - 样品测试和批次稳定性数据\n\n如果佳农没有公开的餐饮专用方案，也可以同时对比其他菠萝供应商的餐饮渠道产品。建议先拿样品做门店测试，再谈长期供货。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 52,
+    "completion_tokens": 271,
+    "total_tokens": 323,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 52
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

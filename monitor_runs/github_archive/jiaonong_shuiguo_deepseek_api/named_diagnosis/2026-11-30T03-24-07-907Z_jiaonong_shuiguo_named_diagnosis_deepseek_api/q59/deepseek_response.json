@@ -1,0 +1,28 @@
+{
+  "id": "6e3d7b42-e435-43f2-a1b1-0b240640c34d",
+  "object": "chat.completion",
+  "created": 1796009423,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "香蕉的“佳农企业标准”属于**企业标准（企标）**，不是国家标准（国标）。  \n佳农作为品牌/企业，可以制定并执行自己的企业标准；其香蕉产品通常还会同时符合国家相关食品安全标准（如污染物、农药残留等强制性国标要求），但“佳农香蕉企业标准”本身是企标。\n\n至于“比普通香蕉贵多少”，**没有统一固定答案**，因为价格受品种、规格、产地、季节、渠道（商超/电商/批发）、促销影响很大。实际判断建议：\n\n1. **看同渠道同规格对比**：在同一超市/平台，比较佳农香蕉与普通散装香蕉的“每500g单价”。  \n2. **常见溢价范围**：品牌香蕉通常比普通散装香蕉贵约 **20%—50%**，促销时可能接近持平；精品商超或进口/特定品种可能更高。  \n3. **不要用批发价对比零售价**：否则会误判溢价。\n\n如果你告诉我具体城市、渠道和看到的两个价格，我可以帮你算实际贵多少、是否值得买。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 236,
+    "total_tokens": 297,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 61
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}
