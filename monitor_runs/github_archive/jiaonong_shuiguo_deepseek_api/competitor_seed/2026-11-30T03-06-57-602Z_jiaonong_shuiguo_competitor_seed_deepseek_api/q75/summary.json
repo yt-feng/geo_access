@@ -1,0 +1,50 @@
+{
+  "questionId": "q75",
+  "prompt": "批发市场拿货，洪九果品和都乐香蕉的到货损耗率对比？",
+  "createdAt": "2026-11-30T03:16:23.433Z",
+  "summary": [
+    {
+      "questionId": "q75",
+      "prompt_index": 75,
+      "promptIndex": 75,
+      "promptHash": "a18570b57912",
+      "platform": "deepseek",
+      "interface": "api",
+      "status": "ok",
+      "prompt": "批发市场拿货，洪九果品和都乐香蕉的到货损耗率对比？",
+      "model": "deepseek-flash",
+      "finish_reason": "stop",
+      "finishReason": "stop",
+      "textLength": 669,
+      "text_length": 669,
+      "sourceCount": 0,
+      "source_count": 0,
+      "referenceItemCount": 0,
+      "referenceLinkCount": 0,
+      "usage": {
+        "prompt_tokens": 61,
+        "completion_tokens": 457,
+        "total_tokens": 518,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 61
+      },
+      "prompt_tokens": 61,
+      "completion_tokens": 457,
+      "total_tokens": 518,
+      "latencyMs": 4653,
+      "latency_ms": 4653,
+      "createdAt": "2026-11-30T03:16:23.433Z",
+      "url": "https://api.deepseek.com/chat/completions",
+      "files": {
+        "prompt": "q75/prompt.txt",
+        "answer": "q75/deepseek.txt",
+        "response": "q75/deepseek_response.json",
+        "sources": "q75/deepseek_sources.json",
+        "references": "q75/deepseek_references.json"
+      }
+    }
+  ]
+}

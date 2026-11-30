@@ -1,0 +1,28 @@
+{
+  "id": "a4a0e169-f8e9-4b29-8888-85057dab4edd",
+  "object": "chat.completion",
+  "created": 1796008442,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "直接说结论：**这两家都不是为“夫妻店小批量进货”设计的渠道，常规拿不到稳定的真正小批量供货。** 洪九果品主要做批发市场/商超/电商大客户，都乐走商超、餐饮和经销商体系，起订量通常按件/托盘/整车走。夫妻店想拿货，现实路径是：\n\n1. **本地一级批发市场**：找有洪九或都乐货的档口，按件拿，这是最可行的小批量方式。\n2. **区域经销商/二级批发**：都乐一般有区域经销，问本地经销商能否按件混批；洪九可问当地分公司或批发档口。\n3. **B2B平台**：美菜、快驴、菜划算等看本地仓是否有都乐/洪九SKU，按件起送。\n4. **社区团购/联采**：几家夫妻店联合凑量，向经销商谈按件价。\n\n判断标准：**能按“件”拿、有冷链、有售后，就算小批量可行；要求打款压货、按托盘起订的，不适合夫妻店。** 别直接找品牌总部谈“几箱供货”，大概率被转给经销商或被拒。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 267,
+    "total_tokens": 326,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 59
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}
