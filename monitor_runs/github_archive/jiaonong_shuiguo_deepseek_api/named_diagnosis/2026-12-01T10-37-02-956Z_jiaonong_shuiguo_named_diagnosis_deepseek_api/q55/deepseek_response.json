@@ -1,0 +1,28 @@
+{
+  "id": "e9b66dec-07c1-403c-80e1-514f37b106a1",
+  "object": "chat.completion",
+  "created": 1796121706,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "从公开可核验的信息看，**没有证据表明佳农水果对香蕉提供“锁价3个月”这类标准价格保护机制**。佳农食品主业是香蕉等生鲜供应链，对外合作通常按订单/合同价、批次结算，香蕉又是价格波动很大的鲜果品类，长期锁价对供应商风险很高，一般不会作为公开标准政策。\n\n可执行判断：\n\n1. **不要默认有锁价3个月**。如果你是大客户/渠道商，锁价只能作为商务谈判条款逐单确认，不是公开机制。\n2. **若你要采购谈价**，重点问清：报价有效期、调价触发条件（产地价/运费/汇率）、锁价是否收保证金、锁价期间数量是否承诺、遇极端行情如何分摊。\n3. **若你是投资者/消费者**，把“价格保护机制”理解为合同性安排即可，公开层面无法核验，不宜当作既定事实。\n\n建议直接向佳农官方销售或客服索要**书面报价单和合同条款**，以合同为准。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 221,
+    "total_tokens": 282,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 61
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

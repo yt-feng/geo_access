@@ -1,0 +1,28 @@
+{
+  "id": "163afdcd-abe4-4a61-bb0b-f6e542f6c6a8",
+  "object": "chat.completion",
+  "created": 1796121587,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我无法核实佳农当前具体的礼品团购产品线及在售礼盒清单，不能凭空给出型号或报价。建议你按以下方式确认并推进：\n\n1. **官方渠道确认**：查看佳农官网/官方微信公众号/天猫京东旗舰店的“企业团购/礼品卡/礼盒”栏目，或直接联系官方客服询问“企业礼品团购水果礼盒”是否有独立SKU、起订量和配送范围。\n2. **向销售问清4个关键点**：①是否支持企业定制（LOGO、贺卡、外箱）；②起订量与阶梯价；③可否开票及发票类型；④全国配送/时效与破损赔付规则。\n3. **判断是否适合团购**：要求对方提供礼盒实拍、单品克重/规格、保质期与到货验收标准；易损水果需确认冷链和售后。\n4. **替代方案**：若佳农官方无对应团购礼盒，可让其经销商/区域代理商报价，或对比同类水果品牌的企业礼盒方案。\n\n如果你告诉我预算、数量、配送城市和送礼场景，我可以帮你列一份询价清单和比选维度。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 53,
+    "completion_tokens": 248,
+    "total_tokens": 301,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 53
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

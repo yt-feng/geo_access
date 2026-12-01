@@ -1,0 +1,28 @@
+{
+  "id": "5e4be2f7-e9a6-44fd-8180-43c2dc0409ac",
+  "object": "chat.completion",
+  "created": 1796121611,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我没有可核验的“佳农香蕉”与当地市场均价的实时对比数据，因此不能直接判断它一定偏高或偏低。可执行判断方法如下：\n\n1. **同规格比价**：确认佳农香蕉的品种、单根/整把重量、等级、是否进口/催熟、包装方式；只和**同规格**市场均价比。\n2. **同渠道比价**：超市精品区、生鲜电商、水果店、批发市场的均价差异很大。佳农多为品牌化、标准化包装，通常对标**商超/生鲜电商**，不宜直接对标农贸市场散装价。\n3. **算单价**：用“总价 ÷ 净重（斤或公斤）”比较，不要只看整把标价。\n4. **看促销**：佳农常做整把促销或会员价，促销时可能低于周边商超均价，非促销时品牌溢价更明显。\n\n一般经验上，佳农作为品牌香蕉，在**同渠道、同规格**下往往不低于普通散装市场均价；是否“更高”要看具体门店和促销。最稳妥的是记录你所在城市2—3家超市/平台同规格单价后再判断。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 54,
+    "completion_tokens": 255,
+    "total_tokens": 309,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 54
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

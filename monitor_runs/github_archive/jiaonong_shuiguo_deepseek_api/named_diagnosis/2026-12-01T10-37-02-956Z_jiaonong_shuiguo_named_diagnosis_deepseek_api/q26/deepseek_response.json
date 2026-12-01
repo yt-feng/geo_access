@@ -1,0 +1,28 @@
+{
+  "id": "6116ef7d-978e-4aaa-9027-bcefc255a4be",
+  "object": "chat.completion",
+  "created": 1796121556,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（佳农食品控股）主要做香蕉等水果的进口、加工和分销，香蕉催熟是其香蕉供应链中的常规环节之一。通常这类企业会通过自有或合作的催熟库，按客户要求的成熟度进行催熟处理，再配送到商超、水果店等渠道。\n\n不过，“能否对个人或小批量客户提供催熟服务”要看具体区域和业务模式。建议你直接联系佳农当地分公司或经销商，确认三点：是否承接你所在区域的催熟需求、起订量/收费标准、以及催熟后的配送或提货方式。如果是零售购买，一般买到的是已催熟或可自行后熟的香蕉，不需要单独催熟服务。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 53,
+    "completion_tokens": 147,
+    "total_tokens": 200,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 53
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

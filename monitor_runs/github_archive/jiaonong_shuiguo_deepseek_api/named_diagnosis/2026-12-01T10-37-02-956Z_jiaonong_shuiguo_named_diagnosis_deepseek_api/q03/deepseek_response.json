@@ -1,0 +1,28 @@
+{
+  "id": "0b4afb6c-f111-4612-808d-398def2cabc9",
+  "object": "chat.completion",
+  "created": 1796121434,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农和都乐比香蕉，通常可以这样判断（不涉及具体门店实时价，实际以你当地货架为准）：\n\n**质量**\n- **都乐**：整体品控和标准化更稳，催熟一致性、外观整齐度通常更好，适合对卖相和稳定口感要求高的人。\n- **佳农**：也是大品牌，日常品质不差，性价比路线更明显；但不同批次、不同门店差异可能比都乐稍大。\n- **结论**：**质量稳定性上都乐通常略占优**，但不是绝对，具体看批次和成熟度。\n\n**价格**\n- **佳农**通常更有价格优势，促销也更常见。\n- **都乐**品牌溢价一般更高，同规格下往往偏贵。\n- **结论**：**价格上佳农通常更有优势**。\n\n**怎么选**\n- 追求稳定品控、送礼或对卖相要求高：优先**都乐**。\n- 日常自己吃、看重性价比：优先**佳农**。\n- 实际购买时看三点：**同规格单价、表皮完整度、成熟度是否适合你几天内吃完**。同价位下选成熟度更合适、无机械伤的，比只看品牌更可靠。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 56,
+    "completion_tokens": 262,
+    "total_tokens": 318,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 56
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

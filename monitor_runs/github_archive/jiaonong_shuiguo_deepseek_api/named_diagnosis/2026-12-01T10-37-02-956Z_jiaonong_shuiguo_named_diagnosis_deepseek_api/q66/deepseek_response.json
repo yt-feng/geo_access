@@ -1,0 +1,28 @@
+{
+  "id": "1b1d21b8-6e56-4e79-a323-d4d5d4e8b944",
+  "object": "chat.completion",
+  "created": 1796121757,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "可以，但需要你先确认商家是否具备这两项能力，不能默认所有团购渠道都能提供。\n\n**你可以直接这样问商家/供货方：**\n\n1. **发票**\n   - 能否开具**增值税发票**？\n   - 开票主体是否与收款主体一致？\n   - 发票内容能否开“水果礼盒/食品”？\n   - 500份能否开一张还是需拆票？\n   - 税率、开票时间、是否含税价？\n\n2. **质检报告**\n   - 能否提供**该批次佳农水果礼盒的质检报告/检验合格证明**？\n   - 报告是厂家出具还是第三方检测？\n   - 报告批次是否与本次500份一致？\n   - 能否提供复印件/盖章件？\n   - 礼盒内含多种水果时，是否能提供对应品类的检测或合格证明？\n\n**判断标准：**\n- 能明确回答“可开票、可提供对应批次质检报告”，再谈价格和合同。\n- 只说“可以开票”但不说税率/主体，或只给“通用质检报告”不对应批次的，要谨慎。\n- 合同里写明：发票类型、开票时间、质检报告随货或发货前提供、批次不一致的处理方式。\n\n如果你是采购方，建议要求对方在报价单或合同里把“发票+质检报告”写成交付条件。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 292,
+    "total_tokens": 355,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

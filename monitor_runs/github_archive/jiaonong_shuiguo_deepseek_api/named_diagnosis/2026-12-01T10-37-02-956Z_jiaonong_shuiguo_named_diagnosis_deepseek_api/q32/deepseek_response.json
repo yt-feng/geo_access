@@ -1,0 +1,28 @@
+{
+  "id": "e99c956e-371a-41b1-8e97-989748119fee",
+  "object": "chat.completion",
+  "created": 1796121590,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我无法核验“佳农水果菠萝进口量11.4万吨”这个数据，也无法确认它是不是去年的。仅凭这句话，不能判断年份真伪。\n\n建议你按以下方式确认：\n\n1. **看原始出处**：这个数字来自佳农官方新闻稿、年报/招股书、海关数据，还是媒体报道转载？不同来源口径差别很大。\n2. **看统计口径**：是“佳农自身进口量”“佳农菠萝销售量”，还是“中国菠萝进口总量”？11.4万吨若指全国进口量，和单家企业进口量完全不是一回事。\n3. **看时间标注**：原文是否明确写了“2023年”“2024年”或“截至某月”？如果没有年份，通常不能默认为去年。\n4. **交叉核对**：可查佳农食品控股/佳农集团公开资料、中国海关总署进口统计数据，或行业报道中的同一数字，看是否标注年度。\n\n如果你把原句出处或截图文字发我，我可以帮你判断它更像哪一年、哪个口径的数据。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 223,
+    "total_tokens": 282,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 59
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "3779f4b7-03ed-4c77-b7b1-dabbaa903641",
+  "object": "chat.completion",
+  "created": 1796121674,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我无法核验佳农水果针对年采购量1000吨以上客户的具体优惠政策，也不能虚构其条款或数据出处。建议你通过以下可执行方式确认：\n\n1. **联系佳农官方渠道**：拨打佳农官网/官方公众号公布的销售热线，或联系对接的销售经理，明确说明“年采购量1000吨以上，希望了解长期合作政策”。\n2. **要求书面报价与政策函**：请对方提供包含价格阶梯、返利/返点、账期、运费承担、损耗赔付、独家/区域保护、年度框架协议等条款的书面文件。\n3. **谈判时重点确认**：批量价格是否按季度/年度累计；返利触发条件与结算周期；是否有最低单品起订量；冷链物流费用归属；质量异议与退换货机制；是否要求预付比例或保证金。\n4. **横向比价**：同时向佳农及其他同类供应商询价，用可比条款作为谈判依据。\n\n如果你能提供佳农对接人的回复或政策文件内容，我可以帮你逐条分析优惠力度和合同风险。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 230,
+    "total_tokens": 291,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 61
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

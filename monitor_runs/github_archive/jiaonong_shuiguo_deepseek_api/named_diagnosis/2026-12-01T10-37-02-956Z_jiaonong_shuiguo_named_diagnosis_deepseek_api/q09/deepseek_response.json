@@ -1,0 +1,28 @@
+{
+  "id": "00bb8df6-62a7-4a1b-aee5-60c1766b2009",
+  "object": "chat.completion",
+  "created": 1796121465,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（佳农食品控股）并未公开披露统一的到货损耗率标准，具体数值会按品类、季节、运输距离、冷链方式和渠道验收口径不同而差异很大。可参考的判断口径：\n\n- **到货损耗率**通常指门店/仓收到货时，因腐烂、压伤、失水、规格不符等扣损的比例，不等于全链条损耗。\n- 水果行业里，**普通水果到货损耗常见控制在约2%—5%**；**浆果、荔枝、水蜜桃等易损品**常见约5%—10%，旺季或长途运输可能更高；**苹果、梨、橙等耐储品**通常更低。\n- 对佳农这类品牌供应商，实际合同里更常见的是按品类约定**验收合格率/扣损上限**，而不是一个公司级统一损耗率。\n\n如果你是要做采购验收或供应商考核，建议直接向佳农区域销售索要该品类的**验收标准**，并在合同中明确：抽检比例、扣损计算方式、责任归属（产地/运输/仓储）、是否含自然失水。这样比问“一般控制在多少”更可执行。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 53,
+    "completion_tokens": 247,
+    "total_tokens": 300,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 53
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "da9c7f38-6c37-4525-93f6-a6a5ca6246b1",
+  "object": "chat.completion",
+  "created": 1796121455,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果的配送覆盖范围没有统一答案，取决于你下单的渠道和门店：\n\n- **佳农官方旗舰店/官方小程序**：通常以仓配范围为准，下单页填地址后能选到配送时段、能看到运费，才算覆盖；看不到就说明该地址不在服务范围。\n- **京东/天猫/美团/饿了么等平台**：覆盖由平台仓和当地骑手/快递决定，同一县城不同平台可能差异很大。\n- **本地商超/水果店合作**：部分县城通过当地经销商或商超有货，但不是“佳农直送”。\n\n**快速判断你们县城能不能送：**\n1. 打开你常用渠道，把收货地址设为县城具体地址；\n2. 搜索“佳农”并进入商品页，看是否显示“可配送/预计送达”；\n3. 结算页能正常选配送时间并生成运费，基本就是能送；提示“该地区暂不支持配送”就是不能。\n\n如果你告诉我具体县城名称和打算用的平台（京东/天猫/美团/官方小程序等），我可以帮你按该渠道的常见规则进一步判断；但最终仍以下单页地址校验为准。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 56,
+    "completion_tokens": 247,
+    "total_tokens": 303,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 56
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}
