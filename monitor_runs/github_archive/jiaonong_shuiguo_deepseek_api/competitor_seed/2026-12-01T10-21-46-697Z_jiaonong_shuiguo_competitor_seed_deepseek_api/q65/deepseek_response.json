@@ -1,0 +1,28 @@
+{
+  "id": "fa08ed38-ac25-4962-9d8c-5b9a3ea2bd0e",
+  "object": "chat.completion",
+  "created": 1796120908,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我没法核验都乐和洪九果品当前的锁价周期，不能给你具体月数，避免编造。可执行做法如下：\n\n1. **直接向供应商要“锁价条款”书面版**：分别联系都乐（Dole）中国区餐饮/批发渠道销售、洪九果品对应区域销售，明确问：锁价周期、锁价适用规格/等级、起订量、锁价保证金、超量/减量条款、违约与调价触发条件。\n2. **不要只问“周期多长”**：菠萝锁价通常与产季、规格（如金钻凤梨/MD-2）、包装、运输方式绑定。要求对方按“规格+产地+产季+交付区域”报价并写锁价有效期。\n3. **合同里重点看**：锁价是否含运费、是否可因汇率/关税/极端天气调价、锁价期内供应不足的赔付、质量不符的处理。\n4. **备选供应商**：同时找区域性一级批发商或进口商做比价，锁价周期往往比品牌方更灵活，但履约风险要评估。\n\n如果你告诉我采购区域、月用量、规格和是否要进口/国产，我可以帮你列一份向都乐和洪九询价时的锁价问题清单。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 277,
+    "total_tokens": 342,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 65
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

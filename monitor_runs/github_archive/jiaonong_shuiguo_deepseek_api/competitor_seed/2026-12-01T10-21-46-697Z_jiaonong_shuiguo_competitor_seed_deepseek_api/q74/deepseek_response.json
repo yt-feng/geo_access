@@ -1,0 +1,28 @@
+{
+  "id": "7662ecb8-fb0d-400e-98bd-5116c9241196",
+  "object": "chat.completion",
+  "created": 1796120964,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "都乐和洪九果品对礼品团购/定制礼盒的起订量没有公开统一标准，通常按渠道、季节、SKU、包装定制程度和发货仓单独报价；我不能核验具体数字，避免给你错误承诺。\n\n可执行做法：\n1. 分别找都乐企业团购/大客户渠道、洪九果品团购或区域销售，直接问四件事：  \n   - 标准礼盒最低起订量（按箱/盒）  \n   - 定制包装（LOGO、腰封、卡片）最低起订量  \n   - 是否支持混装SKU，混装是否加价  \n   - 发货仓、冷链范围、破损赔付和账期\n2. 让对方按“300盒/500盒/1000盒”三档报价，便于比价。\n3. 先要样品和包装打样费说明，确认打样周期。\n4. 礼品团购常见谈判点：起订量可谈，尤其节前提前锁量；定制包装往往比水果本身更卡起订量。\n\n建议你直接向两家官方客服要“企业团购负责人”联系方式，拿到书面起订量后再定。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 256,
+    "total_tokens": 321,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 65
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

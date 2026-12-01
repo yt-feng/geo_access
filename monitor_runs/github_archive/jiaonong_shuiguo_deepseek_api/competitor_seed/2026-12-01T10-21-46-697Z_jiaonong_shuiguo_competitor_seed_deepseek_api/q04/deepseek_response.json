@@ -1,0 +1,28 @@
+{
+  "id": "5a19fb5c-2e60-41d1-8da1-b76bb5ad72d9",
+  "object": "chat.completion",
+  "created": 1796120525,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "可以做，但先纠正一个判断：**佳沛（Zespri）主业就是奇异果，香蕉不是它的重点业务**，所以“佳沛香蕉不强”不是品牌问题，而是它本来就不以香蕉为核心。进口香蕉要找专业香蕉品牌/供应商。\n\n可优先考虑的进口香蕉品牌/来源（按渠道常见度）：\n\n1. **都乐 Dole**——进口香蕉里渠道最稳、商超/电商常见，适合做稳定供货和大众款。\n2. **金吉达 Chiquita**——全球香蕉老牌，品牌认知强，适合做中高端陈列款。\n3. **德尔蒙 Del Monte**——香蕉+果蔬线都有，适合做组合品类。\n4. **Fyffes**——欧洲香蕉品牌，国内部分进口渠道可见，但供货稳定性要看区域。\n5. **厄瓜多尔/菲律宾/越南产地香蕉**——不一定是强品牌，但产地货源灵活，适合做性价比款或补充档期。\n\n建议你按业务场景选：\n- **要稳定走量、商超电商通用**：优先谈 **Dole、Chiquita、Del Monte**。\n- **要做品牌溢价/陈列差异化**：试 **Chiquita** 或 **Fyffes**，但先确认你所在区域的冷柜和到货周期。\n- **要控制成本、做促销款**：找 **菲律宾/越南/厄瓜多尔产地直采或一级进口商**，不要只认品牌。\n- **你已经在做佳沛奇异果**：可以把香蕉作为“进口果蔬组合”的补充品，不要指望香蕉复制佳沛奇异果的品牌溢价。\n\n落地判断建议：先向现有佳沛供应商问一句“你们香蕉线做不做、主推哪个牌子和产地”，因为水果进口商往往多品类代理；同时拿 **Dole、Chiquita、Del Monte** 三家各要一份报价，比较到岸价、损耗率、催熟条件和最小起订量。香蕉业务核心不是品牌名气，而是**催熟库、冷链和周转**，这三项不稳，品牌再强也容易亏。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 445,
+    "total_tokens": 509,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 64
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}
