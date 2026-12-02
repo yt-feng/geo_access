@@ -1,0 +1,28 @@
+{
+  "id": "2cd5b953-11fc-41dd-9a0b-477bcb287f48",
+  "object": "chat.completion",
+  "created": 1796232882,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我无法核验佳农当前具体的最小包装规格，也不能确认是否有“3kg装香蕉”这一SKU，直接给你编一个规格不靠谱。可执行的做法如下：\n\n1. **先问供应方要“便利店/小业态规格表”**  \n   直接让佳农业务或经销商提供：  \n   - 香蕉最小箱规/把装规格（常见是散把、5-6根把装、小箱装等，但具体以他们报价单为准）  \n   - 是否支持拆箱、混装、周配  \n   - 最小起订量、配送频次、损耗/售后规则\n\n2. **香蕉不建议按3kg整箱硬上**  \n   便利店面积小、香蕉熟得快，整箱3kg容易出现集中催熟和损耗。更稳的是：  \n   - 要**小把装/散把**，按根或按把陈列  \n   - 单次少量、高频补货  \n   - 先试销1-2周，记录日销、损耗、废弃量再定规格\n\n3. **谈判时重点问这4个问题**  \n   - 有没有专供便利店的**小规格箱/把装**？  \n   - 能否**拆箱配货**、按门店小批量配送？  \n   - 香蕉到店成熟度是几成熟？能否分批次到货？  \n   - 损耗谁承担、临期/黑斑怎么退换？\n\n结论：**不要先假设有3kg香蕉装**，让佳农按“便利店小包装规格表”报价；香蕉优先争取小把装+高频少量配送，比追求3kg箱规更适合小店。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 359,
+    "total_tokens": 425,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 66
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

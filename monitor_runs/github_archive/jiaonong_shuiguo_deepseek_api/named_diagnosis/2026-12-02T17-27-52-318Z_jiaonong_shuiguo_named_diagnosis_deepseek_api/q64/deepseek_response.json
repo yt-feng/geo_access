@@ -1,0 +1,28 @@
+{
+  "id": "5d2e1b8f-c546-48ed-a82d-1f8a000c6c06",
+  "object": "chat.completion",
+  "created": 1796232788,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我无法核验“佳农水果菠萝进口量11.4万吨”这一数据的年份和增长率，因此不能确认它是否为2025年数据，也不能给出可靠增长率。\n\n建议你按以下方式判断：\n\n1. **看原始出处**：确认这11.4万吨来自佳农官方、海关总署、行业协会报告，还是媒体报道转引。\n2. **看统计口径**：是“佳农自身进口量”“佳农菠萝销售量”，还是“中国菠萝进口总量”，三者不能混用。\n3. **看年份标注**：若原文只写“11.4万吨”未标年份，不能默认为2025年。\n4. **增长率需有基期数据**：必须知道上一年同口径数据，才能计算增长率；否则“增长率多少”无法判断。\n\n如果你把原文截图或出处段落发我，我可以帮你判断年份、口径，并核对增长率是否能算出来。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 192,
+    "total_tokens": 256,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 64
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

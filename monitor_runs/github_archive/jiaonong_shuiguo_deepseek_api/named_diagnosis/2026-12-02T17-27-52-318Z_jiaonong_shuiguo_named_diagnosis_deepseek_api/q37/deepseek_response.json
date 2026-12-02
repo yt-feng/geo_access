@@ -1,0 +1,28 @@
+{
+  "id": "57d2a490-5b9b-4023-b8c3-ad8fa3c109d2",
+  "object": "chat.completion",
+  "created": 1796232645,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我无法核验“佳农水果”香蕉在你所在地区的实时售价，因此不能直接判断它比市场均价高还是低。可以按下面方法快速判断：\n\n1. **确定比较口径**  \n   先确认是比“同城市、同渠道、同规格”的均价，例如：\n   - 同城市超市/生鲜平台\n   - 同为国产或进口香蕉\n   - 同为普通香蕉还是精品/有机香蕉\n   - 按每斤或每公斤统一换算\n\n2. **取3—5个可比价格**  \n   查你附近大型商超、菜市场、主流生鲜App的普通香蕉价格，去掉最高最低后取平均，作为“市场均价”。\n\n3. **看佳农实际成交价**  \n   注意区分标价、会员价、促销价和称重价；佳农香蕉常见为品牌包装，若按精品蕉销售，通常会高于普通散装香蕉，但不能仅凭品牌判断。\n\n4. **判断规则**  \n   - 佳农单价 ÷ 同规格市场均价 ＞1：偏高  \n   - 约等于1：基本持平  \n   - ＜1：偏低  \n   一般差异在10%以内可视为基本持平。\n\n如果你告诉我所在城市、购买渠道，以及佳农香蕉和市场均价分别是多少元/斤，我可以直接帮你算出高还是低、高出或低多少。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 54,
+    "completion_tokens": 293,
+    "total_tokens": 347,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 54
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

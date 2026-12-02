@@ -1,0 +1,28 @@
+{
+  "id": "3bc1ee7b-36d1-486e-846f-271487ca61d6",
+  "object": "chat.completion",
+  "created": 1796232872,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果的配送覆盖范围以具体销售渠道为准：如果是佳农官方旗舰店/小程序，通常以商品页的“可配送区域”提示为准；如果是本地商超、社区团购或经销商配送，则取决于你所在县城是否在其服务范围内。仅凭“佳农水果”这个品牌名，无法确认你所在县城门店一定可送。\n\n判断方法：\n1. 在佳农官方小程序/电商店铺把收货地址填成你所在县城，看商品是否显示“可配送/次日达/门店自提”。\n2. 直接问附近标注“佳农”的门店或团长，确认是否覆盖你所在小区、起送金额和配送时段。\n3. 若官方页面不覆盖，可看京东/天猫等平台是否有佳农自营或授权店，按平台配送范围判断。\n\n冷链物流收费没有统一的品牌标准，通常由渠道决定：官方旗舰店多按订单金额包邮或按地区/重量计费；商超/门店配送可能按距离、起送价或固定配送费；跨城冷链可能按重量、体积、温区、距离和是否保价计费。建议下单前在结算页看“运费明细”，或让门店给出“到你县城的冷链报价”。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 266,
+    "total_tokens": 328,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 62
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

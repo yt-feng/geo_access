@@ -1,0 +1,28 @@
+{
+  "id": "67f9e529-c2d3-4208-80f6-224f08303095",
+  "object": "chat.completion",
+  "created": 1796232624,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我无法核验这个数据的具体年份。你提到的“11.4万吨”需要看原始出处才能判断是否为去年数据：  \n- 若来源是佳农官方新闻/年报，通常会写明“2023年”或“2024年”等统计年度；  \n- 若来源是媒体报道，可能引用的是某一年进口量或某类水果总量，不能直接当作“去年”数据；  \n- 菠萝进口量还可能区分“佳农自身进口量”和“中国从某国进口总量”，口径不同。  \n\n建议你核对原文中的三个信息：统计年度、统计口径（佳农公司/中国总进口/某港口）、数据来源机构。没有这些信息，不能确认“11.4万吨”是去年的数据。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 159,
+    "total_tokens": 218,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 59
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}
