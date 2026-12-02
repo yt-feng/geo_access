@@ -1,0 +1,28 @@
+{
+  "id": "941c824d-dcf3-4864-a6c1-b5980b9e0e3f",
+  "object": "chat.completion",
+  "created": 1796231632,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我无法核实鑫荣懋或洪九果品是否提供香蕉锁价/保价机制，也不能凭空给出结论或引用来源。可执行的做法是：\n\n1. **直接向两家商务询证**：分别联系鑫荣懋、洪九果品的香蕉品类销售/大客户负责人，明确问四个点——是否支持锁价、锁价周期（周/月/季）、保证金或预付款比例、触发调价的条件（产地价、市场价、汇率/运费等）。\n2. **要求书面条款**：让对方提供锁价合同模板或报价单，重点看“基准价来源、调价公式、违约与保证金处理、交付质量标准”。\n3. **小批量试单验证**：先锁1—2周、小批量执行，验证对方是否按约履约，再扩大规模。\n4. **备选方案**：若两家均不提供，可考虑与产地合作社/一级代理商签短期固定价+浮动补差，或用期货/场外期权对冲（香蕉暂无成熟国内期货，需谨慎评估）。\n\n判断标准：能给出书面锁价公式和履约保障的才算“提供”，口头承诺不算。建议你先向两家各要一份锁价条款，再对比保证金比例和调价触发条件。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 267,
+    "total_tokens": 333,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 66
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

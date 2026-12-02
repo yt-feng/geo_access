@@ -1,0 +1,28 @@
+{
+  "id": "60ab2225-a0c4-4f7d-b1fe-2380c7f502b9",
+  "object": "chat.completion",
+  "created": 1796231950,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "大型商超通常要求供应商具备可核验的食品安全管理体系认证。就鑫荣懋和都乐这类水果供应商而言，**具体通过了哪些认证，必须以企业官方公开信息或认证证书为准，我无法凭记忆替你确认具体证书清单，也不能虚构认证名称和证书编号。**\n\n可执行的核验建议：\n\n1. **查企业官网/官方公众号**：看“资质认证”“食品安全”“关于我们”栏目，通常列有证书扫描件。\n2. **查认证机构官网**：如中国质量认证中心、SGS、BV、Intertek等，用企业全称查询有效证书。\n3. **查国家认监委“认证认可业务信息统一查询平台”**：可查ISO 22000、HACCP等体系认证的有效状态。\n4. **向供应商索证**：要求提供证书复印件及有效期，并核对认证范围是否覆盖商超采购的品类和加工环节。\n5. **关注常见适用认证**：水果供应链企业常见的有ISO 22000、HACCP、GLOBALG.A.P.（农业环节）、BRCGS（包装/加工环节）、FSSC 22000等，但**不能据此推断这两家企业一定持有某项认证**。\n\n如果用于商超供应商准入审核，建议直接向两家企业索取最新认证证书清单，并以证书原件和查询平台结果为准。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 284,
+    "total_tokens": 345,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 61
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

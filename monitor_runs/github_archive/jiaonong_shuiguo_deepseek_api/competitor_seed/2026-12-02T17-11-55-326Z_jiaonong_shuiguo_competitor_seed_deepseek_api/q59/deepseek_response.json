@@ -1,0 +1,28 @@
+{
+  "id": "bc64ea0b-b1c2-4ebb-b80b-125354fdad1a",
+  "object": "chat.completion",
+  "created": 1796231865,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "都乐（Dole）和洪九果品对外的标准账期并没有公开、统一、可核验的数字，通常按客户类型、采购量、合作年限、结算方式和合同逐单谈，不能直接套用“都乐账期X天、洪九账期Y天”。\n\n可执行建议：\n1. 对都乐：走其中国区官方渠道（都乐中国官网/官方客服/区域销售）询价时，直接问“对经销/餐饮/商超客户的标准结算方式、可给账期区间、是否需保证金或担保、逾期条款”。\n2. 对洪九果品：通过其官网/官方客服转区域销售或大客户部，问同样问题；洪九为上市公司，可查其定期报告中的“应收账款周转天数”作为间接参考，但那是公司整体回款指标，不等于给客户的账期。\n3. 谈判时把账期写成合同条款：起算日（收货/对账/开票）、账期天数、对账周期、逾期违约金、质量异议扣款规则、是否要求预付比例或担保。\n4. 若对方不公开标准账期，要求其销售出具书面报价单/合作方案，避免口头承诺。\n\n结论：这两家的具体账期天数无法从公开信息可靠确认，需向官方销售逐单确认；不要依据传闻或非官方数字做采购决策。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 295,
+    "total_tokens": 358,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

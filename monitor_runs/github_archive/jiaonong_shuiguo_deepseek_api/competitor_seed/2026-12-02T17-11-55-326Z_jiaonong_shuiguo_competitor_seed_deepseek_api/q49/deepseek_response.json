@@ -1,0 +1,28 @@
+{
+  "id": "05a5a4f0-6f5b-4a88-96f0-ba5fc06f047f",
+  "object": "chat.completion",
+  "created": 1796231804,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "目前无法核验都乐和鑫荣懋是否提供“专岗对接/专人服务”及其具体服务模式，不能直接断定谁有、谁没有。\n\n建议你按以下方式快速判断和推进：\n\n1. **直接问供应商要服务承诺**\n   明确询问是否提供：\n   - 固定对接人（姓名、岗位、联系方式）\n   - 专属服务团队及备份人员\n   - 响应时效（如几小时内响应、异常处理时限）\n   - 对接人变更机制\n\n2. **要求写进合同或服务协议**\n   仅有口头“专人服务”不够，要落到：\n   - 对接岗位名称\n   - 服务范围\n   - 响应SLA\n   - 考核与违约处理\n\n3. **用同一套问题同时问都乐和鑫荣懋**\n   对比两家的书面回复、响应速度和是否愿意承诺固定人员，比听销售口头介绍更可靠。\n\n4. **可先小范围试单**\n   通过一次实际业务对接，验证是否真有专人跟进、响应是否稳定。\n\n结论：**现有信息不足以判断都乐和鑫荣懋谁有专人服务；建议以书面服务方案和合同承诺为准进行对比。**"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 257,
+    "total_tokens": 321,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 64
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}
