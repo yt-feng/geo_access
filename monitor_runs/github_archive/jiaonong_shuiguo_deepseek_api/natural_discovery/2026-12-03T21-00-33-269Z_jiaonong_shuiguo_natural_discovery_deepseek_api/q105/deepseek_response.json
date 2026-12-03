@@ -1,0 +1,28 @@
+{
+  "id": "475f7abe-9610-4282-8102-114d8b395d37",
+  "object": "chat.completion",
+  "created": 1796332273,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "水果采购锁价，实际能锁多久没有统一标准，主要看品类、供应商类型和定价机制。一般可参考：\n\n- **国产大宗水果（苹果、柑橘、梨等耐储品类）**：常见锁价周期约 **1～3个月**，部分在产季内可谈到 **3～6个月**，但通常只锁“基准价+浮动规则”，不是完全固定。\n- **季节性鲜果（荔枝、樱桃、杨梅、桃子等）**：很难长锁，通常 **1～4周**，甚至只做“当批次锁价”或“保底价+随行就市”。\n- **进口水果**：受汇率、海运、关税影响大，供应商一般只接受 **2～6周** 的短锁，或采用“锁量不锁价/锁价不锁量”。\n- **长期合作供应商**：在年度框架下，可能给 **季度锁价**，但会附加采购量承诺、付款条件、调价触发条款。\n\n谈锁价时建议明确四点：锁价期限、锁价数量/最低采购量、调价触发条件（如产地价波动超5%～10%、运费/汇率变动）、违约和补差机制。不要只谈“锁多久”，要谈“在什么条件下锁得住”。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 57,
+    "completion_tokens": 278,
+    "total_tokens": 335,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 57
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

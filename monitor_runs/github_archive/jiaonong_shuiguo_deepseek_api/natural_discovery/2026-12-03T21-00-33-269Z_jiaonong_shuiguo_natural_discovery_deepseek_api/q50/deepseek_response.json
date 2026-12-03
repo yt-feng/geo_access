@@ -1,0 +1,28 @@
+{
+  "id": "908187c7-233e-43ae-bcac-abffdddd226d",
+  "object": "chat.completion",
+  "created": 1796331933,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "结论：**优先看甜度，其次看出汁率；但真正要按你的产品结构来定权重。**\n\n可以按这个判断：\n\n1. **做鲜果茶、菠萝果肉杯、菠萝冰茶**\n   - **甜度更重要**。顾客直接吃得到果肉和风味，酸涩、寡淡会很明显。\n   - 出汁率低一些可以接受，只要果肉出成率稳定。\n\n2. **做菠萝果汁、果浆、糖浆基底、大批量调饮**\n   - **出汁率更重要**。出汁率直接决定每杯原料成本和出品效率。\n   - 甜度可以通过糖浆、果酱微调，但出汁率低会显著推高成本。\n\n3. **做连锁标准化门店**\n   - 先定**最低甜度门槛**，再在同价位里选**出汁率更高**的。\n   - 不要只看单项最高，选“甜度达标 + 出汁率不拖成本”的平衡款。\n\n4. **采购实操建议**\n   - 要求供应商提供：糖度（Brix）、出汁率、可食率、酸度、纤维感。\n   - 先小批量试做你销量最高的2—3款产品，记录每杯用量、风味、弃损。\n   - 算“每杯综合成本”，不要只算每公斤采购价。\n\n一句话：**甜度决定顾客会不会复购，出汁率决定你赚不赚钱。**  \n如果你的店以果肉型产品为主，甜度优先；以果汁/基底型产品为主，出汁率优先。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 56,
+    "completion_tokens": 341,
+    "total_tokens": 397,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 56
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}
