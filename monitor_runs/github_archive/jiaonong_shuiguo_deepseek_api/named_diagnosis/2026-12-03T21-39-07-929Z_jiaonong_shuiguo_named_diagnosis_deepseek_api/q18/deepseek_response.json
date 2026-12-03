@@ -1,0 +1,28 @@
+{
+  "id": "06f5d1b4-b2b3-41e0-81bb-234983ddc591",
+  "object": "chat.completion",
+  "created": 1796334020,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农香蕉常见的储存与保质期可这样判断（具体以包装标签为准）：\n\n- **未熟/偏青香蕉**：放在**室温阴凉通风处**催熟，避免阳光直射和空调直吹；一般 **2–5天** 逐渐转黄，夏季更快。\n- **已熟黄香蕉**：室温尽快吃，通常 **2–3天内** 风味较好；想延缓过熟可**冷藏**，但表皮会变黑（果肉通常仍可食），冷藏建议 **3–5天内** 吃完。\n- **切开后的香蕉**：密封冷藏，尽量 **24小时内** 吃完。\n- **不要和苹果、梨等释放乙烯的水果长时间混放**，会加速成熟；香蕉也不宜堆压、磕碰。\n- **出现果肉发酸、渗液、霉点、明显腐烂气味**就不要吃。\n\n如果包装上标注了具体保质期或“冷藏/常温”要求，以包装标注为准。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 52,
+    "completion_tokens": 208,
+    "total_tokens": 260,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 52
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

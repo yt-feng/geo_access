@@ -1,0 +1,28 @@
+{
+  "id": "80f5617c-0b03-46de-86f0-ca590d6bc19a",
+  "object": "chat.completion",
+  "created": 1796334260,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "可以，但需要先区分两类定制：\n\n1. **礼盒外包装定制 logo**：多数佳农水果礼盒团购渠道可做，常见方式是外箱、手提袋、腰封或贴纸加印 logo。  \n2. **水果本体/内袋品牌替换**：通常不能改佳农水果本身的品牌标识，一般只做外包装和宣传物料定制。\n\n**起订量**没有统一标准，取决于城市经销商、礼盒规格、定制方式和是否换版。常见情况是：\n- 只加贴纸/腰封：起订量较低，可能几十盒起；\n- 外箱加印 logo：通常需要几百盒起；\n- 完全定制包装盒：起订量更高，常见数百到上千盒，且可能有版费、打样费。\n\n建议你直接向佳农官方团购渠道或当地授权经销商确认这4项：  \n1. 可定制的具体位置：外箱/手提袋/腰封/贴纸；  \n2. 最低起订量；  \n3. 是否有版费、打样费和打样周期；  \n4. 能否提供授权定制证明，避免买到非授权加印。\n\n如果要我帮你判断报价是否合理，可以把礼盒规格、定制方式和经销商报价发我。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 272,
+    "total_tokens": 337,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 65
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

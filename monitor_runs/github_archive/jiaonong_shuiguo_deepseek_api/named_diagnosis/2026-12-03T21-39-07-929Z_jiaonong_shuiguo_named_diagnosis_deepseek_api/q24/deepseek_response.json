@@ -1,0 +1,28 @@
+{
+  "id": "943a55cc-15de-4b00-bab8-348859250a04",
+  "object": "chat.completion",
+  "created": 1796334043,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（Goodfarmer）确实参加过进博会，而且是连续多届参展的常客，主要在食品及农产品展区。其进博会展台通常主打香蕉、菠萝、火龙果等进口水果，也会借进博会做新品首发和签约。\n\n关于“最近的新品”，我无法核验具体时间点，不能给你确切的最新清单。可判断的方向是：佳农近年新品多集中在**进口香蕉细分品类、鲜切水果/即食果盒、小包装家庭装、以及东南亚特色水果（如泰国椰青、越南榴莲/菠萝蜜等）**。如果你要确认“最近”的新品，建议直接看佳农官网/公众号或进博会官方展商名录的当期信息，避免拿到过时名单。\n\n如果你告诉我你关注的是**哪一届进博会**或**哪个品类（香蕉/菠萝/榴莲/鲜切）**，我可以帮你把判断范围缩得更具体。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 53,
+    "completion_tokens": 197,
+    "total_tokens": 250,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 53
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

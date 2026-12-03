@@ -1,0 +1,28 @@
+{
+  "id": "09260553-661f-4fae-98d1-4acee877629f",
+  "object": "chat.completion",
+  "created": 1796334050,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（Goodfarmer）主要做香蕉等水果的采购、催熟、加工和分销，香蕉催熟是其香蕉供应链中的常规环节之一；对商超、批发、电商等B端客户，通常会按客户需求提供催熟/加工服务，但具体是否对你开放、服务范围、起订量、费用和交付标准，需要和佳农当地销售或客服确认。\n\n你可以直接这样问对方，便于快速判断：\n1. 你们是否提供香蕉代催熟或催熟加工服务？服务主体是佳农还是合作催熟库？\n2. 起订量、加工费/催熟费怎么算？是否含损耗和分级？\n3. 可指定的催熟标准（到货色号/成熟度、货架期、温度记录）有哪些？\n4. 交付周期、配送范围、是否支持到库/到店？\n5. 出现催熟不均、青软、破损时的责任和赔付规则？\n\n如果你只是个人少量购买，通常不单独提供催熟服务；如果是企业批量采购，建议直接联系佳农当地分公司或官方客服确认。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 53,
+    "completion_tokens": 235,
+    "total_tokens": 288,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 53
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

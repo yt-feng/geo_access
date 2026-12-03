@@ -1,0 +1,28 @@
+{
+  "id": "9d3147f9-acc7-4ecf-a57f-fcec91404394",
+  "object": "chat.completion",
+  "created": 1796334083,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我不能凭可靠来源确认佳农水果当前的客服响应速度，也无法核验其最新客服渠道，所以不虚构评价或联系方式。可执行建议如下：\n\n1. **优先走购买渠道售后**：如果你是在电商平台买的，先在订单页点“申请售后/联系客服”，这个响应通常最快，也留痕。\n2. **找官方渠道**：看包装、箱体或官方旗舰店页面上的客服电话/在线客服入口；不要用搜索引擎里未核实的号码。\n3. **准备材料**：订单号、商品批次/生产日期、问题照片或视频，一次发清，能明显减少来回。\n4. **判断响应是否“快”**：工作日工作时间内的在线客服，若长时间无人工响应，可转平台介入或拨打包装上的官方电话。\n5. **找人顺序**：平台订单客服 → 佳农官方旗舰店客服 → 包装上的官方客服电话。\n\n如果你告诉我是在哪个平台买的、遇到的是质量问题还是物流问题，我可以帮你写一段更具体的售后沟通话术。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 55,
+    "completion_tokens": 219,
+    "total_tokens": 274,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 55
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}
