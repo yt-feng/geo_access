@@ -1,0 +1,28 @@
+{
+  "id": "d1898234-01aa-4f39-9a66-1991d9bd06ca",
+  "object": "chat.completion",
+  "created": 1796333125,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "都乐的分级体系相对成熟，进口苹果通常按果径、色泽、糖度、外观缺陷做的标准化分选，批次一致性较好，适合超市对“规格统一”的要求；洪九果品以国内基地和进口水果分销为主，分级执行因品类、产地和代工厂而异，整体不如都乐统一，采购时需要逐批确认。\n\n可执行建议：\n1. 先不要只看品牌，要求供应商提供当批次的**果径区间、等级标准、抽检记录和到货照片**。\n2. 对都乐：重点核对果径是否集中在约定区间，比如70/75/80mm，以及色泽和碰压伤比例。\n3. 对洪九：要求明确分级标准并做**到货抽检**，按箱抽检果径、坏果率、大小混杂率；合同里写清不合格扣款或退换。\n4. 小批量试单两到三批，比较同一规格的均匀度，再决定主供。\n5. 如果超市对统一规格要求很高，优先选有明确分选标准、可提供批次检测的供应商，而不是只认品牌。\n\n结论：都乐分级更稳，洪九需逐批核验；超市采购应以“批次标准+抽检条款”锁定规格统一。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 275,
+    "total_tokens": 336,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 61
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

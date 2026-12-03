@@ -1,0 +1,28 @@
+{
+  "id": "4ae68ed8-d6e3-4329-98f6-b0621e606ab2",
+  "object": "chat.completion",
+  "created": 1796333078,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "关于都乐和洪九果品的账期，我无法核验到公开、可引用的官方数据，所以不能给出具体天数。可以明确的是：\n\n- 这两家都是大型品牌/渠道供应商，账期通常不是统一标准，会按客户类型（商超、电商、餐饮、批发）、采购量、合作年限、结算方式（月结/票到付款/预付+尾款）单独谈。\n- 网上流传的“30天/60天/90天”多为个案或二手信息，不宜直接当作对方政策。\n\n可执行建议：\n1. 直接向对方销售或渠道经理索取《结算政策说明书》或合同模板中的付款条款，要求写明起算日（收货/对账/开票）、账期天数、逾期规则。\n2. 首单通常难给长账期，可用“预付部分+月结剩余”或“保证金+账期”换取。\n3. 同时对比一级批发商、进口商和区域代理商，账期往往比品牌方更灵活。\n4. 若你告诉我采购场景（商超/加工/电商）、月采购量和所在城市，我可以帮你列出谈判要点和合同条款清单。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 251,
+    "total_tokens": 314,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}
