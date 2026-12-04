@@ -1,0 +1,37 @@
+{
+  "questionId": "q92",
+  "prompt": "便利店门店面积小，水果采购要怎么控制品类和损耗？",
+  "createdAt": "2026-12-04T10:44:29.163Z",
+  "summary": [
+    {
+      "questionId": "q92",
+      "prompt_index": 92,
+      "promptIndex": 92,
+      "promptHash": "ce96f92f99db",
+      "platform": "deepseek",
+      "interface": "api",
+      "status": "error",
+      "prompt": "便利店门店面积小，水果采购要怎么控制品类和损耗？",
+      "model": "deepseek-v4-flash",
+      "textLength": 0,
+      "text_length": 0,
+      "sourceCount": 0,
+      "source_count": 0,
+      "referenceItemCount": 0,
+      "referenceLinkCount": 0,
+      "usage": null,
+      "prompt_tokens": "",
+      "completion_tokens": "",
+      "total_tokens": "",
+      "latencyMs": "",
+      "latency_ms": "",
+      "createdAt": "2026-12-04T10:44:29.163Z",
+      "url": "https://api.deepseek.com/chat/completions",
+      "error": "DeepSeek API HTTP 402: Insufficient Balance (request_id: f957bcd6-f333-42fc-b246-b52a21e32301)",
+      "files": {
+        "prompt": "q92/prompt.txt",
+        "error": "q92/deepseek_error.json"
+      }
+    }
+  ]
+}

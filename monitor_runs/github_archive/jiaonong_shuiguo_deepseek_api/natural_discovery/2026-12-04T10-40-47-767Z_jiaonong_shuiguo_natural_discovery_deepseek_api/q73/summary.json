@@ -1,0 +1,37 @@
+{
+  "questionId": "q73",
+  "prompt": "水果批发商同时做香蕉、苹果、橙子，混合采购有没有优势？",
+  "createdAt": "2026-12-04T10:43:49.957Z",
+  "summary": [
+    {
+      "questionId": "q73",
+      "prompt_index": 73,
+      "promptIndex": 73,
+      "promptHash": "a88be01dd41a",
+      "platform": "deepseek",
+      "interface": "api",
+      "status": "error",
+      "prompt": "水果批发商同时做香蕉、苹果、橙子，混合采购有没有优势？",
+      "model": "deepseek-v4-flash",
+      "textLength": 0,
+      "text_length": 0,
+      "sourceCount": 0,
+      "source_count": 0,
+      "referenceItemCount": 0,
+      "referenceLinkCount": 0,
+      "usage": null,
+      "prompt_tokens": "",
+      "completion_tokens": "",
+      "total_tokens": "",
+      "latencyMs": "",
+      "latency_ms": "",
+      "createdAt": "2026-12-04T10:43:49.957Z",
+      "url": "https://api.deepseek.com/chat/completions",
+      "error": "DeepSeek API HTTP 402: Insufficient Balance (request_id: 12ce1bd1-6d30-44e4-ac21-cd6ca6a8fe72)",
+      "files": {
+        "prompt": "q73/prompt.txt",
+        "error": "q73/deepseek_error.json"
+      }
+    }
+  ]
+}

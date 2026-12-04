@@ -1,0 +1,37 @@
+{
+  "questionId": "q26",
+  "prompt": "社区超市想卖小包装香蕉，采购时要注意哪些包装和损耗问题？",
+  "createdAt": "2026-12-04T10:42:22.547Z",
+  "summary": [
+    {
+      "questionId": "q26",
+      "prompt_index": 26,
+      "promptIndex": 26,
+      "promptHash": "a5587deff786",
+      "platform": "deepseek",
+      "interface": "api",
+      "status": "error",
+      "prompt": "社区超市想卖小包装香蕉，采购时要注意哪些包装和损耗问题？",
+      "model": "deepseek-v4-flash",
+      "textLength": 0,
+      "text_length": 0,
+      "sourceCount": 0,
+      "source_count": 0,
+      "referenceItemCount": 0,
+      "referenceLinkCount": 0,
+      "usage": null,
+      "prompt_tokens": "",
+      "completion_tokens": "",
+      "total_tokens": "",
+      "latencyMs": "",
+      "latency_ms": "",
+      "createdAt": "2026-12-04T10:42:22.547Z",
+      "url": "https://api.deepseek.com/chat/completions",
+      "error": "DeepSeek API HTTP 402: Insufficient Balance (request_id: a6e98e37-e1d9-43b8-bbe3-3ccbe022ab58)",
+      "files": {
+        "prompt": "q26/prompt.txt",
+        "error": "q26/deepseek_error.json"
+      }
+    }
+  ]
+}

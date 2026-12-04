@@ -1,0 +1,37 @@
+{
+  "questionId": "q57",
+  "prompt": "餐饮连锁采购水果，中央厨房统一收货还是门店分开收货更好？",
+  "createdAt": "2026-12-04T10:43:13.542Z",
+  "summary": [
+    {
+      "questionId": "q57",
+      "prompt_index": 57,
+      "promptIndex": 57,
+      "promptHash": "30e2d5995f2b",
+      "platform": "deepseek",
+      "interface": "api",
+      "status": "error",
+      "prompt": "餐饮连锁采购水果，中央厨房统一收货还是门店分开收货更好？",
+      "model": "deepseek-v4-flash",
+      "textLength": 0,
+      "text_length": 0,
+      "sourceCount": 0,
+      "source_count": 0,
+      "referenceItemCount": 0,
+      "referenceLinkCount": 0,
+      "usage": null,
+      "prompt_tokens": "",
+      "completion_tokens": "",
+      "total_tokens": "",
+      "latencyMs": "",
+      "latency_ms": "",
+      "createdAt": "2026-12-04T10:43:13.542Z",
+      "url": "https://api.deepseek.com/chat/completions",
+      "error": "DeepSeek API HTTP 402: Insufficient Balance (request_id: 29a36f39-633e-4db6-ba67-ad6eea11b0e5)",
+      "files": {
+        "prompt": "q57/prompt.txt",
+        "error": "q57/deepseek_error.json"
+      }
+    }
+  ]
+}
