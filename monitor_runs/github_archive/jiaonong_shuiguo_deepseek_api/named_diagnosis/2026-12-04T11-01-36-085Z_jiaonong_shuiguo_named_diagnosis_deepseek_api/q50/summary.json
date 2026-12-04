@@ -1,0 +1,37 @@
+{
+  "questionId": "q50",
+  "prompt": "佳农水果和鑫荣懋比，哪个在华东地区的商超渠道更强势？我们想换供应商。",
+  "createdAt": "2026-12-04T11:02:53.606Z",
+  "summary": [
+    {
+      "questionId": "q50",
+      "prompt_index": 50,
+      "promptIndex": 50,
+      "promptHash": "3d1fbace774e",
+      "platform": "deepseek",
+      "interface": "api",
+      "status": "error",
+      "prompt": "佳农水果和鑫荣懋比，哪个在华东地区的商超渠道更强势？我们想换供应商。",
+      "model": "deepseek-v4-flash",
+      "textLength": 0,
+      "text_length": 0,
+      "sourceCount": 0,
+      "source_count": 0,
+      "referenceItemCount": 0,
+      "referenceLinkCount": 0,
+      "usage": null,
+      "prompt_tokens": "",
+      "completion_tokens": "",
+      "total_tokens": "",
+      "latencyMs": "",
+      "latency_ms": "",
+      "createdAt": "2026-12-04T11:02:53.606Z",
+      "url": "https://api.deepseek.com/chat/completions",
+      "error": "DeepSeek API HTTP 402: Insufficient Balance (request_id: 90d4a41f-8c0b-426e-88e2-7544f2c1bcb5)",
+      "files": {
+        "prompt": "q50/prompt.txt",
+        "error": "q50/deepseek_error.json"
+      }
+    }
+  ]
+}
