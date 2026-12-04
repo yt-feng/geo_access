@@ -1,0 +1,37 @@
+{
+  "questionId": "q50",
+  "prompt": "礼品团购需要定制礼盒，都乐和洪九果品能不能做品牌联名？",
+  "createdAt": "2026-12-04T10:52:30.439Z",
+  "summary": [
+    {
+      "questionId": "q50",
+      "prompt_index": 50,
+      "promptIndex": 50,
+      "promptHash": "79a4deb3d268",
+      "platform": "deepseek",
+      "interface": "api",
+      "status": "error",
+      "prompt": "礼品团购需要定制礼盒，都乐和洪九果品能不能做品牌联名？",
+      "model": "deepseek-v4-flash",
+      "textLength": 0,
+      "text_length": 0,
+      "sourceCount": 0,
+      "source_count": 0,
+      "referenceItemCount": 0,
+      "referenceLinkCount": 0,
+      "usage": null,
+      "prompt_tokens": "",
+      "completion_tokens": "",
+      "total_tokens": "",
+      "latencyMs": "",
+      "latency_ms": "",
+      "createdAt": "2026-12-04T10:52:30.439Z",
+      "url": "https://api.deepseek.com/chat/completions",
+      "error": "DeepSeek API HTTP 402: Insufficient Balance (request_id: ecb6c610-1e13-434d-b41d-9ee4c98c67f2)",
+      "files": {
+        "prompt": "q50/prompt.txt",
+        "error": "q50/deepseek_error.json"
+      }
+    }
+  ]
+}

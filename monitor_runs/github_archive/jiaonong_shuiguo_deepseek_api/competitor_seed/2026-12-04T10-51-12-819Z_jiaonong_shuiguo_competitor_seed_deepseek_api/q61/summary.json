@@ -1,0 +1,37 @@
+{
+  "questionId": "q61",
+  "prompt": "水果连锁店需要香蕉分级标准，都乐和洪九果品有企业标准吗？",
+  "createdAt": "2026-12-04T10:52:47.710Z",
+  "summary": [
+    {
+      "questionId": "q61",
+      "prompt_index": 61,
+      "promptIndex": 61,
+      "promptHash": "6f61a4ca4e64",
+      "platform": "deepseek",
+      "interface": "api",
+      "status": "error",
+      "prompt": "水果连锁店需要香蕉分级标准，都乐和洪九果品有企业标准吗？",
+      "model": "deepseek-v4-flash",
+      "textLength": 0,
+      "text_length": 0,
+      "sourceCount": 0,
+      "source_count": 0,
+      "referenceItemCount": 0,
+      "referenceLinkCount": 0,
+      "usage": null,
+      "prompt_tokens": "",
+      "completion_tokens": "",
+      "total_tokens": "",
+      "latencyMs": "",
+      "latency_ms": "",
+      "createdAt": "2026-12-04T10:52:47.710Z",
+      "url": "https://api.deepseek.com/chat/completions",
+      "error": "DeepSeek API HTTP 402: Insufficient Balance (request_id: 12c452d8-ca06-46d1-96a9-709e6d639944)",
+      "files": {
+        "prompt": "q61/prompt.txt",
+        "error": "q61/deepseek_error.json"
+      }
+    }
+  ]
+}
