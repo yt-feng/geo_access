@@ -1,0 +1,28 @@
+{
+  "id": "fb00c89b-f2a5-416c-b2ed-1ad3209a784d",
+  "object": "chat.completion",
+  "created": 1796440554,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "在大型商超供应商准入这个场景里，直接比较“鑫荣懋和都乐谁认证更全”没法给出确定结论，因为两家公开可查的认证清单都不是完整、实时、可核验的，而且“更全”取决于商超具体要求哪几项认证。\n\n可以判断的是：\n\n1. **都乐（Dole）** 作为跨国果蔬品牌，通常具备较完整的国际食品安全与质量体系认证，常见方向包括 GFSI 认可的体系（如 BRCGS、IFS、FSSC 22000 等）、GlobalG.A.P. 以及针对加工/包装环节的体系认证。具体到某一品类、某一产地工厂，认证范围不同，不能笼统说“全公司都覆盖”。\n\n2. **鑫荣懋** 是国内大型水果供应链企业，通常也会按商超准入要求配置食品安全管理体系认证、GAP 类认证和供应商审核资料，但其认证覆盖更多取决于具体品类、产地和加工厂，公开信息不如跨国品牌统一。\n\n3. **商超真正审核的不是“品牌总认证数”，而是：**\n   - 你供货的具体 SKU 对应的生产/包装工厂是否在认证范围内；\n   - 认证证书是否在有效期内、是否覆盖该产品类别；\n   - 是否满足商超指定的 GFSI 体系或自有审核标准；\n   - 是否有农残检测、追溯、冷链和供应商审核记录。\n\n**可执行建议：** 直接向两家索取“拟供货品类对应工厂”的证书清单和认证范围页，按商超准入表逐项打勾比较；不要用品牌层面印象代替证书核验。若你告诉我商超要求的具体认证项（如 BRCGS、FSSC 22000、GlobalG.A.P.、ISO 22000 等），我可以帮你列一张对比核验表。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 391,
+    "total_tokens": 452,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 61
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

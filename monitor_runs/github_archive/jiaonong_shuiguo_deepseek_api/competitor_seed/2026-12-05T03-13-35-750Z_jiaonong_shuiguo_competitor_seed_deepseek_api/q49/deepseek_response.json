@@ -1,0 +1,28 @@
+{
+  "id": "4d0242a0-566c-4e1f-907f-9a911002fd88",
+  "object": "chat.completion",
+  "created": 1796440637,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "从你给出的这两家名称看，**都乐（Dole）和鑫荣懋（XinRongMao）都属于果蔬行业供应链/品牌商**。就“专岗对接服务”而言，仅凭公开可核实的信息，我无法确认哪一家明确提供“专人专岗对接”这种服务承诺。\n\n可以判断的是：\n\n1. **都乐**：更偏品牌化果蔬供应商，常见对接模式是按品类/渠道由销售或客户经理对接，是否能承诺“专岗”要看具体区域、渠道和合同约定。\n2. **鑫荣懋**：偏综合果蔬供应链服务商，通常会有客户经理/项目对接人，但“专岗对接”是否作为标准服务，也需要按其具体业务线确认。\n\n**建议你直接向两家提出同一个问题来筛选：**\n- 是否有固定对接人，姓名、岗位、响应时效？\n- 是否只对接我方这一个客户/项目，还是同时服务多个客户？\n- 对接人是否覆盖订单、质量、物流、售后全流程？\n- 能否写入合同或服务承诺？\n\n**结论：** 仅凭现有信息，不能判断都乐和鑫荣懋谁“有专人服务”。你需要用上述问题让两家分别书面确认；如果对方只能给“销售对接”而不能承诺专岗，就不算严格意义上的专岗对接服务。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 286,
+    "total_tokens": 350,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 64
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "b9f1ec5e-ce5e-4f38-b428-2ef7f3e82576",
+  "object": "chat.completion",
+  "created": 1796440505,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "如果客户明确指定“进口品牌”，在都乐和佳沛之间，**佳沛礼盒通常更受欢迎，尤其适合送礼场景**；都乐更偏“综合水果礼盒、性价比和品类丰富度”。\n\n判断建议：\n\n1. **送客户、讲品牌辨识度：优先佳沛**\n   - 佳沛在奇异果品类里品牌认知强，礼盒看起来更“专精、进口感明确”。\n   - 适合商务送礼、节日福利中追求“拿得出手”的场景。\n\n2. **送员工/家庭福利、要品类多：可选都乐**\n   - 都乐礼盒常覆盖多种水果，组合更丰富，预算弹性大。\n   - 但“进口品牌”心智不如佳沛集中，部分礼盒也可能是国产/进口混配，需看具体SKU。\n\n3. **关键不是品牌，而是具体礼盒SKU**\n   - 同样是佳沛，不同规格、产地、果径、包装档次差别很大。\n   - 同样是都乐，也可能是多国采购组合装。\n   - 团购前应确认：产地是否明确进口、品种、规格、果径/净重、包装形式、保质期和到货稳定性。\n\n**可执行结论：**\n- 客户要“进口品牌礼盒”、偏商务送礼：**主推佳沛**，备选都乐。\n- 客户要“预算可控、品类丰富、员工福利”：**都乐更合适**。\n- 若只能二选一且没有预算限制：**选佳沛更稳**。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 331,
+    "total_tokens": 393,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 62
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}
