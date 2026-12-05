@@ -1,0 +1,28 @@
+{
+  "id": "a2d3b9d7-5167-4505-b1cc-978e50013f86",
+  "object": "chat.completion",
+  "created": 1796441300,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果的配送时效取决于**下单渠道、收货城市和配送方式**，没有统一答案。可参考以下判断：\n\n1. **电商平台（京东/天猫/拼多多等）自营或旗舰店**\n   - 多数城市：**下单后1–2天发货，2–4天送达**。\n   - 一线/仓储覆盖好的城市：可能**次日达或隔日达**。\n   - 偏远地区：**3–7天**不等。\n\n2. **社区团购/生鲜平台（美团优选、多多买菜等）**\n   - 通常**次日自提**，具体看所在社区团点。\n\n3. **线下商超/水果店代购**\n   - 多为**同城1–3小时或当日达**，取决于门店和跑腿平台。\n\n4. **影响时效的关键因素**\n   - 是否预售/产地直发；\n   - 是否冷链商品；\n   - 节假日、天气、疫情等异常；\n   - 收货地址是否在配送覆盖区。\n\n**最准确的做法**：在具体下单页面看商品标题下方的“发货/送达”说明，或直接问店铺客服“发什么快递、到我所在城市一般几天”。下单后以订单物流信息为准。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 55,
+    "completion_tokens": 266,
+    "total_tokens": 321,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 55
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

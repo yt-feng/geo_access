@@ -1,0 +1,28 @@
+{
+  "id": "df40c7bf-3600-4d4e-82a8-234df1d87b96",
+  "object": "chat.completion",
+  "created": 1796441498,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我没法核验佳农水果是否对外开放ERP API、接口文档或申请条件，不能凭空给结论。可直接按下面步骤判断和推进：\n\n**1. 先确认你要对接的是哪套ERP**\n佳农（Goodfarmer）内部可能使用SAP、金蝶、用友或自研系统。对接前先向佳农业务对接人确认：\n- ERP系统名称和版本\n- 是否已有对外API网关\n- 是否只支持EDI/文件交换，不支持实时API\n\n**2. 向对方要三类材料**\n- 《接口文档》：接口清单、认证方式、字段定义、频率限制、错误码\n- 《对接规范》：网络要求（公网/VPN/专线）、IP白名单、数据格式（JSON/XML/EDI）\n- 《商务与安全审批》：是否收费、是否需要签数据交换协议、测试环境账号\n\n**3. 常见对接内容先列清单**\n生鲜电商通常需要：商品主数据、库存/可售量、价格与促销、下单、订单状态、发货/物流、对账。先和业务确认哪些必须实时、哪些可T+1批量。\n\n**4. 如果对方说“没有API”**\n可退而求其次评估：\n- EDI报文（如X12/EDIFACT或自定义CSV）\n- SFTP定时文件交换\n- 对方提供的中间平台/供应商协同门户\n- 通过其经销商或代运营系统间接对接\n\n**5. 给对方的问询话术（可直接发）**\n> 我方计划与贵司ERP做系统对接，需确认：贵司ERP是否提供对外开放API？如有，请提供接口文档、认证方式、测试环境申请流程及对接联系人；如暂无API，是否支持EDI或SFTP文件交换？对接是否涉及费用及数据安全审批？\n\n**判断标准**：对方能提供接口文档+测试环境+明确认证方式，才算具备可对接条件；只有口头“可以对接”不算。建议先走商务确认，再让技术评估工作量。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 432,
+    "total_tokens": 491,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 59
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

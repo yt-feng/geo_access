@@ -1,0 +1,28 @@
+{
+  "id": "0b6f5dda-3fe0-474d-ab1c-73112a306821",
+  "object": "chat.completion",
+  "created": 1796441605,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "从常见消费者反馈看，佳农和都乐香蕉的口感差异主要来自品种、产地和催熟成熟度，而不是固定品牌标准，所以同品牌不同批次也会有波动。可参考：\n\n- **甜度**：你提到的“佳农更甜”是常见反馈，佳农不少批次入口甜感更直接、更早出来；都乐通常甜感相对温和，酸甜平衡感略明显。\n- **香气**：佳农香蕉的熟香蕉香气往往更浓一些；都乐香气偏清淡、干净。\n- **肉质与软糯度**：佳农成熟后偏软糯、绵密；都乐通常肉质更紧实一点，咬感略挺，过熟后也会变软。\n- **皮厚与耐放**：都乐在流通中常给人“皮略厚、耐放”的印象，佳农成熟后转软更快；但这与运输成熟度关系很大。\n- **后味**：佳农甜感停留更明显；都乐后味相对清爽。\n\n判断时建议别只看品牌：**看表皮芝麻点、果指饱满度、按压软硬和闻香气**。同成熟度下对比更公平。若你们做消费者测试，可记录“第一口甜度、香气强度、软糯度、后味甜感、过熟转软速度”五项，用同成熟度样品盲测，结论会比单看品牌更可靠。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 300,
+    "total_tokens": 363,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

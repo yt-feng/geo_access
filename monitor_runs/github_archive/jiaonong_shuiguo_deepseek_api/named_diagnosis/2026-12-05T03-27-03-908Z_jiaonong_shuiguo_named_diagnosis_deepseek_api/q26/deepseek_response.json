@@ -1,0 +1,28 @@
+{
+  "id": "30b43ebe-8f69-4951-838d-260bbf6395f5",
+  "object": "chat.completion",
+  "created": 1796441328,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果一般**不直接向个人消费者提供“代催熟”服务**，但它的香蕉业务通常会在**供应链端做催熟**，再按“可售成熟度”配送到商超、水果店、电商仓等渠道。\n\n分情况说：\n\n1. **个人少量购买**：通常不能像线下水果摊那样帮你“加工催熟”。你买到的一般是已经过一定催熟处理、到手可放熟或即食的香蕉。\n2. **商超/水果店/团购渠道**：佳农作为香蕉供应商，通常可按渠道要求提供不同成熟度的货，部分渠道端会自行催熟；是否由佳农承担催熟，要看具体合同和区域服务能力。\n3. **大宗采购/批发客户**：可向佳农当地销售或客服确认是否有催熟库、代催熟或按成熟度供货的服务，不同城市和经销商政策可能不同。\n\n**可执行建议**：如果你是个人，直接买标注“即食/已催熟”的香蕉；如果你是门店或批发采购，联系佳农官方客服或当地经销商，问清三点：是否提供催熟服务、催熟后成熟度标准、配送温控与时效。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 53,
+    "completion_tokens": 257,
+    "total_tokens": 310,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 53
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

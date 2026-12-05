@@ -1,0 +1,28 @@
+{
+  "id": "9b6bd2ed-d9eb-4c34-9b56-e2f003fb9ff0",
+  "object": "chat.completion",
+  "created": 1796441348,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农有面向礼品/团购场景的水果礼盒产品线，但具体礼盒款式、规格、价格和起订量会随季节、地区和销售渠道变化，建议以实际渠道为准。\n\n可执行判断方式：\n1. **看官方渠道**：佳农官网/官方公众号/官方小程序通常会有“礼盒/团购/企业采购”入口或联系方式。\n2. **问电商旗舰店**：天猫、京东等“佳农旗舰店”客服可直接问“企业团购礼盒、能否定制、起订量、开票”。\n3. **联系线下经销商/商超团购部门**：佳农在多地有经销商，企业团购常走当地经销商，能拿到更准确的档期和报价。\n4. **确认关键项**：礼盒品种组合（如香蕉、火龙果、奇异果等）、毛重/净重、包装是否可定制LOGO、起订量、配送范围、发票类型、售后赔付规则。\n\n如果你告诉我**所在城市、预算区间、送礼对象（员工/客户）和大概数量**，我可以帮你整理一份询价清单，方便你直接发给佳农客服或经销商。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 53,
+    "completion_tokens": 247,
+    "total_tokens": 300,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 53
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

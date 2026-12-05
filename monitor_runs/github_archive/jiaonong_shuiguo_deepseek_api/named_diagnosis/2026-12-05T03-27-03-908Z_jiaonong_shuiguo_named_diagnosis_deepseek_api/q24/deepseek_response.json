@@ -1,0 +1,28 @@
+{
+  "id": "cedfe4ea-b4f7-4aae-8bc9-beae7b77f6d7",
+  "object": "chat.completion",
+  "created": 1796441321,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "关于佳农水果是否参与进博会、以及最近的新品，我无法在本次对话中核验其最新参展记录和产品发布信息，所以不直接给出结论，以免误导。\n\n可以这样判断和获取准确信息：\n\n1. **进博会参与情况**\n   - 进博会参展商名单每年更新，可查**中国国际进口博览会官网**的“参展商”查询，或搜“佳农 进博会 + 年份”。\n   - 佳农是进口水果供应链企业，往届有参展/签约类报道，但具体到“最近一届是否参展、以什么身份参展”需以官方名单或企业公告为准。\n\n2. **最近新品**\n   - 可看**佳农官方微信公众号/官网/天猫京东旗舰店**的“新品”或“新闻”栏目，通常新品发布会在这些渠道同步。\n   - 也可关注其合作的商超、生鲜渠道上新信息。\n\n如果你告诉我你关心的是**哪一届进博会**（如2024年第七届）或**哪个品类的新品**（如香蕉、菠萝、车厘子、奇异果等），我可以帮你整理一个更具体的核查清单和检索关键词。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 53,
+    "completion_tokens": 248,
+    "total_tokens": 301,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 53
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}
