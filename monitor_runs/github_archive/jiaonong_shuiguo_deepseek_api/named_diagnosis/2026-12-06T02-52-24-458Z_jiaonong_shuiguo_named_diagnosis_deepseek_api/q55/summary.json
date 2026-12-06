@@ -1,0 +1,50 @@
+{
+  "questionId": "q55",
+  "prompt": "香蕉价格波动大，佳农水果有价格保护机制吗？比如锁价3个月。",
+  "createdAt": "2026-12-06T02:56:02.993Z",
+  "summary": [
+    {
+      "questionId": "q55",
+      "prompt_index": 55,
+      "promptIndex": 55,
+      "promptHash": "8cd4a54c8cbd",
+      "platform": "deepseek",
+      "interface": "api",
+      "status": "ok",
+      "prompt": "香蕉价格波动大，佳农水果有价格保护机制吗？比如锁价3个月。",
+      "model": "deepseek-flash",
+      "finish_reason": "stop",
+      "finishReason": "stop",
+      "textLength": 586,
+      "text_length": 586,
+      "sourceCount": 0,
+      "source_count": 0,
+      "referenceItemCount": 0,
+      "referenceLinkCount": 0,
+      "usage": {
+        "prompt_tokens": 61,
+        "completion_tokens": 376,
+        "total_tokens": 437,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 61
+      },
+      "prompt_tokens": 61,
+      "completion_tokens": 376,
+      "total_tokens": 437,
+      "latencyMs": 3070,
+      "latency_ms": 3070,
+      "createdAt": "2026-12-06T02:56:02.993Z",
+      "url": "https://api.deepseek.com/chat/completions",
+      "files": {
+        "prompt": "q55/prompt.txt",
+        "answer": "q55/deepseek.txt",
+        "response": "q55/deepseek_response.json",
+        "sources": "q55/deepseek_sources.json",
+        "references": "q55/deepseek_references.json"
+      }
+    }
+  ]
+}

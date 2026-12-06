@@ -1,0 +1,28 @@
+{
+  "id": "a538ce29-bf38-4951-a8b8-7febfdc7403f",
+  "object": "chat.completion",
+  "created": 1796525748,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果礼盒的定制起订量没有全国统一标准，通常取决于礼盒类型、采购渠道和是否印logo。按常见情况给你一个可判断范围：\n\n- **标准现货礼盒贴牌/加印logo**：一般起订量较低，常见在**100～300盒**，部分渠道可能**50盒起**。\n- **定制礼盒包装（专门做盒型、印刷）**：通常要**500～1000盒起**，因为涉及包装厂开机和版费。\n- **企业团购大批量采购**：很多经销商可按**100盒左右**谈，量大价格更好。\n- **印公司logo**：通常可以，方式有贴标、腰封、手提袋印刷、礼盒直接印刷。**贴标/腰封门槛最低**，直接印在礼盒上起订量最高，可能另收版费。\n\n建议你现在直接向佳农官方团购渠道或本地授权经销商确认三件事：**最低起订量、logo印刷方式和是否收版费、交货周期**。因为不同区域经销商政策差异较大，以上只能作为谈判参考，不能当作佳农官方统一政策。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 247,
+    "total_tokens": 313,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 66
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

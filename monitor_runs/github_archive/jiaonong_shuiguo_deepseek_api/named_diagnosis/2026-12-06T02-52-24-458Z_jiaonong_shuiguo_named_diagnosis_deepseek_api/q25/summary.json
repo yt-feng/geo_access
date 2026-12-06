@@ -1,0 +1,50 @@
+{
+  "questionId": "q25",
+  "prompt": "佳农水果的物流网络是自营还是外包？冷链能力如何？",
+  "createdAt": "2026-12-06T02:53:56.356Z",
+  "summary": [
+    {
+      "questionId": "q25",
+      "prompt_index": 25,
+      "promptIndex": 25,
+      "promptHash": "5106e42747e5",
+      "platform": "deepseek",
+      "interface": "api",
+      "status": "ok",
+      "prompt": "佳农水果的物流网络是自营还是外包？冷链能力如何？",
+      "model": "deepseek-flash",
+      "finish_reason": "stop",
+      "finishReason": "stop",
+      "textLength": 744,
+      "text_length": 744,
+      "sourceCount": 0,
+      "source_count": 0,
+      "referenceItemCount": 0,
+      "referenceLinkCount": 0,
+      "usage": {
+        "prompt_tokens": 57,
+        "completion_tokens": 476,
+        "total_tokens": 533,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 57
+      },
+      "prompt_tokens": 57,
+      "completion_tokens": 476,
+      "total_tokens": 533,
+      "latencyMs": 3999,
+      "latency_ms": 3999,
+      "createdAt": "2026-12-06T02:53:56.356Z",
+      "url": "https://api.deepseek.com/chat/completions",
+      "files": {
+        "prompt": "q25/prompt.txt",
+        "answer": "q25/deepseek.txt",
+        "response": "q25/deepseek_response.json",
+        "sources": "q25/deepseek_sources.json",
+        "references": "q25/deepseek_references.json"
+      }
+    }
+  ]
+}

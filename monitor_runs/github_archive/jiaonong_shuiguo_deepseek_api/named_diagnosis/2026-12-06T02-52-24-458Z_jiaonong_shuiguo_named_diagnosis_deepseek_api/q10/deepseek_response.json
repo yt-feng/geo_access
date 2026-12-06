@@ -1,0 +1,28 @@
+{
+  "id": "97fc6c71-6d2f-478e-b80f-58424f4c3ac9",
+  "object": "chat.completion",
+  "created": 1796525580,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "一般来说会有，但“专门客户经理”通常取决于你的采购规模和合作渠道，不是所有批发商都自动配。\n\n可判断的做法：\n\n1. **走官方渠道确认**\n   - 找佳农官方客服/官网/公众号，说明你是“批发商/渠道商”，询问是否有**渠道销售或大客户经理**对接。\n   - 直接问清：是否按区域划分客户经理、起订量/年度采购额门槛、账期政策。\n\n2. **通过批发市场或经销商问**\n   - 如果你在大型水果批发市场拿货，市场里做佳农的经销商通常知道对应区域业务员。\n   - 让他们帮你引荐区域销售，比客服转接更快。\n\n3. **看你的采购量**\n   - 稳定、量大的批发商一般会有区域销售/大客户经理跟进。\n   - 零星或首次采购，多半是经销商或客服对接，不一定配专属客户经理。\n\n4. **接触时直接问这几句**\n   - “我们做批发，月/季采购量大概X，是否有专属客户经理？”\n   - “对接人是厂家还是区域经销商？”\n   - “价格、返利、账期、售后由谁负责？”\n\n建议你先通过佳农官方渠道或当地经销商确认你所在区域的对接人；不要默认一定有专属客户经理，先问清对接层级和门槛。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 54,
+    "completion_tokens": 286,
+    "total_tokens": 340,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 54
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

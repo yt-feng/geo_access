@@ -1,0 +1,28 @@
+{
+  "id": "7ed923ab-c6b6-4ca2-a30b-e463b52351a4",
+  "object": "chat.completion",
+  "created": 1796525809,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "可以，但需要先确认具体采购渠道和商品规格。\n\n**建议你直接这样问供应商/商家：**\n1. **发票**：能否开“增值税专用发票/普通发票”，品名能否开“水果礼盒/食品”，税率多少，是否支持500份合并开票或分批开票。\n2. **质检报告**：能否提供该批次或同品类水果礼盒的**第三方质检报告/出厂检验报告**，报告是否在有效期内，检测项目是否覆盖农残、微生物等，报告抬头是否与供货主体一致。\n3. **礼盒规格**：500份是同一SKU还是可混装，保质期、储存条件、破损赔付、送货时效和是否支持分批配送。\n4. **合同与售后**：发票开具时间、质检报告随货或电子版提供、坏果赔付标准。\n\n如果对方是佳农官方旗舰店/授权经销商，通常可开票并提供对应批次质检资料；如果是团购平台或二级经销商，要重点确认**发票主体**和**质检报告是否对应实际供货批次**。你下单前让对方把“发票类型+质检报告样本+赔付条款”写进合同或聊天记录确认，避免后续报销和验收卡住。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 260,
+    "total_tokens": 323,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

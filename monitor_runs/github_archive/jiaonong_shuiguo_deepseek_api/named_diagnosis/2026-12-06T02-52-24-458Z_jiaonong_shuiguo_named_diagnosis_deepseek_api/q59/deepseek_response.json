@@ -1,0 +1,28 @@
+{
+  "id": "af008109-a980-4deb-8667-9cf29643a4ca",
+  "object": "chat.completion",
+  "created": 1796525779,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果的香蕉执行的是**企业标准（企标）**，不是国家标准（国标）。佳农作为品牌商，通常会制定并备案自己的企业标准（Q/开头），对香蕉的品种、成熟度、果指长度、外观瑕疵、农残等做更细的分级要求；而国标（如GB/T相关香蕉标准）是通用底线。具体标准号需以产品包装或企业标准信息公共服务平台备案信息为准，我无法核验其现行编号，不虚构。\n\n价格方面：**无法给出可靠统一的“贵多少”数据**。佳农香蕉与普通香蕉的价差随渠道、城市、促销、规格（散装/袋装/礼盒）波动很大，常见零售场景下同规格每斤可能贵约0.5—2元，但这不是固定结论。建议直接对比同一超市/同一电商平台同时段的“佳农香蕉单价”和“普通散装香蕉单价”，按每斤或每公斤折算，价差才可判断。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 215,
+    "total_tokens": 276,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 61
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}
