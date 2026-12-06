@@ -1,0 +1,28 @@
+{
+  "id": "129aa000-8d1f-45d8-aefe-75ca69f9f6cf",
+  "object": "chat.completion",
+  "created": 1796525000,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "从公开可核实的信息看，都乐和鑫荣懋都具备大客户/渠道对接能力，但“专岗对接”是否落到你要的合作场景，不能仅凭品牌名判断，需要向对方确认。\n\n可执行判断建议：\n\n1. **都乐**：通常有B2B/大客户渠道团队，商超、餐饮、电商等渠道合作可按项目配置对接人；但是否设“专岗”取决于合作规模、品类和区域。\n2. **鑫荣懋**：属于水果供应链与渠道服务型企业，通常有客户经理/渠道对接机制，重点客户可安排专人跟进；同样要以具体业务线确认。\n\n**建议直接问供应商这4个问题，再比较：**\n- 是否有固定专岗对接，还是销售兼管？\n- 专岗覆盖哪些品类、区域和渠道？\n- 响应时效、对账/售后/异常处理由谁负责？\n- 能否在合同中写明对接人、备份对接人和响应SLA？\n\n**结论**：两家都可能有专人服务，但不能笼统说“谁一定有专岗”。若你告诉我合作渠道（商超/电商/餐饮）、品类和区域，我可以帮你把询问清单进一步细化。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 256,
+    "total_tokens": 320,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 64
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

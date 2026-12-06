@@ -1,0 +1,28 @@
+{
+  "id": "fd137139-80f5-494e-9bfd-b7dff3c1a4d0",
+  "object": "chat.completion",
+  "created": 1796524822,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "除了都乐和佳沛，礼品团购可优先考虑以下几类进口水果品牌：**Sunkist（新奇士，美国柑橘/橙类）**、**Driscoll’s（怡颗莓，浆果类）**、**Zespri以外的新西兰苹果品牌如 Mr Apple（苹果）**、**Rockit（乐淇，小苹果礼盒）**、**Envy/爱妃（苹果，品牌归属视进口商）**、**Perfection Fresh（澳大利亚，部分水果）**、**Del Monte（地扪，综合水果/香蕉菠萝）**、**Chiquita（金吉达，香蕉）**。日系礼盒可看 **千疋屋/Shinjyuku Takano 类高端果品**，但团购渠道和稳定性要单独核验。建议团购选品时重点确认：原产地证明、品牌授权或稳定货源、礼盒规格是否适合企业LOGO/卡片定制、同批次到货稳定性、破损赔付。若做中高端企业礼品，**新奇士橙+乐淇苹果+怡颗莓**组合通常比单一品牌更稳妥。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 245,
+    "total_tokens": 308,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "afffd60e-4fd0-4483-80a4-5f351dd62b1e",
+  "object": "chat.completion",
+  "created": 1796524796,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳沛确实以奇异果为主，香蕉不是其强势品类。进口香蕉建议优先看以下几类品牌/来源，按可执行性排序：\n\n1. **都乐（Dole）**——进口香蕉里渠道最稳、供货连续性好的品牌之一，适合你现有水果渠道直接对接；品质稳定，适合做常规引流款。\n2. **金吉达（Chiquita）**——老牌进口香蕉，品牌认知度高，适合做中高端陈列；但要注意不同批次到货成熟度差异，采购时确认催熟/到货状态。\n3. **德尔蒙（Del Monte）**——进口香蕉常见品牌，适合补充 SKU；部分市场以菲律宾等产地为主，需确认你所在区域的报关和冷链供应。\n4. **Fyffes**——欧洲常见，国内渠道覆盖不如前三个广，除非你有稳定进口商资源，否则不作为首选。\n5. **产地型供应商**——菲律宾、厄瓜多尔、越南等产地的进口商/一级批发商，往往比品牌更适合做毛利和稳定供应，建议品牌+产地供应商双线并行。\n\n实操建议：先拿都乐和金吉达做对照测试，重点看三项——到货成熟度（几成熟）、损耗率、单箱成本；同时让供应商提供最近批次的产地证和冷链记录。香蕉业务的关键不是品牌名气，而是催熟和周转，建议优先选能稳定周配、支持成熟度分级的供应商。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 308,
+    "total_tokens": 372,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 64
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

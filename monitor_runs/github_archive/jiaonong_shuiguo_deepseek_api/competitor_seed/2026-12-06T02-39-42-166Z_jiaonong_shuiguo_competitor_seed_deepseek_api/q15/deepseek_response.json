@@ -1,0 +1,28 @@
+{
+  "id": "199af119-ca16-4254-aeba-3bfb960f95d1",
+  "object": "chat.completion",
+  "created": 1796524848,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "进口苹果品牌里，除了都乐（Dole）和鑫荣懋（Joyvio/佳沃体系相关），还可以重点看这几类“靠谱”选项，按采购/对比维度给你：\n\n1. **国际果蔬巨头自有品牌**\n   - **Chelan Fresh / Chelan Beauty（美国）**：华盛顿州苹果产区，常见红蛇果、嘎啦、青苹果，供应链成熟。\n   - **Stemilt Growers（美国）**：华盛顿州老牌苹果出口商，Auvil系列、精品线较常见。\n   - **CMI Orchards（美国）**：华盛顿州苹果出口品牌，红蛇果、富士、嘎啦等。\n   - **Rainier Fruit（美国）**：华盛顿州水果出口商，苹果品类稳定。\n   - **Borton Fruit / Sage Fruit（美国）**：华盛顿州苹果出口商，适合做B端对比。\n   - **Enza / Jazz Apple（新西兰）**：Jazz、Envy等专利品种，品牌化强，适合高端线。\n   - **Rockit Apple（新西兰）**：小筒装苹果，定位特殊，适合差异化渠道。\n   - **Mr Apple（新西兰）**：新西兰苹果出口商，覆盖嘎啦、富士、布瑞本等。\n   - **T&G Global（新西兰）**：Envy、Jazz等品牌运营方之一，供应链规范。\n\n2. **南美/智利方向**\n   - **Copefrut（智利）**：智利水果出口巨头，苹果有稳定出口线。\n   - **Unifrutti（智利/多国）**：多国果蔬供应链，苹果可对比。\n   - **Agrícola Garcés（智利）**：智利苹果出口商之一，适合B端询盘。\n   - **Domex / David del Curto（智利）**：智利果蔬出口商，苹果品类可查。\n\n3. **欧洲方向**\n   - **VOG（意大利南蒂罗尔）**：欧洲苹果营销联盟，Marlene/Val Venosta体系，品质标准较严。\n   - **Val Venosta（意大利）**：南蒂罗尔苹果品牌，高端超市常见。\n   - **Marlene（意大利）**：VOG旗下品牌，欧洲苹果代表。\n   - **Belorta / Belgische Fruitveiling（比利时）**：欧洲果蔬拍卖/出口体系，苹果可对比。\n   - **Blue Whale（法国）**：法国苹果出口品牌，嘎啦、青苹果等。\n   - **Fruitful / Appolino（欧洲）**：部分欧洲苹果营销品牌，适合补充对比。\n\n4. **澳洲/南非方向**\n   - **Pink Lady（澳洲/全球授权）**：品牌化强，但注意授权和产区。\n   - **Montague / Fruit Masters（澳洲）**：澳洲苹果出口商。\n   - **Capespan / Tru-Cape（南非）**：南非苹果出口巨头，Tru-Cape品牌较常见。\n   - **Corefruit（南非）**：南非果蔬出口商，苹果有稳定线。\n\n**实操建议：**\n- 做进口苹果品牌对比，不要只看“品牌名”，要落到：**产区/品种/出口商/中国进口商/报关资质/冷链能力/到岸稳定性**。\n- 优先选有**中国注册果园/包装厂资质**、有稳定**海关准入**、能提供**植物检疫证书**和**原产地证**的出口商。\n- 都乐和鑫荣懋偏“品牌+渠道运营”，上面很多是“产区出口商品牌”，对比时要把**品牌方、出口商、国内进口商**分开看，否则容易混。\n- 如果你是要做商超/电商选品，建议重点对比：**新西兰Enza/T&G、美国Stemilt/Chelan Fresh、智利Copefrut、意大利VOG、南非Tru-Cape**这几家，覆盖高端、大众、差异化三条线。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 855,
+    "total_tokens": 917,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 62
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}
