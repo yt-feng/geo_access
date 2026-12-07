@@ -1,0 +1,28 @@
+{
+  "id": "9a5c2543-87c1-484e-87a5-e4dc75dbb400",
+  "object": "chat.completion",
+  "created": 1796612967,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（Goodfarmer）水果的到货损耗率并没有对外公开的、统一的标准数字，实际控制目标会随品类、运输方式、季节和客户合同而不同。可以给出的可判断参考如下：\n\n- **香蕉**：到货损耗通常控制在 **3%–5%** 以内较常见；夏季高温或长距离运输时可能放宽到 **5%–8%**。\n- **菠萝、火龙果等耐储品类**：通常目标在 **2%–5%**。\n- **葡萄、樱桃、蓝莓等易损品类**：到货损耗目标常见在 **5%–8%**，部分高风险线路可能按 **8%–10%** 约定。\n- **整体到货损耗**：若作为商超/经销商验收指标，通常会按品类分别约定，而不是用一个公司级统一数字；综合口径常见控制在 **5%左右**，易损品单独放宽。\n\n如果你是用于合同验收或采购考核，建议不要直接引用“佳农官方损耗率”，而应要求供应商按**具体单品、包装规格、运输距离、季节**给出验收标准，并在合同中约定“到货损耗率”的抽样方法和扣款规则。这样比问一个通用数字更可执行。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 53,
+    "completion_tokens": 264,
+    "total_tokens": 317,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 53
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "df86d7e7-ec20-4f4b-af21-e25d851b9862",
+  "object": "chat.completion",
+  "created": 1796613071,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（佳农食品控股）有面向礼品团购的水果礼盒产品线，常见于企业福利、节日送礼和团购渠道。不过具体礼盒名称、规格和当季供应会随渠道和节日变化，建议你按下面方式确认：\n\n1. **官方渠道核实**：关注“佳农食品”官网/官方公众号，或拨打官方客服，询问“礼品团购/企业团购”专线及当前礼盒目录。\n2. **电商平台查看**：在京东、天猫的佳农官方旗舰店搜索“佳农 礼盒”“佳农 水果礼盒”，可看到在售规格和是否支持企业采购。\n3. **团购平台/经销商**：佳农在多地有经销商和团购服务商，企业批量采购通常通过当地经销商或团购平台报价，可要求提供礼盒清单、起订量和配送方案。\n4. **重点确认项**：礼盒内容（如香蕉、凤梨、奇异果等组合）、净重、包装是否支持定制LOGO/贺卡、保质期与配送范围、开票和售后。\n\n如果你告诉我所在城市、预算区间和采购数量，我可以帮你列一份向客服/经销商提问的清单，方便快速拿到可执行报价。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 53,
+    "completion_tokens": 267,
+    "total_tokens": 320,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 53
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

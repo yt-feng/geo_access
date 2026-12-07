@@ -1,0 +1,28 @@
+{
+  "id": "0dea27ce-1be8-49e9-8eaf-2460f2dff901",
+  "object": "chat.completion",
+  "created": 1796613181,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果的物流不是单一模式：干线运输以第三方冷链承运为主，城市配送和部分重点客户/仓储节点会用自有或长期合作车队，三通一达这类普通快递通常只用于少量非冷链、低时效要求的电商小件，不是其主渠道。\n\n冷链覆盖率方面，佳农没有公开统一口径的“覆盖率”数据，无法给出准确百分比。可判断的是：其主营进口香蕉、菠萝、提子等生鲜品类，干线到仓基本依赖冷藏/控温运输，冷链覆盖重点在“产地—港口/口岸—区域仓—大客户”链路；末端到店/到家环节是否全程冷链，取决于渠道和区域，不能一概而论。若要核验，建议直接看其招股书/年报中的物流模式描述，或向佳农官方客服/销售确认具体品类的运输温控和末端交付标准。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 185,
+    "total_tokens": 243,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 58
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

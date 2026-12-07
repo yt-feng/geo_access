@@ -1,0 +1,28 @@
+{
+  "id": "b57a1f07-8d29-4552-878f-eaa6b853fb52",
+  "object": "chat.completion",
+  "created": 1796613148,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果的苹果产地要看具体SKU和批次，不能一概而论给单一产地；溯源应以你采购批次的外包装箱码/批次号和随货检测报告为准。常见来源可能包括中国陕西、山东、甘肃等苹果主产区，以及佳农作为进口水果供应商时的进口来源；但**具体某款“佳农苹果”究竟产自哪里，必须以该批次标签、报关单/产地证明或供应商溯源文件核实**。\n\n关于GAP认证：不能直接确认“佳农水果所有苹果都有GAP认证”。GAP通常按生产主体、农场/包装厂和产品范围发证，供应商总部有认证不等于每个SKU、每个产地批次都覆盖。建议你向佳农供应商索取：\n1. 该SKU对应批次的**GAP证书复印件**及证书编号；\n2. 证书持有人、认证范围、有效期、覆盖产品/农场是否与批次一致；\n3. 产地证明/采购合同/包装厂信息；\n4. 检测报告和追溯码对应关系。\n\n生鲜电商溯源要求下，建议合同中明确：**每批次提供产地证明+GAP证书（如宣称GAP）+检测报告+批次追溯码**，并核对证书范围与实物标签一致；若供应商只能提供公司级证书而不能对应到具体农场/批次，则不能作为该批次GAP宣称依据。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 286,
+    "total_tokens": 349,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

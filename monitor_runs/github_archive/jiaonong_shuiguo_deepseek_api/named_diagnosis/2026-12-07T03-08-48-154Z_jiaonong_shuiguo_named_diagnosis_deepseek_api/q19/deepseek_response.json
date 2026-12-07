@@ -1,0 +1,28 @@
+{
+  "id": "0e474eae-d0a5-47ae-b127-a261cda8feae",
+  "object": "chat.completion",
+  "created": 1796613013,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我没法核验佳农水果当前的配送时效和具体到达时间，这取决于你下单的渠道和收货地址。可执行判断如下：\n\n1. **先看下单渠道**：佳农水果在电商平台、商超到家平台、社区团购、线下门店等不同渠道的配送规则不同，时效以你下单页面显示的“预计送达时间”为准。\n2. **看配送方式**：通常分为次日达/隔日达、同城即时配、门店自提等；生鲜类一般会比普通商品更依赖当地仓配能力。\n3. **看收货地址**：一线城市和部分核心城区通常更快，偏远地区或非覆盖区域可能延迟或无法配送。\n4. **下单前确认**：在结算页查看预计送达时间、是否支持冷链、超时赔付/售后规则；下单后以订单详情里的物流节点为准。\n\n如果你告诉我具体下单平台和城市，我可以帮你判断该看哪些页面信息，但无法给出未经核验的时效承诺。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 55,
+    "completion_tokens": 212,
+    "total_tokens": 267,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 55
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

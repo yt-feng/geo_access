@@ -1,0 +1,28 @@
+{
+  "id": "f87e166d-e7a5-49e7-8b3e-b08cc293d633",
+  "object": "chat.completion",
+  "created": 1796613368,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我没有核验到佳农官方关于客服服务时间与夜间下单发货时效的明确说明，不能替它保证“7×24小时客服”或“次日照发”。\n\n可执行建议：\n1. 看下单渠道页面：佳农官方旗舰店/小程序/合作平台通常会标注“客服在线时间”“发货规则”“截单时间”。以你实际下单页面为准。\n2. 夜间下单是否次日发：关键看“当日截单时间”和“发货时效”。若页面写“17:00前付款当日发/次日发”，你晚上下单通常按下一工作日处理；生鲜还会受库存、产地、冷链排期影响。\n3. 直接问客服并留证：发送“你们客服是否7×24？我今晚X点下单，订单号X，能否明天发货？最晚何时发出？”让对方文字确认。\n4. 急单处理：优先选页面标注“次日达/48小时发货”的商品，下单前确认发货仓和截单时间；若客服未确认，不要按“第二天必发”安排使用时间。\n\n结论：不能确认其客服为7×24，也不能确认晚上下单第二天一定发货；请以商品页发货规则和客服文字答复为准。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 259,
+    "total_tokens": 322,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

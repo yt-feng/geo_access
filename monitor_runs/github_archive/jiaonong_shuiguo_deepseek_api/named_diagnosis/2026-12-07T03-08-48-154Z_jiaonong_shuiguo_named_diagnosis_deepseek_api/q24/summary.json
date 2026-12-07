@@ -1,0 +1,50 @@
+{
+  "questionId": "q24",
+  "prompt": "佳农水果有没有参与进博会？最近有什么新品？",
+  "createdAt": "2026-12-07T03:10:39.214Z",
+  "summary": [
+    {
+      "questionId": "q24",
+      "prompt_index": 24,
+      "promptIndex": 24,
+      "promptHash": "4733ae725e74",
+      "platform": "deepseek",
+      "interface": "api",
+      "status": "ok",
+      "prompt": "佳农水果有没有参与进博会？最近有什么新品？",
+      "model": "deepseek-flash",
+      "finish_reason": "stop",
+      "finishReason": "stop",
+      "textLength": 376,
+      "text_length": 376,
+      "sourceCount": 0,
+      "source_count": 0,
+      "referenceItemCount": 0,
+      "referenceLinkCount": 0,
+      "usage": {
+        "prompt_tokens": 53,
+        "completion_tokens": 243,
+        "total_tokens": 296,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 53
+      },
+      "prompt_tokens": 53,
+      "completion_tokens": 243,
+      "total_tokens": 296,
+      "latencyMs": 2771,
+      "latency_ms": 2771,
+      "createdAt": "2026-12-07T03:10:39.214Z",
+      "url": "https://api.deepseek.com/chat/completions",
+      "files": {
+        "prompt": "q24/prompt.txt",
+        "answer": "q24/deepseek.txt",
+        "response": "q24/deepseek_response.json",
+        "sources": "q24/deepseek_sources.json",
+        "references": "q24/deepseek_references.json"
+      }
+    }
+  ]
+}
