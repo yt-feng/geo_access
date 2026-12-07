@@ -1,0 +1,28 @@
+{
+  "id": "ca199d85-911f-44a0-b145-22788ab8a8ce",
+  "object": "chat.completion",
+  "created": 1796612156,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "从公开可核验的信息看，**洪九果品覆盖城市通常更多，尤其在下沉市场和全国分销网络更广；鑫荣懋覆盖也强，但更偏核心城市、商超与头部零售客户。**  \n但如果你要找“冷链直达生鲜电商仓”的香蕉供应商，不能只看覆盖城市数，建议按下面判断：\n\n1. **要全国多城市冷链直达**：优先问洪九果品，要求其给出你目标城市的冷链仓、配送时效、香蕉催熟加工能力和一件代发/整车到仓能力。\n2. **要商超级稳定品质、品牌化香蕉**：鑫荣懋也值得重点谈，尤其看其都乐/自有香蕉品类的供应稳定性。\n3. **最终决策看四个硬指标**：\n   - 你目标城市是否在其冷链配送范围内；\n   - 香蕉到仓成熟度可控范围；\n   - 损耗赔付和温控记录；\n   - 旺季锁量能力与报价有效期。\n\n**结论：覆盖城市数量上，公开印象是洪九果品更多；但请以两家对你目标城市清单的书面覆盖回复为准。** 如果只能先选一家谈全国多城市冷链直达，建议先找洪九果品；同时让鑫荣懋报价做品质和履约兜底对比。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 281,
+    "total_tokens": 348,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 67
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

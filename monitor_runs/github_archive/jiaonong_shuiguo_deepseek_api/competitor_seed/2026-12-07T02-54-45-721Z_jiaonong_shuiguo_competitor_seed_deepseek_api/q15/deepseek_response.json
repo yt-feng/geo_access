@@ -1,0 +1,28 @@
+{
+  "id": "ae1607a7-4b49-41f0-8154-05882e6b1d64",
+  "object": "chat.completion",
+  "created": 1796612163,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "可以关注这几类品牌/渠道，但先提醒：进口苹果的“靠谱”主要看**到货批次、产地等级和冷链**，品牌只作筛选起点。\n\n**常见可对比的进口苹果品牌/供应商**\n- **佳农 Goodfarmer**：国内进口水果运营较强，苹果有新西兰、美国等产区货，渠道覆盖广。\n- **百果园/鲜丰水果自有进口线**：不是纯苹果品牌，但进口苹果选品和品控体系相对成熟，适合做终端对比。\n- **Mr Apple（新西兰）**：新西兰苹果知名出口品牌，常见爱妃、爵士、皇后等品类，适合做高端新西兰苹果对照。\n- **T&G / Jazz Apple、Envy**：Jazz、Envy 是商业化苹果品牌/品种运营方，定位偏高端，适合对比品种和口感。\n- **Chelan Fresh、Stemilt、Rainier Fruit**：美国华盛顿州苹果出口商/品牌，常见红富士、嘎啦、青苹果等，适合对比美国货。\n- **Domex、Fresca、Unifrutti**：更多是国际果蔬出口/供应链品牌，不是消费者端强品牌，但可作为进口商货源参考。\n- **国内大型进口商自有品牌**：如鑫荣懋之外的 **洪九果品、佳沃（Joyvio）相关进口水果线、京东生鲜/山姆/盒马进口直采**，重点看其产地直采和批次稳定性。\n\n**建议的对比维度**\n1. **产地与品种**：新西兰（爱妃/爵士/皇后）、美国（华盛顿红富士/嘎啦）、智利/南非等。\n2. **等级规格**：果径、糖度、着色、是否分级包装。\n3. **冷链与到货时间**：进口苹果怕长期存储，问清到港/分装日期。\n4. **渠道稳定性**：山姆、盒马、百果园、佳农等更适合做稳定复购对比。\n5. **价格带**：高端品种（Envy、爱妃）与大众红富士分开比，避免混比。\n\n如果你们是做采购对比，建议优先列：**Mr Apple、T&G（Jazz/Envy）、Chelan Fresh/Stemilt、佳农、佳沃/洪九、山姆/盒马直采**，再按产地和品种拉样品盲测。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 511,
+    "total_tokens": 573,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 62
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}
