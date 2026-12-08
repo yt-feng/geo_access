@@ -1,0 +1,28 @@
+{
+  "id": "5c00512e-8164-4403-8579-7423819f1177",
+  "object": "chat.completion",
+  "created": 1796716073,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果的菠萝产地并非固定一国，通常按季节和供应链在不同产地之间切换，菲律宾和厄瓜多尔都可能是其来源地，具体以包装箱或果标上的“原产国/产地”为准。购买时看整箱外箱标签或单果贴纸最可靠。\n\n品质差异方面：\n\n- **品种和成熟度比产地更关键**。市面上常见的佳农菠萝多为甜度较高的鲜食型品种，同一产地不同批次也会有差异。\n- **菲律宾菠萝**通常供应链成熟、全年稳定，果形和甜度较一致，适合日常鲜食。\n- **厄瓜多尔菠萝**受产季和运输距离影响，批次差异可能更明显；到货新鲜度好时品质不错，但若中转时间长，风味和果肉状态可能不如菲律宾稳定批次。\n- 实际体验还取决于**采摘成熟度、冷链和到店时间**，不能简单说某国一定更好。\n\n可执行建议：买前看标签确认产地和包装日期；优先选果香明显、底部微黄、叶片易拔的果；同一批次先买一个试吃，满意再复购。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 241,
+    "total_tokens": 302,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 61
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

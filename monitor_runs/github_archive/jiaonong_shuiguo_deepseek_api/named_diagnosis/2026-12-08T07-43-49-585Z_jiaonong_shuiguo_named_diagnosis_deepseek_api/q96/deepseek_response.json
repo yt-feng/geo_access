@@ -1,0 +1,28 @@
+{
+  "id": "a938d6f3-20a6-46a2-967f-8ad98a9d67f3",
+  "object": "chat.completion",
+  "created": 1796716290,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果（Goodfarmer）目前没有公开可查的面向第三方生鲜电商的开放平台和公开 API 文档。这类水果品牌商/供应链企业通常走的是 B2B 订货系统或 EDI/接口对接，且多为定向开放、需商务签约后由对接经理提供文档，不会在官网公开接口。\n\n可执行建议：\n\n1. **先走商务确认**：联系佳农的销售/大客户或电商渠道负责人，明确问三件事——是否有开放平台、是否支持 API/EDI 对接、对接由哪个系统商承接（很多品牌实际用的是第三方 SaaS 订货系统）。\n2. **确认对接形态**：品牌商常见的是「商品/库存/价格查询 + 下单 + 订单状态回传」这几类接口，也可能只提供 FTP/Excel 对账。先问清是 API、EDI 还是文件交换。\n3. **要文档的路径**：文档一般由对方技术对接人通过邮件或对接群提供，需签保密协议（NDA）；不要在公开渠道等文档。\n4. **准备你方信息**：提前整理好你的系统类型、需要的接口清单（商品主数据、库存、价格、下单、发货/物流、售后）、调用频率、鉴权方式要求，方便对方快速评估。\n5. **兜底方案**：如果对方暂无 API，可先用人工/Excel 或通过其经销商的系统对接，避免项目卡死。\n\n我无法核验具体接口地址和文档链接，所以不提供虚构来源；建议以佳农官方商务渠道的答复为准。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 333,
+    "total_tokens": 395,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 62
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

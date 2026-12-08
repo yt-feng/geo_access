@@ -1,0 +1,28 @@
+{
+  "id": "ba8445f9-49b5-4d87-9170-2534e580e212",
+  "object": "chat.completion",
+  "created": 1796716134,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "可以，但需要先确认具体供应商和货品来源。通常这类团购可以做到：\n\n1. **发票**：可以开，常见为增值税普通发票或专用发票。需要你提供开票抬头、税号、开户行及账号等信息；专票还要确认对方是否为一般纳税人。\n2. **质检报告**：佳农水果礼盒一般可提供批次对应的质检报告或产地/农残检测报告。需要确认礼盒内水果品类、生产日期/批次，报告通常按批次提供，不一定是“每个礼盒一张”。\n\n建议你下单前让对方书面确认这三点：\n- 500份对应哪个批次，质检报告能否随货或发货前提供；\n- 发票类型、税率、开票时间（是否随货/月结）；\n- 礼盒内单品清单和规格，避免报告与实物批次不一致。\n\n如果你把供应商名称或采购渠道发我，我可以帮你整理一份要问对方的确认清单。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 200,
+    "total_tokens": 263,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}
