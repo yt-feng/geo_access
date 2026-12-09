@@ -1,0 +1,28 @@
+{
+  "id": "c0ad34eb-f29b-43e3-b5ef-ddec3a60bf8c",
+  "object": "chat.completion",
+  "created": 1796796951,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我没有可核验的实时报价，不能直接断言洪九果品和鑫荣懋谁更便宜；而且两家都以渠道/直采/经销为主，批发市场终端价往往取决于当天到货、等级、熟度、包装和起批量。\n\n可执行判断方法：\n\n1. **同规格比价**：锁定同一品种（如巴西蕉/国产蕉）、同一等级、同一净重（如13kg/箱）、同一熟度，分别问“毛重/净重、箱费、损耗、账期、起批量、送到价/自提价”。\n2. **看批发市场到货价而非品牌名**：直接问当地批发市场档口当天同一批货的“开票价”和“散批价”，品牌只作为稳定性和售后参考。\n3. **小批量试单**：各拿1–2箱同条件试单，按“净果成本=总价÷净重”和损耗率比较，避免只看箱价。\n4. **关注费用结构**：洪九、鑫荣懋的价格优势常被运费、账期、返利、次果处理政策抵消，必须算到落地成本。\n5. **区域差异很大**：产地仓、销地仓、冷链覆盖不同，同一品牌在不同城市价差可能大于两个品牌之间的价差。\n\n建议你向当地经销商同时索取**当日同规格报价单**，用净重单价和落地总成本对比；没有当天报价前，不宜下结论。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 316,
+    "total_tokens": 378,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 62
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

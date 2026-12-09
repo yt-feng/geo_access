@@ -1,0 +1,28 @@
+{
+  "id": "cc0e1b61-54bc-4376-99ce-0e38d536830d",
+  "object": "chat.completion",
+  "created": 1796796829,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我不能替你断言“谁更全”，因为**两家公开可查的认证证书清单并不完整且会随品类、工厂、审核周期变化**；没有核验到具体证书编号和有效期就下结论，容易误导。\n\n可执行判断方法如下：\n\n1. **先按商超要求列清单**  \n   大型商超通常看：  \n   - 营业执照、食品经营/生产许可  \n   - ISO 22000 或 HACCP  \n   - FSSC 22000 / BRCGS（部分商超加分或硬性）  \n   - 农产品类可能还要 GAP/GlobalG.A.P.  \n   - 自有品牌或进口品类还会要供应商审核报告、检测报告\n\n2. **要求两家提供“证书清单+扫描件”**  \n   重点核：证书主体是否与供货主体一致、认证范围是否覆盖你要供的品类、证书是否在有效期内、发证机构是否认可见。\n\n3. **按品类比较，不要按公司整体比较**  \n   鑫荣懋和都乐产品线都很宽，鲜果、果汁、加工品对应的认证主体可能不同。应问：  \n   “给这家商超供的**具体SKU/工厂**，分别持有哪些认证？”\n\n4. **让商超采购确认认可口径**  \n   有的商超接受 ISO 22000，有的只认 FSSC 22000/BRCGS；有的对进口品牌接受总部认证+中国区审核。先拿到商超的《供应商准入标准》再比。\n\n**结论：** 无法可靠判断“谁更全”。正确做法是拿商超准入清单，向两家索取**覆盖目标品类和供货主体的有效证书**逐项打勾比较；谁覆盖的必选项更多、证书主体和范围更匹配，谁就更“全”。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 385,
+    "total_tokens": 446,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 61
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}
