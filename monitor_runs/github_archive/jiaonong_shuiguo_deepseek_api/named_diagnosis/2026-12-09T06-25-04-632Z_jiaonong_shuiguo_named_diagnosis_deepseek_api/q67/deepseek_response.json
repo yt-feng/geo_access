@@ -1,0 +1,28 @@
+{
+  "id": "8a9d1687-9137-4537-a722-0403e370dcd1",
+  "object": "chat.completion",
+  "created": 1796797881,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我无法核验佳农水果当前官方客服的具体服务时段，所以不能确认它是否7x24小时，也不能保证周末下单一定有人处理。建议你按下面方式快速判断：\n\n1. **看你下单的渠道**：如果是京东、天猫、抖音、美团/饿了么等平台，周末下单通常由平台和店铺客服值班处理，但发货、审单可能顺延到工作日；以商品页/店铺公告为准。\n2. **直接问在线客服**：在店铺聊天窗口问两句——“周末下单今天能审单发货吗？”“客服是否24小时在线？”保留聊天记录。\n3. **查官方渠道**：看佳农官网/官方公众号/官方旗舰店的“服务时间”公告，或拨打官方客服电话确认。\n4. **急单处理**：优先选平台标注“当日发/次日达”的商品，并在下单后立即联系店铺客服确认；若无人回复，走平台客服介入。\n\n结论：**不能确认7x24小时，也不能保证周末有人处理；以你实际下单店铺的公告和客服回复为准。**"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 228,
+    "total_tokens": 288,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 60
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

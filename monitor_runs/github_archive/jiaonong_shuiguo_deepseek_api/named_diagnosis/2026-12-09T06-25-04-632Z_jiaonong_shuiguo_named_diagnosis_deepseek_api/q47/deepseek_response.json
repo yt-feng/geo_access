@@ -1,0 +1,28 @@
+{
+  "id": "c0befd76-b0e9-485a-8058-35df3abfe6c2",
+  "object": "chat.completion",
+  "created": 1796797764,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（Goodfarmer）水果的苹果产地并非单一固定：其苹果多来自国内主产区及部分进口来源，常见包括山东（烟台/栖霞等）、陕西（洛川等）、甘肃等产区，也有进口苹果（如新西兰、美国等）按季节和品类供应。具体到某一批次/SKU的产地，应以包装标签、随货检测报告和供应商提供的产地证明为准。\n\n关于GAP认证：佳农作为大型果蔬供应商，通常会有GlobalG.A.P./ChinaGAP等认证或对其合作基地提出认证要求，但是否“该批次苹果”具备GAP，需要看具体产品线和供应商。建议你向佳农业务对接人索要：①该SKU的GAP证书（证书编号、认证机构、有效期、覆盖范围/基地）；②产地证明或基地备案；③批次检测报告；④追溯码/批次对应关系。拿到证书后在认证机构官网核验证书编号和覆盖产品，才能满足生鲜电商溯源要求。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 213,
+    "total_tokens": 276,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

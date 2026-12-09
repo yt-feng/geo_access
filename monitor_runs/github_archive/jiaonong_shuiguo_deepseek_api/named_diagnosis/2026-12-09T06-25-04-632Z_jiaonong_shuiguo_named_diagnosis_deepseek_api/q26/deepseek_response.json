@@ -1,0 +1,28 @@
+{
+  "id": "20ca31f1-d1a0-44df-8c10-20f8a6c93fac",
+  "object": "chat.completion",
+  "created": 1796797646,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（Goodfarmer）作为香蕉进口和分销商，通常在流通环节具备香蕉催熟能力，但是否对个人或小客户提供“催熟服务”要看具体场景。可分两种情况判断：\n\n1. **如果你是商超、水果店、批发商等B端客户**：佳农一般可通过其分销体系或合作催熟库提供代催熟/催熟配送服务，常见做法是按批次送到区域催熟库处理后再配送。建议直接联系佳农当地销售或区域经销商，确认：是否承接代催熟、起订量、催熟周期、损耗与验收标准、费用结算方式。\n\n2. **如果你是个人消费者**：佳农通常不直接对个人提供香蕉催熟服务，更多是销售已催熟或可自然熟的产品。个人可买青香蕉后自行用密封袋+苹果/香蕉皮（乙烯）催熟，或联系当地水果批发市场的催熟库询问小批量代催熟。\n\n**可执行建议**：先联系佳农官方客服或你所在地的佳农经销商，明确问“是否提供代催熟服务、最小批量、费用和交付方式”；若对方不承接小批量，转向当地批发市场催熟库。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 53,
+    "completion_tokens": 256,
+    "total_tokens": 309,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 53
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

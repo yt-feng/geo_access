@@ -1,0 +1,28 @@
+{
+  "id": "7ec2cbc0-6be2-4c38-90b0-7874bc719da9",
+  "object": "chat.completion",
+  "created": 1796797707,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我无法确认佳农是否提供菠萝锁价合同、或能否锁定半年价格——这属于具体企业的商务政策，没有可核验的公开来源，我不应替你猜测。\n\n可执行的判断路径：\n\n1. **直接问对口径**：联系佳农官方客服/区域销售，明确问三件事：\n   - 是否支持菠萝“锁价合同/远期定价协议”；\n   - 锁价期限（半年是否可谈）、锁价基准（固定单价还是挂钩指数/产地价）；\n   - 锁价对应的量、规格、交货节奏、违约与调价条款。\n\n2. **看合同类型**：生鲜行业常见的是“框架协议+阶段性定价”或“保底价+浮动价”，真正半年固定价较少，因为菠萝受产季、天气、海运/陆运成本影响大。若对方说能锁，重点核对：\n   - 是否含运费、损耗、包装；\n   - 锁价是否附带最低采购量；\n   - 产地涨价/缺货时是否有不可抗力或调价窗口。\n\n3. **替代方案**：若佳农不接受半年锁价，可谈“季度锁价+月度滚动”，或同时向其他菠萝供应商询价做对比，降低单一供应商依赖。\n\n建议你先拿到佳农的书面报价条款再判断，口头承诺不算锁价。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 284,
+    "total_tokens": 342,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 58
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

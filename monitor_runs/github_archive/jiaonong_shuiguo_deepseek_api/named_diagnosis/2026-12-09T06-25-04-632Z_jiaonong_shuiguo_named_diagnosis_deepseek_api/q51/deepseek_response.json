@@ -1,0 +1,28 @@
+{
+  "id": "72e90236-2bf6-406b-bbe9-8c7a8492d67a",
+  "object": "chat.completion",
+  "created": 1796797791,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "具体起订量和logo印制要看你选的礼盒规格、采购渠道和当季政策，我无法核验佳农当前的最小起订量，不能给你一个准确数字。可按下面方式快速确认并判断：\n\n1. **直接问佳农官方团购/大客户渠道**  \n   问清三件事：  \n   - 你选的那款礼盒（品类、规格、箱规）最小起订量是多少  \n   - 是否支持企业logo定制，起订门槛和加价多少  \n   - logo印在哪里（外箱、礼盒、贴纸/腰封）、是否收版费、打样周期和费用\n\n2. **常见判断标准**  \n   - 水果礼盒定制通常按“箱/件”起订，不是按单个礼盒；节日旺季门槛可能更高。  \n   - 公司logo常见做法有：外箱印刷、礼盒印刷、贴纸/腰封/吊牌。若起订量不够，优先用**贴纸或腰封**，成本低、门槛低。  \n   - 若对方说可印logo，务必确认是否含**打样确认**、色差范围、最低加价和交货期。\n\n3. **建议你向渠道方要一份书面报价单**，至少包含：起订量、单价、logo工艺及费用、打样费、交期、破损赔付和退换规则。这样可执行、可对比。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 306,
+    "total_tokens": 372,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 66
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

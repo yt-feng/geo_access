@@ -1,0 +1,28 @@
+{
+  "id": "61b49c07-95e8-4a73-a263-2fa79105cdfa",
+  "object": "chat.completion",
+  "created": 1796798061,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（佳农食品控股/Goodfarmer）目前**没有面向第三方生鲜电商公开的开放平台或公开API文档**。我不能确认存在“佳农开放平台”这个入口，也不能给你编一个文档链接。\n\n可执行建议：\n\n1. **先确认对接层级**：佳农更多是品牌方/供货方，实际系统对接通常走其**经销商、区域代理商或供应链服务商**的ERP/订单系统，不一定由佳农总部直接提供API。\n2. **直接问对接人**：向你的佳农商务/销售对接人要三样东西——①是否有开放平台；②是否有API/EDI对接方案；③对接主体是佳农总部还是其经销商/仓储物流服务商。要求提供接口文档PDF和测试环境。\n3. **常见替代方案**：如果对方无标准API，通常用**Excel/CSV订单回传、FTP/SFTP、邮件订单、EDI**，或通过其合作的**WMS/TMS/ERP服务商**做系统对接。先问清楚他们现在给大客户用哪种方式。\n4. **商务合同里写清**：接口范围（商品、库存、价格、订单、发货、售后）、调用频率、鉴权方式、测试与上线时间、故障响应SLA。\n5. **不要轻信第三方“佳农API文档”**：网上流传的多为无关或过期资料，以对方商务书面确认为准。\n\n如果你能告诉我你对接的是佳农总部还是某个区域经销商、以及你方用的是哪套ERP/OMS，我可以帮你列一份具体的对接问题清单和字段核对表。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 341,
+    "total_tokens": 403,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 62
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}
