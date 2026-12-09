@@ -1,0 +1,28 @@
+{
+  "id": "3ab7ea3d-d8fa-4534-9bf8-58cfaac2c86a",
+  "object": "chat.completion",
+  "created": 1796795535,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "这四项不是同权重，香蕉店小、周转快时，建议排序是：**坏果率 ＞ 熟度 ＞ 送货速度 ＞ 价格**。\n\n- **坏果率最重要**：香蕉损耗高，坏果多会直接吃掉毛利；小水果店经不起一批货烂掉。优先选坏果率稳定、可退换的供应商。\n- **熟度看销售节奏**：刚进货最好偏生一点，店里能放两三天慢慢转黄；如果当天就要卖，才选已熟可售的。熟度不匹配比价格贵更伤。\n- **送货速度要够用即可**：香蕉周转快，但小批量高频补货更关键；只要能在你需要补货的时段送到，不必为“最快”多付明显溢价。\n- **价格放最后**：低价但坏果率高、熟度不合适，综合成本反而更高。应比“到店可售成本”，不是只比进价。\n\n实操上：先固定1—2家坏果率低、可退换的供应商；按天气和销量定熟度；价格在同坏果率、同熟度、同送货条件下再比。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 252,
+    "total_tokens": 315,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

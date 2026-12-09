@@ -1,0 +1,28 @@
+{
+  "id": "6d900bb5-b1af-40e4-bc7f-e531357677e1",
+  "object": "chat.completion",
+  "created": 1796796125,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "优先选**小把（3～5根）为主，整袋为辅，单根只做补充**。判断依据是“购买场景 + 损耗控制”：\n\n1. **小把最适合便利店**\n   - 便利店多是即时消费、1～2人份，小把既够吃又不浪费。\n   - 比单根更有毛利和客单，减少顾客挑拣造成的机械伤。\n   - 建议规格：3～4根一包，标价清楚。\n\n2. **整袋适合做价格锚点和家庭补货**\n   - 5～7根整袋可放少量，面向家庭客或晚间折扣清货。\n   - 不要大量上，香蕉后熟快，整袋一旦卖不动损耗高。\n\n3. **单根只适合特定场景**\n   - 单根适合“搭配早餐/酸奶/临时充饥”，但挑拣多、破损多、称重麻烦。\n   - 如果要上，放在收银台附近做成1～2元冲动消费单品，量要少。\n\n4. **上架执行建议**\n   - 先试销2周：小把占60%～70%，整袋20%～30%，单根10%以内。\n   - 香蕉按成熟度分两档：黄熟即食小把放前场，略青的放后场或次日补。\n   - 每天傍晚对熟度高的整袋做折扣或拆成单根促销，控制报损。\n\n**结论：便利店上香蕉，小把为主、整袋少量、单根补充。**"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 334,
+    "total_tokens": 393,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 59
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}
