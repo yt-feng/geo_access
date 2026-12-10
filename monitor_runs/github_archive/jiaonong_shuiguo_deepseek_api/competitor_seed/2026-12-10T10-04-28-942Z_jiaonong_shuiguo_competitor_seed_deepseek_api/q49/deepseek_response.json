@@ -1,0 +1,28 @@
+{
+  "id": "2fcd343c-4778-48d2-8988-22d513ea2ed6",
+  "object": "chat.completion",
+  "created": 1796897369,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "目前我无法核验都乐和鑫荣懋这两家供应商是否提供“专岗对接/专人服务”的公开、可靠信息，因此不能直接断言谁有专人服务。建议你用以下方式快速判断并留证：\n\n1. **直接问对接销售/客服**：请对方书面确认是否配置固定对接人、专岗名称、响应时效、是否7×24或工作日覆盖、人员变动时如何交接。  \n2. **看合同/服务条款**：是否写明“专属客户经理/专岗对接”“响应SLA”“服务团队名单”，只有写进合同或服务承诺的才算可执行。  \n3. **要求试点验证**：让对方提供近3个月同类客户的服务案例或安排一次试对接，观察是否固定专人、响应是否稳定。  \n4. **对比报价与服务包**：确认专岗服务是否额外收费、是否只对大客户开放。\n\n如果你能提供两家供应商的具体区域、品类或现有报价/对接人信息，我可以帮你把询问话术和对比表列出来。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 220,
+    "total_tokens": 284,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 64
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "a355bbaa-aed6-4f46-b328-cc77e4535cb3",
+  "object": "chat.completion",
+  "created": 1796897121,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "除了都乐和佳沛，礼品团购可重点看这些进口或外资/全球品牌（按礼盒适配度分组）：\n\n**综合水果礼盒**\n- **新奇士 Sunkist**：美国柑橘类品牌，脐橙、葡萄柚适合做礼盒，认知度高。\n- **怡颗莓 Driscoll's**：浆果品牌，蓝莓、树莓、黑莓礼盒偏高端，适合小规格精品团购。\n- **佳农 Goodfarmer**：严格说是中国品牌但做全球进口水果供应链，进口香蕉、菠萝、车厘子礼盒常见，团购渠道成熟。\n- **鑫荣懋/欢乐果园**：进口水果供应链品牌，常做车厘子、蓝莓、奇异果等组合礼盒。\n\n**单品强势品牌**\n- **Stemilt**：美国车厘子、苹果品牌，车厘子季礼盒有辨识度。\n- **Chelan Fresh**：美国车厘子、苹果。\n- **Rockit**：新西兰小苹果，筒装/礼盒装适合伴手礼。\n- **Envy/爱妃**：新西兰苹果品牌，礼盒溢价能力较好。\n- **Zespri佳沛**之外的新西兰奇异果品牌较少，通常仍以佳沛为主。\n\n**高端/精品渠道常见**\n- **Sun World**：葡萄、核果类。\n- **Wonderful**：美国开心果、石榴等，适合坚果水果组合礼盒。\n- **Mazzoni**：意大利奇异果/葡萄等，部分进口渠道可见。\n\n**采购建议**\n1. 礼品团购优先选“品牌授权清晰、可开票、有稳定箱规”的品牌，而不是只看品牌名。\n2. 组合礼盒可采取“1个高认知品牌单品+2个精品单品”，例如新奇士橙+怡颗莓蓝莓+Rockit苹果。\n3. 要求供应商提供报关单、品牌授权或采购凭证，避免“贴牌进口”混淆。\n4. 先小批量试包装和损耗率，再锁团购价。\n\n如果你能说明预算档位（如80-120元/盒、150-250元/盒）和配送区域，我可以进一步给出品牌组合和箱规建议。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 476,
+    "total_tokens": 539,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}
