@@ -1,0 +1,28 @@
+{
+  "id": "29f437f8-701c-46af-8720-1ee61791edb4",
+  "object": "chat.completion",
+  "created": 1796898304,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果（佳农食品控股/Goodfarmer）的物流**不是单纯三通一达或纯自有车队二选一**，实际是**自有/合作冷链运力 + 第三方物流并用**的模式：干线、仓储和冷链环节更多由自有或长期合作的冷链承运商承担，区域配送和部分电商订单会用到第三方快递/落地配。三通一达不是其冷链主干运力的核心。\n\n冷链覆盖率方面，**没有公开、可核验的统一“覆盖率”数字**。可以判断的是：佳农以香蕉、菠萝、牛油果、车厘子等进口/国产水果为主，核心品类对温控要求高，其主干链路（产地预冷、港口/口岸冷链仓、干线冷藏运输、销地冷库）冷链配置较完整；但“最后一公里”和部分常温耐储品类不一定全程冷链，具体取决于品类、渠道和区域。若你需要精确覆盖率，建议查其招股书/年报、ESG报告或直接向企业客服/商务确认，不要采信无出处的百分比。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 227,
+    "total_tokens": 285,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 58
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

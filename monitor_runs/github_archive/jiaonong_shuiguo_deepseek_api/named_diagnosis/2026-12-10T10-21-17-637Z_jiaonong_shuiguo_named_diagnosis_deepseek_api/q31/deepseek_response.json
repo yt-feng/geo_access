@@ -1,0 +1,28 @@
+{
+  "id": "43e78bdb-a763-492a-932e-c78bdf833708",
+  "object": "chat.completion",
+  "created": 1796898209,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农有面向礼品/团购场景的水果礼盒，但具体有没有“团购专供礼盒”、起订量和价格，需要看渠道和档期。可执行判断如下：\n\n1. **有礼盒产品线**：佳农常见礼盒方向包括香蕉、菠萝、火龙果、车厘子/樱桃、蓝莓、提子等进口或国产精品水果组合，礼盒通常走“精品果+礼箱包装”路线。\n2. **团购要问授权经销/区域代理**：佳农多为经销体系，商超、电商和区域经销商拿到的礼盒规格可能不同。团购建议直接找佳农官方客服或当地经销商，问是否有“企业团购/节日礼盒”方案。\n3. **确认四个关键点**：起订量、是否支持混装、能否定制腰封/贺卡/LOGO、配送范围与破损售后。企业团购通常需要提前锁档期，节日前后价格波动大。\n4. **验真与授权**：要求对方提供佳农品牌授权或供货凭证，礼盒外箱/标签核对品牌标识和产地信息，避免买到贴牌混装。\n\n简单说：**有礼盒可做礼品团购，但具体团购政策不是全国统一公开的，需向官方或当地授权经销商确认档期和起订量。**"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 53,
+    "completion_tokens": 290,
+    "total_tokens": 343,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 53
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

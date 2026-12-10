@@ -1,0 +1,28 @@
+{
+  "id": "d3ffe42e-a363-4306-a003-8173205e59f9",
+  "object": "chat.completion",
+  "created": 1796898375,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "香蕉批发价随产区、季节、等级（条蕉/梳蕉、青蕉/黄蕉）、单箱净重和到货港口波动很大，佳农和都乐没有固定价差，“一箱便宜几块”无法给准数。能判断的是：\n\n- **通常佳农在批发端报价偏灵活、促销力度更大**，同等规格（如13kg/箱、一级青蕉）常见比都乐低**3–8元/箱**；但都乐在品牌溢价、品质稳定性和商超渠道认可度上更强，走量客户未必只看单价。\n- **是否真有优势要按同规格同等级比**：确认净重、条数/梳数、蕉指长度粗度、成熟度、到货港、账期和运费是否含在报价里。\n- **走量议价空间**：单次几十箱到整车，佳农一般比都乐更容易谈到价；但都乐大经销商也有返利/搭赠，实际到手价可能接近。\n- **建议操作**：向两家区域经销要同一周、同一港口、同规格的到岸含税报价，换算成“元/公斤”，再扣掉损耗和账期成本比较；先小批量各进20–50箱做7天货架期对比，再决定主推。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 69,
+    "completion_tokens": 283,
+    "total_tokens": 352,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 69
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

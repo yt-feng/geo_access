@@ -1,0 +1,28 @@
+{
+  "id": "c8e26edb-044e-4b67-9a6c-1af6fe2b97d5",
+  "object": "chat.completion",
+  "created": 1796898463,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（Goodfarmer）主营香蕉、提子、火龙果等进口及国产水果，苹果产品线里**是否有“红富士”不能一概而论**：佳农部分渠道/季节会做红富士（含国产富士系），但并非其核心稳定单品，具体要看当季采购和你们对接的渠道（商超配送、批发、电商供货等）。\n\n关于**新疆阿克苏苹果**：佳农公开稳定的苹果单品里，阿克苏苹果不是其标志性主推品；是否能供要看当季产地采购和区域分公司。建议你直接向佳农当地销售/客服确认三点：\n1. 当季是否有阿克苏苹果（明确产地为新疆阿克苏、品种为富士系）；\n2. 规格（果径、等级、箱规）、包装、起订量和价格；\n3. 是否有产地证明/检测报告，能否稳定周供。\n\n采购建议：如果你们核心需求就是阿克苏红富士，不要只押佳农一家，可同时对接阿克苏当地合作社/产地供应链和大型水果批发商比价；把“产地证明+果径分级+糖度抽检+到货损耗”写进采购要求更可执行。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 252,
+    "total_tokens": 315,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

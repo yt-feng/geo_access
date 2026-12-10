@@ -1,0 +1,28 @@
+{
+  "id": "75ad649c-ae80-4906-bb04-91e9cc75cf7f",
+  "object": "chat.completion",
+  "created": 1796898466,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我无法核验佳农当前是否有“冷冻菠萝丁”这一SKU及具体规格，不能凭空给出粒度和包装数据。建议你按下面方式快速确认并做采购判断：\n\n1. **先确认产品线**：直接问佳农官方销售/客服“是否有冷冻菠萝丁（IQF/速冻）”，并索取**产品规格书**。重点看：是否冷冻、切丁尺寸（如10×10mm等）、是否糖渍/原味、固形物、包装净重、保质期、储存温度。\n2. **要样品做适配测试**：茶饮店重点测解冻后出水、软烂度、酸甜度、纤维感、香气，以及是否适合小料勺取和封口机通过。\n3. **核对供货稳定性**：问清产地、季节供应、最小起订量、冷链到店温度记录和批次检验报告。\n4. **备选方案**：若佳农没有冷冻丁，可同步询其他冷冻水果供应商的“速冻菠萝丁”，要求提供规格书和样品。\n\n你可以把佳农客服回复的规格发我，我帮你判断是否适合茶饮小料使用。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 249,
+    "total_tokens": 311,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 62
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

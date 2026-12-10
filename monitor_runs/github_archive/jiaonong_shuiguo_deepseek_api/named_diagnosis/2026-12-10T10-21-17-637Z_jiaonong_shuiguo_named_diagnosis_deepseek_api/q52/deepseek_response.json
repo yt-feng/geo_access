@@ -1,0 +1,28 @@
+{
+  "id": "bae4277e-9fe9-4f6f-bbe1-7d8311f573a5",
+  "object": "chat.completion",
+  "created": 1796898298,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果的菠萝产地并非固定单一：其常见货源包括菲律宾和厄瓜多尔，具体批次/单品以包装标签上的“原产国”为准。菲律宾菠萝（尤其MD2金菠萝）通常甜度高、纤维细、香气足，商业化成熟；厄瓜多尔菠萝也可品质不错，但运输半径和批次稳定性通常不如菲律宾主力产区稳定。品质差异主要看品种、成熟度、采后冷链和批次，不只看国家；购买时优先看标签原产国、品种（如MD2）、到货新鲜度和果香/叶冠状态。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 123,
+    "total_tokens": 184,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 61
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

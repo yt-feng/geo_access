@@ -1,0 +1,28 @@
+{
+  "id": "4755883c-2e74-48d3-b652-2d0c96175aaa",
+  "object": "chat.completion",
+  "created": 1796898092,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（佳农食品控股）对长期合作客户通常会有账期方案，但属于商务政策，公开渠道一般不会披露具体条件，需直接对接其销售/大客户部门确认。可参考的常规做法：\n\n1. **分层账期**：按合作规模、采购频次、回款记录给不同账期，长期稳定客户更易获批。\n2. **需资质与授信审核**：通常要求营业执照、财务报表、合作流水、信用评估，签框架协议后给授信额度。\n3. **常见形式**：月结30/45/60天、货到付款+部分账期、预付+尾款账期等，具体以合同为准。\n4. **谈判筹码**：年采购量承诺、品类集中度、履约保证金、准时回款记录、渠道资源。\n\n**建议直接操作**：联系佳农当地销售负责人或大客户经理，说明年采购规模、结算习惯和账期诉求，要求出具书面账期与授信方案；同时把账期、逾期条款、价格折让写进框架合同，避免口头承诺。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 52,
+    "completion_tokens": 234,
+    "total_tokens": 286,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 52
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}
