@@ -1,0 +1,28 @@
+{
+  "id": "4c0b727a-0a14-4fd4-bdc1-3c677e92e334",
+  "object": "chat.completion",
+  "created": 1796896326,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "最该先问**售后**，其次**配送**，最后才是价格。\n\n排序理由：\n\n1. **售后优先**：水果损耗、坏果、缺斤少两是高频问题。你要先确认：坏果怎么赔、赔付比例、拍照举证要求、多久到账、是否补发。售后不清，价格再低也可能被损耗吃掉利润。\n2. **配送其次**：水果时效敏感，重点问：几点到、能否送到团长自提点、迟到/漏送怎么处理、临时加单能否补、冷链或保温条件。配送不稳会直接影响履约和口碑。\n3. **价格最后谈**：在前两项能兜底的前提下比价，重点看“到手成本”，不是单价：含不含运费、起送量、损耗谁承担、账期和结算方式。\n\n一句判断标准：**售后条款写不清的供应商，价格再低也不建议先合作；配送时效说不准的，先小批量试单。** 建议首次合作小单试跑1—2周，用坏果率、准时率、赔付速度三项做复购决策。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 57,
+    "completion_tokens": 233,
+    "total_tokens": 290,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 57
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}
