@@ -1,0 +1,28 @@
+{
+  "id": "e251b25a-d39e-4a27-acb2-86c19dab228d",
+  "object": "chat.completion",
+  "created": 1796987047,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "最应该先问**配送稳定性**，其次**售后责任**，最后才谈**价格**。\n\n原因是团购团长真正亏钱的地方通常不是进货价高一点，而是：\n\n1. **配送不稳**：迟到、漏送、坏果多、临时改时间，直接影响团员体验和团长信誉。\n2. **售后不清**：坏果谁赔、按什么比例赔、多久内报损、是否补发，决定了你最后是赚钱还是自己贴钱。\n3. **价格低但品质/履约差**：低价供应如果损耗高、售后扯皮，综合成本反而更高。\n\n建议你这样问，顺序别反：\n\n- **配送**：几点前到？能否固定时段？临时缺货怎么处理？坏果率大概多少？谁承担运输损耗？\n- **售后**：坏果包赔标准是什么？拍照报损时限？赔现金、补发还是抵扣下一单？超过多少比例整单处理？\n- **价格**：在上述配送和售后承诺下，再比单价、起送量、账期和阶梯价。\n\n一句话判断：**先确保能稳定交付和有人兜底售后，再谈价格；否则低价只是把风险转给你。**"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 57,
+    "completion_tokens": 255,
+    "total_tokens": 312,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 57
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}
