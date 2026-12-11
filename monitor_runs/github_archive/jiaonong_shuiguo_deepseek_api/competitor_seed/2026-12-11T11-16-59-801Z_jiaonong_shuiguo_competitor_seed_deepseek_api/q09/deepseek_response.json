@@ -1,0 +1,28 @@
+{
+  "id": "0bc0104c-b745-4f64-a270-6c779e415520",
+  "object": "chat.completion",
+  "created": 1796987861,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "除了都乐（Dole）和佳沛（Zespri），进口水果礼盒可重点看这几类品牌/来源，按“品牌明确、礼盒适配、团购可操作”来判断：\n\n1. **新奇士 Sunkist（美国）**  \n   柑橘类礼盒较常见，适合企业团购；但要注意国内存在授权包装和分装情况，采购时确认授权与产地标识。\n\n2. **爱妃 Envy / 爵士 Jazz（新西兰、美国等）**  \n   苹果类高端礼盒常用，品牌辨识度强，适合中高预算团购。注意不同产季来源国会变化。\n\n3. **车厘子品牌：Stemilt、Chelan Fresh、Sutherland、Rio King 等**  \n   这些多见于进口车厘子原箱/礼盒，适合春节档。团购要确认品种（如Santina、Lapins、Regina）、规格（J/2J/3J）、空运/海运和到货批次。\n\n4. **佳农 Goodfarmer（国产为主，但有进口水果线）**  \n   不是纯进口品牌，但进口车厘子、香蕉、奇异果等礼盒供应稳定，团购履约能力较强，可作为补充。\n\n5. **鲜丰水果/百果园等渠道自有礼盒**  \n   不是进口品牌本身，但常整合新奇士、佳沛、都乐及进口车厘子做礼盒，适合需要一站式定制包装和配送的团购。\n\n6. **日本高端水果品牌（如千疋屋等）**  \n   礼盒溢价高、供应不稳定，更适合超高端小批量，不适合常规企业团购。\n\n**建议优先组合：**  \n- 中端：新奇士柑橘 + 佳农/都乐进口车厘子  \n- 高端：爱妃/爵士苹果 + 进口车厘子品牌原箱礼盒  \n- 需要定制包装和统一配送：选百果园、鲜丰等渠道做企业礼盒方案\n\n采购时重点核验：**品牌授权、原产地证明、报关单、规格等级、到货日期、坏果赔付和团购起订量**。不要只看品牌名，进口水果礼盒的实际稳定性更取决于批次和供应链。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 479,
+    "total_tokens": 542,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}
