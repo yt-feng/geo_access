@@ -1,0 +1,28 @@
+{
+  "id": "feeb2f0c-bd9e-4b0d-a59d-8c21e2ad1d71",
+  "object": "chat.completion",
+  "created": 1796988959,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我无法确认佳农水果有对外公开的开放平台或API文档，所以不能给你具体的平台地址或接口文档链接——这类信息如果我凭印象给，很可能是错的。\n\n可以按这个顺序核实，基本能快速判断有没有：\n\n1. **先找官方入口**：佳农集团官网/官微，找“开放平台”“开发者中心”“商务合作”“供应链合作”入口。多数生鲜品牌不做公开API，只对签约渠道开放。\n2. **直接问对接方**：如果你们是通过经销/代理拿货，问对方商务要“系统对接方案”，通常会有EDI/API对接说明，但走的是合同附件而非公开文档。\n3. **查是否有第三方聚合渠道**：部分品牌不自己开放，而是通过第三方供应链平台或ERP服务商提供对接，可以问你们现有ERP/电商中台厂商是否已对接佳农。\n4. **确认对接内容**：先明确你要的是商品/库存/价格、下单回传、物流轨迹还是对账发票。生鲜类最常见的是“商品+库存+订单+物流”四类，对方即使没有标准API，也可能给文件交换（SFTP/Excel）方案。\n\n建议你先向佳农商务确认三点：是否有开放平台、是否只对签约客户提供接口文档、对接方式是API还是文件/EDI。拿到明确答复后再评估开发量。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 287,
+    "total_tokens": 349,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 62
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

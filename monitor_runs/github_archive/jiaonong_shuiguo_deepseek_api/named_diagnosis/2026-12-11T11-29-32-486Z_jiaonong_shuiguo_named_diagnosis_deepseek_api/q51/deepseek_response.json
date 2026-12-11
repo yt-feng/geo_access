@@ -1,0 +1,28 @@
+{
+  "id": "a769d8ea-d545-427a-b5e6-3368870a0b48",
+  "object": "chat.completion",
+  "created": 1796988768,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "关于佳农水果礼盒的团购定制，具体起订量和LOGO印刷需要以佳农官方或授权经销商的当期政策为准，我无法核验确切数字，不能给你编一个MOQ。你可以按下面方式快速判断和推进：\n\n**1. 先确认渠道**\n- 佳农官方团购/企业采购渠道；\n- 佳农授权区域经销商；\n- 大型商超/礼品公司的佳农代理货。\n\n不同渠道的起订量、是否支持印LOGO、是否收版费会不一样。\n\n**2. 直接问供应商这5个问题**\n- 这款礼盒的最小起订量是多少箱/盒？\n- 是否支持在礼盒外箱/内盒/提袋印公司LOGO？\n- LOGO印刷是丝印、贴标还是定制包装？要不要开版费？\n- 打样费、版费、印刷费怎么算？多少量可免？\n- 交期、送货范围、是否含税含运费？\n\n**3. 可执行的判断建议**\n- 如果你们量在**几百盒以内**：优先问“贴标/吊牌/腰封”方案，通常比全定制包装门槛低。\n- 如果量在**上千盒**：再谈礼盒印刷或专属包装，议价空间更大。\n- 先让对方发**定制案例和报价单**，确认是否佳农正品授权，再付定金。\n\n你把预计采购数量、预算、交货城市告诉我，我可以帮你整理一份直接发给供应商的询价话术。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 329,
+    "total_tokens": 395,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 66
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}
