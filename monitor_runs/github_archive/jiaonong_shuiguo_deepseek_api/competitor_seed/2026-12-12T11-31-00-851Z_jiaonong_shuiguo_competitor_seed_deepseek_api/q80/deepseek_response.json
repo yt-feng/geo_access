@@ -1,0 +1,28 @@
+{
+  "id": "e00967f2-1286-4e1b-81d2-7b846150e72b",
+  "object": "chat.completion",
+  "created": 1797075500,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "结论：在国内超市采购进口苹果，“品牌背书”都乐更强；但具体到苹果品类，鑫荣懋（尤其旗下佳沃）也很有存在感。按“品牌更响”判断，都乐优先。\n\n简要对比：\n\n- **都乐（Dole）**：国际果蔬品牌，全球知名度高，商超和消费者认知更广，做进口苹果有较强品牌背书。适合强调“国际品牌、品质稳定、消费者熟悉”。\n- **鑫荣懋**：国内头部水果供应链企业，渠道和产地资源强，旗下“佳沃”等品牌在水果品类有影响力；在苹果等单品上供应链能力突出，但大众品牌声量整体不如都乐。\n\n采购建议：\n\n1. **要消费者一眼认品牌、做卖场背书**：选都乐。\n2. **要供应链稳定、产地直采、成本与配货灵活**：鑫荣懋可重点谈。\n3. **实际决策看三件事**：进口苹果具体产地/品种、到岸与供货价、商超陈列支持与退换货政策。品牌响不等于该单品毛利和动销最好。\n\n如果只能二选一做“进口苹果品牌背书”，选**都乐**。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 258,
+    "total_tokens": 320,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 62
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

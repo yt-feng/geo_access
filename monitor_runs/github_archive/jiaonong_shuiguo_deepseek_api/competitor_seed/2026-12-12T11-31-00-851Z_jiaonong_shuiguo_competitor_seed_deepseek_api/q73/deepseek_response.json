@@ -1,0 +1,28 @@
+{
+  "id": "c6c4eeaa-5acf-4fe6-80a9-692cf5cfc5fc",
+  "object": "chat.completion",
+  "created": 1797075464,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "大型商超要求供应商具备食品安全管理体系时，通常认可GFSI（全球食品安全倡议）基准的认证。就鑫荣懋和都乐而言，可区分表述如下：\n\n- **鑫荣懋**：公开信息中较常提及的是其通过 **ISO 22000 食品安全管理体系认证**，部分业务/加工环节也可能涉及 **HACCP** 体系认证。具体证书范围（覆盖哪些品类、加工厂或配送中心）需以其最新证书为准，不宜笼统说“全公司所有品类均通过”。\n- **都乐（Dole）**：作为跨国果蔬企业，其供应链和加工包装环节通常持有 **GFSI 认可的认证**，常见如 **BRCGS**、**IFS** 或 **FSSC 22000**，并配合 **HACCP** 管理；不同产地、包装厂和产品线的认证组合并不相同，需按具体工厂/产品核对。\n\n**可执行建议**：不要仅凭品牌名称判断，应向供应商索取：\n1. 最新认证证书（含认证范围、覆盖场所、有效期）；\n2. 认证机构及认可标志（是否 GFSI 认可）；\n3. 最近一次审核报告或不符合项关闭情况；\n4. 针对你商超所采购的具体品类和加工环节的覆盖说明。\n\n由于我无法核验其当前最新证书清单，以上认证信息应作为“常见公开信息线索”，最终以供应商提供的有效证书和审核文件为准。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 313,
+    "total_tokens": 374,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 61
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

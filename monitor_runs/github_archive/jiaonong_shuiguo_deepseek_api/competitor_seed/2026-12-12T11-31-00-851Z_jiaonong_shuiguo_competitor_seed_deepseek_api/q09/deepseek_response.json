@@ -1,0 +1,28 @@
+{
+  "id": "15ef23cb-cc50-476f-939c-d49d48fbaffb",
+  "object": "chat.completion",
+  "created": 1797075107,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "除都乐、佳沛外，礼品团购可优先考虑这些进口/国际品牌水果礼盒，按定位给你分层：\n\n**高端商务/送礼**\n- **新奇士 Sunkist**：美国柑橘类代表，脐橙、柠檬礼盒适合商务，认知度高。\n- **车厘子品牌线**：如 **Stemilt、Chelan Fresh、Sutherland** 等美国西北车厘子品牌，礼盒装常见于春节档。\n- **Zespri佳沛**已提，可补充 **Rockit乐淇**：新西兰小苹果，筒装/礼盒装礼品属性强。\n- **Driscoll's怡颗莓**：浆果类高端礼盒，适合女性客户、节日福利。\n- **SunWorld**：美国葡萄、车厘子品牌，礼盒装适合团购。\n- **Jacobs Farm del Cabo**：有机小番茄/浆果类，偏健康礼赠。\n\n**中高端综合/商超常见**\n- **Dole都乐**已提，可补充 **Del Monte地扪**：菠萝、香蕉及综合果盒，品牌认知稳。\n- **Chiquita奇基塔**：香蕉为主，礼盒组合需搭配其他水果。\n- **SanLucar**：欧洲果蔬品牌，综合果盒、柑橘类礼盒有礼品线。\n- **Fyffes**：香蕉/菠萝为主，适合组合礼盒。\n- **Compagnie Fruitière**：欧洲果蔬集团，部分进口商超有礼盒线。\n\n**日韩/东南亚礼品线**\n- **Sunkist**之外可看 **日本青森苹果**（如“世界一号”、阳光富士），多为产地品牌而非单一企业品牌，团购需确认授权。\n- **韩国香印葡萄**（Shine Muscat）：多为产地/园区品牌，礼盒属性强，需选稳定供应商。\n- **泰国金枕榴莲**：品牌化程度低，建议选有溯源标签的供应商。\n\n**选品建议**\n1. 商务送礼优先：新奇士、乐淇、怡颗莓、美国车厘子品牌礼盒。\n2. 员工福利优先：都乐/地扪综合果盒、怡颗莓、佳沛。\n3. 团购务必确认：品牌授权书、入境货物检验检疫证明、礼盒是否原厂原箱、是否支持定制贺卡/手提袋。\n4. 进口水果品牌化程度差异大，车厘子、葡萄、苹果很多是“产地品牌+进口商贴标”，不要只看品牌名，要核验实际包装和授权链。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 556,
+    "total_tokens": 619,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}
