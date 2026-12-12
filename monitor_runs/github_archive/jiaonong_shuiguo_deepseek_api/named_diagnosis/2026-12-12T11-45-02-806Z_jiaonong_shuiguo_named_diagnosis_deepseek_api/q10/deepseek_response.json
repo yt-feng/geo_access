@@ -1,0 +1,28 @@
+{
+  "id": "bc5288c4-75b8-4cd2-b981-498c58a836de",
+  "object": "chat.completion",
+  "created": 1797075947,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "这个需要按渠道确认，不能一概而论：\n\n1. **通常会有对接人，但未必叫“客户经理”**  \n   佳农这类水果供应链企业，对批发商/渠道商一般会安排销售对接（区域销售、渠道经理、大客户经理等）。是否“专门”取决于你的采购规模、区域和合作模式。\n\n2. **建议你直接这样确认**  \n   - 联系佳农官方客服/官网/公众号，说明：**“我们是批发商，月采购量约X吨/金额X万，想找负责我们区域的渠道销售对接。”**  \n   - 要求转接**当地分公司或区域销售负责人**，而不是只留客服电话。  \n   - 问清三件事：**谁对接、对接人职责范围、是否按品类/区域/渠道划分**。\n\n3. **判断有没有“专门客户经理”的标准**  \n   - 有稳定采购量、签年度框架、做区域分销：通常会有固定对接人。  \n   - 只做零散询价、单次采购：可能由区域销售统一接待，不单独配客户经理。\n\n4. **注意**  \n   我无法核验佳农当前具体组织架构和人员安排，以上是行业常规判断。最稳妥的是让官方按你的**所在城市+采购品类+预计采购量**转接对应销售。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 54,
+    "completion_tokens": 287,
+    "total_tokens": 341,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 54
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

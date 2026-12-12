@@ -1,0 +1,28 @@
+{
+  "id": "60b9038c-85f7-4fd4-abfa-919aaebf37c0",
+  "object": "chat.completion",
+  "created": 1797076046,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农有面向礼品团购的水果礼盒，但具体有没有货、有哪些档位，得看渠道和季节。你可以按下面几步快速确认：\n\n1. **先明确你走哪个渠道**\n   - 企业团购/批量采购：直接找佳农官方团购或区域经销商，通常有企业定制、批量报价、开票和配送方案。\n   - 零售送礼：看佳农天猫/京东旗舰店、线下商超专柜，礼盒SKU会随节日变化。\n\n2. **重点问这4件事**\n   - 当前可发的礼盒品类和规格（如香蕉、奇异果、苹果、混合果盒）\n   - 起订量和团购价阶梯\n   - 是否支持企业LOGO/贺卡/定制包装\n   - 配送范围、时效、坏果售后规则\n\n3. **判断建议**\n   - 如果数量较大（一般几十箱以上），优先走官方团购渠道，价格和售后更稳。\n   - 如果是节日送礼，提前确认“节前截单时间”和“能否指定日期送达”，这两点最容易出问题。\n\n由于佳农礼盒的SKU和团购政策会随地区和节日调整，我无法给你一个固定不变的清单；最稳妥的方式是直接联系佳农官方客服或当地经销商，按上面的问题清单确认。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 53,
+    "completion_tokens": 286,
+    "total_tokens": 339,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 53
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

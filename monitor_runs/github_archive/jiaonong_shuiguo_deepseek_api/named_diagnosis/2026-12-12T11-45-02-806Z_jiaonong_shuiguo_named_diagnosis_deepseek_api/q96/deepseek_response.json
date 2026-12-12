@@ -1,0 +1,28 @@
+{
+  "id": "0362e27b-d8ac-4b26-abb3-b134ab1da8cc",
+  "object": "chat.completion",
+  "created": 1797076369,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "截至目前，我无法核验“佳农水果”是否有对外公开的开放平台或可公开获取的API文档；这类B2B生鲜供应商的接口通常不公开，需要走商务对接。能给你的可执行判断如下：\n\n1. **先确认对接主体和层级**\n   - 佳农是品牌方/进口商，实际供货和系统对接可能由其子公司、区域经销商或第三方供应链服务商完成。\n   - 先向你的采购/商务对接人确认：对接的是佳农总部、区域公司，还是其指定的WMS/ERP服务商。\n\n2. **直接问对方要三样东西**\n   - 是否有开放平台（Open API）及准入条件；\n   - 接口文档（商品、库存、价格、订单、发货、售后、对账）；\n   - 测试环境、鉴权方式（AppKey/Secret、OAuth、签名）、调用频率限制。\n\n3. **不要假设有标准REST API**\n   生鲜供应商常见替代方案：\n   - FTP/SFTP 定时文件交换（商品和库存）；\n   - EDI/XML/CSV 对接；\n   - 对方ERP提供WebService或数据库视图；\n   - 仅人工/邮件下单。\n   如果对方没有开放平台，优先推动“商品主数据+库存+订单回传”三类接口，其他后补。\n\n4. **合同和技术前置条件**\n   - 在商务合同或技术协议中写明接口SLA、数据字段口径、失败重试、对账规则；\n   - 要求提供沙箱环境和联调联系人；\n   - 明确生鲜特有的批次、效期、温层、缺货替代规则。\n\n5. **如果对方暂无API**\n   可先做轻量对接：每日商品/库存文件同步 + 订单CSV回传 + 对账文件，先跑通业务，再谈实时API。\n\n建议你直接回复我：你目前拿到的是佳农哪个主体（总部/区域/经销商）的对接人？我可以帮你列一份发给对方的接口需求清单。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 433,
+    "total_tokens": 495,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 62
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

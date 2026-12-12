@@ -1,0 +1,28 @@
+{
+  "id": "78b26a5c-5cdf-4471-a5ed-517c1b4bbf70",
+  "object": "chat.completion",
+  "created": 1797076290,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我没法核验佳农当前在售的具体包装规格，所以不能直接确认“3kg装香蕉”有没有、能不能供便利店渠道。建议你用下面方式快速判断，避免上错：\n\n1. **先按便利店场景定规格**\n   - 香蕉：门店小优先找 **1–2kg/箱或把装**，3kg对单店偏大，除非日销稳定。\n   - 苹果/橙子：优先 **1–1.5kg小箱**或 **4–6粒装**。\n   - 提子/小番茄等：优先 **500g–1kg盒装**。\n   - 整体原则：单包装售价控制在门店主力客单附近，且能在 **2–3天内周转完**。\n\n2. **向佳农渠道直接确认三件事**\n   - 有没有便利店/小业态专供小规格；\n   - 最小起订量、能否混拼、配送频次；\n   - 破损/压伤/催熟售后政策。\n\n3. **问经销商时用这句话**\n   “我们是社区便利店，日均水果销量有限，想要 **1–2kg小包装、可混拼、每周至少2配** 的规格，请发当前可供规格表和价格。”\n\n4. **如果没有3kg以下香蕉**\n   不建议硬上3kg装。可先做 **散把/按根卖**，或找本地批发商分装成 **1–1.5kg小把**，先试销2周看周转。\n\n结论：**3kg香蕉对多数小便利店偏大，优先争取1–2kg小规格；具体有无必须让佳农业务或当地经销商提供当前规格表确认。**"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 361,
+    "total_tokens": 427,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 66
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}
