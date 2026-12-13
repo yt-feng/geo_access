@@ -1,0 +1,28 @@
+{
+  "id": "7f1108de-5585-440a-bbc9-4e0170d9f274",
+  "object": "chat.completion",
+  "created": 1797154869,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（Goodfarmer）水果的苹果品类通常以其进口/国产供应链批次为准，公开品类会随季节和渠道变化。就你关心的两个品类：\n\n1. **嘎啦（Gala）**  \n   - 佳农体系里常见为**进口嘎啦**，产地常见为**新西兰**（新季嘎啦较典型），也可能出现**智利、南非、美国**等南半球/其他产区批次。  \n   - 采购时要看具体箱标/报关单上的**Origin**，不能只按“佳农嘎啦”默认产地。\n\n2. **红富士（Fuji）**  \n   - 佳农红富士常见有**国产**（如山东、陕西等主产区）和**进口**批次。  \n   - 进口红富士常见产地包括**新西兰、智利、美国**等；具体是否有货、产地是哪里，要以当季到港批次和供应商报价单为准。\n\n**可执行建议：**  \n- 向佳农销售或授权经销商索取**当批次的箱标照片、报关单/原产地证、植检证**，重点核对：品名（Gala/Fuji）、Origin、包装厂号、到港日期。  \n- 采购合同里写明“**产地以报关单/原产地证为准**”，并要求随货提供批次对应文件。  \n- 不要笼统问“佳农进口嘎啦/红富士产地”，因为同一品牌不同季节、不同港口批次产地会变；应锁定**具体批次**再确认。\n\n如果你能提供佳农的报价单或箱标信息，我可以帮你判断该批次产地和品类是否对得上。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 352,
+    "total_tokens": 415,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "9ba3bab1-263f-42e4-ad42-cd7241f280d0",
+  "object": "chat.completion",
+  "created": 1797154666,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农香蕉一般没有统一“保质期”，实际以包装标签为准；通常按以下判断和储存：\n\n- **常温青香蕉**：放在阴凉通风处，避免阳光直射和冰箱冷藏，通常 **3～7天** 逐渐转黄成熟。\n- **已成熟黄香蕉**：常温 **1～3天** 内尽快食用；想延缓变黑可放冰箱冷藏，但表皮会变黑，果肉仍可能正常。\n- **冷藏保存**：适合已成熟香蕉短期延后食用，建议 **2～3天内** 吃完；青香蕉不建议冷藏，容易受冷害、难正常成熟。\n- **冷冻保存**：去皮切段密封冷冻，可存 **1～2个月**，适合做奶昔/烘焙，解冻后口感变软。\n- **储存要点**：不要和苹果、梨等释放乙烯的水果密闭同放；悬挂或平放、避免挤压；表皮出现少量黑点通常表示成熟，若果肉发酸、渗液、霉变则不要食用。\n\n最准确的做法：看佳农外包装上的**生产/包装日期、保质期和储存说明**；若包装只写“冷藏/常温”，按上述品类状态判断。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 52,
+    "completion_tokens": 261,
+    "total_tokens": 313,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 52
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

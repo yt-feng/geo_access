@@ -1,0 +1,28 @@
+{
+  "id": "dd907429-d626-4689-ad43-7b77b53413c9",
+  "object": "chat.completion",
+  "created": 1797154716,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农通常有面向礼品团购的水果礼盒，但具体是否“有货、有哪些规格、能否开票和配送”会随地区、渠道和季节变化。建议你按下面方式快速确认：\n\n1. **官方渠道确认**：看佳农官网/官方公众号/官方小程序是否有“礼盒/团购/企业采购”入口，或直接联系官方客服询问团购礼盒目录。\n2. **电商旗舰店确认**：在京东、天猫等平台搜“佳农 水果礼盒/团购”，看是否标注“企业团购、可开发票、整箱起订”。\n3. **线下商超/经销商确认**：大型商超佳农专柜或当地经销商通常能提供节日礼盒和团购报价。\n4. **团购前问清 5 项**：礼盒规格与净重、水果品种/产地、发货时效与冷链、是否支持定制卡/LOGO、发票类型与起订量。\n\n如果你告诉我所在城市、预算和数量，我可以帮你把询问话术整理成一段，直接发给客服或经销商。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 53,
+    "completion_tokens": 235,
+    "total_tokens": 288,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 53
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

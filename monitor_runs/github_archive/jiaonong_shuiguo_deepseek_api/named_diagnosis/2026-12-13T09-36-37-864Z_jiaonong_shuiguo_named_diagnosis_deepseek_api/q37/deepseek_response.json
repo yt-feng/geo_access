@@ -1,0 +1,28 @@
+{
+  "id": "70d70223-4db0-422d-aa86-b9534a270975",
+  "object": "chat.completion",
+  "created": 1797154737,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我没有佳农水果香蕉的具体实时价格，也没有可核验的市场均价数据，因此不能直接判断“高还是低”。可以按下面方法快速判断：\n\n1. **同规格比**：确认佳农香蕉的品种/规格（如进口蕉、国产蕉、单根/整把、净重）与市场均价口径一致，否则不可比。\n2. **查本地实时价**：看附近商超/生鲜平台同规格香蕉价格，取3—5家均价作参照。\n3. **看渠道差异**：品牌包装、精品商超、线上配送通常高于农贸市场散装价；若佳农是精品包装蕉，价格偏高较常见，但需以你所在地实时价为准。\n4. **算单位价格**：用“总价÷净重（kg）”比较，避免把带包装重量算进去。\n\n如果你提供所在城市、佳农香蕉的具体规格和售价，以及你拿到的市场均价来源，我可以帮你判断高低。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 54,
+    "completion_tokens": 208,
+    "total_tokens": 262,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 54
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

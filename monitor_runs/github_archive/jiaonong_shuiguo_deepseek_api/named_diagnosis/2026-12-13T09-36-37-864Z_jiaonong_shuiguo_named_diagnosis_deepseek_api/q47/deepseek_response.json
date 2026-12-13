@@ -1,0 +1,28 @@
+{
+  "id": "4d80c840-359b-47c0-bc39-d6f7caf2925f",
+  "object": "chat.completion",
+  "created": 1797154776,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农的水果采用多产地供应，苹果产地不固定；可以按包装批次做追溯。建议让供应商提供该SKU的产地证明、包装批次和检测报告，并出具GAP证书编号及有效期。若用于生鲜电商溯源，应确认证书覆盖的具体基地和产品，并在页面展示批次信息。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 68,
+    "total_tokens": 131,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

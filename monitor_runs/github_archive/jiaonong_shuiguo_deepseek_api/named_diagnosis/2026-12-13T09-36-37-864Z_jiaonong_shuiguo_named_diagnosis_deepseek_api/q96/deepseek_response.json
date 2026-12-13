@@ -1,0 +1,28 @@
+{
+  "id": "95f6d7d8-c1ac-475a-80a0-bccb1bb11ae3",
+  "object": "chat.completion",
+  "created": 1797154969,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "截至目前，我没有可核验的信息能确认佳农水果（佳农食品控股）有面向生鲜电商的公开开放平台或对外API接口文档。为避免给你错误对接信息，先给可执行判断路径：\n\n1）先走商务确认接口能力\n- 佳农这类水果供应链企业，对外合作通常是B2B供货/分销/代采模式，API开放程度不一定公开。\n- 直接问对接的佳农销售或商务：是否有开放平台、是否支持API对接、对接方式是官方API/EDI/文件交换/第三方供应链平台。\n- 明确四个关键点：商品与库存接口、价格与阶梯价、下单与订单回传、物流温层与履约状态。\n\n2）查官方公开渠道再核验\n- 佳农官网/公众号/小程序里的“开放平台/商家中心/合作对接”入口。\n- 天眼查/企查查看其是否有“开放平台”相关产品或子公司技术主体。\n- 如果对方给了文档，优先核验：鉴权方式、沙箱环境、限流、签名规则、错误码、库存冻结机制、售后逆向单。\n\n3）准备对接备选方案\n如果佳农暂无标准API，可要求：\n- 提供Excel/CSV商品库存表定时交换；\n- 通过企业微信/邮件+固定模板下单；\n- 走第三方供应链SaaS或EDI中转；\n- 合同里约定接口SLA、库存同步频率、缺货赔付和对账规则。\n\n建议你先向佳农商务要三样东西：开放平台地址、接口文档PDF、测试账号/沙箱。拿到前不要按“已有公开API”做技术排期。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 352,
+    "total_tokens": 414,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 62
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "8e8ca8d8-6839-4cdb-9b89-56f72990bd6c",
+  "object": "chat.completion",
+  "created": 1797154836,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我无法核验“佳农水果菠萝进口量11.4万吨”这一数据的年份和增长率，不能确认它是否为2025年数据，也不能给出可靠的增长率。建议以佳农官方发布、海关总署进口统计或行业报告原文为准；如果你能提供该数据的原始出处（报告名称、发布时间或链接），我可以帮你判断口径和计算增长率。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 77,
+    "total_tokens": 141,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 64
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "3c295972-8e98-4c29-bad6-e34926cee658",
+  "object": "chat.completion",
+  "created": 1797154689,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "关于佳农水果是否参与进博会：佳农集团（Goodfarmer）曾多次参加中国国际进口博览会，在进博会上展示过香蕉、菠萝、牛油果等进口水果，并借助进博会平台推广其全球供应链产品。不过，具体到某一届（如第几届）是否参展，需要以佳农官方或进博会官方发布为准，我无法在此核验最新一届的参展名单。\n\n关于最近新品：佳农近年在新品上主要有几个方向——一是进口水果品类扩展，如秘鲁蓝莓、智利车厘子、泰国椰青、菲律宾菠萝等产地直采产品；二是即食鲜切和预包装水果；三是自有品牌的高端单品（如佳农金枕榴莲、佳农香蕉等）。但“最近”具体上了哪些新品，取决于时间节点，建议你查看佳农官网、官方微信公众号或天猫/京东旗舰店的新品页，那里会标注最新上市产品；进博会相关动态也可关注“中国国际进口博览会”官网的参展商名录。\n\n简单说：佳农参与进博会是有公开记录的，但最新一届参展情况和新品清单请以官方渠道为准，我不虚构具体届数和产品名。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 53,
+    "completion_tokens": 256,
+    "total_tokens": 309,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 53
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

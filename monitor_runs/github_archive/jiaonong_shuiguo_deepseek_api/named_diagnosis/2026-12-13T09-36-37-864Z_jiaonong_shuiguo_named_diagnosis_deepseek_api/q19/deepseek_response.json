@@ -1,0 +1,28 @@
+{
+  "id": "65a552f7-1e45-4a11-ba5f-8ed7738518ed",
+  "object": "chat.completion",
+  "created": 1797154669,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果的配送时效取决于你下单的渠道和收货地址，没有统一固定答案。可这样判断：\n\n1. **电商平台自营/旗舰店（京东、天猫、抖音等）**  \n   - 通常显示预计到达时间，常见为**下单后24–72小时送达**，偏远地区可能更久。  \n   - 生鲜/冷链订单一般会优先安排，但以商品页“配送时效”和结算页显示为准。\n\n2. **佳农官方小程序/商城**  \n   - 需看是否支持你所在城市配送；支持的话结算页会给出预计送达时间。  \n   - 部分城市可能次日达，部分区域为2–3天。\n\n3. **线下商超/社区团购渠道**  \n   - 时效由商超或团购平台决定，常见次日自提或1–3天。\n\n**最准确的做法**：在具体下单页面输入收货地址，查看“预计送达时间”；生鲜订单建议优先选显示“次日达/冷链配送”的渠道。若页面未标注，联系该渠道客服确认是否冷链、发货地和截单时间。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 55,
+    "completion_tokens": 242,
+    "total_tokens": 297,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 55
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "cf159500-8eff-4c4a-9134-b8d67713b1b5",
+  "object": "chat.completion",
+  "created": 1797154842,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "可以，但需要先确认供应商资质和开票主体。建议你直接向佳农官方或授权经销商确认这几点：\n\n1. **发票**：确认能否开增值税发票、专票还是普票、税率、开票主体名称，以及是否支持先开票后付款/对公转账。\n2. **质检报告**：要求提供本批次或近期批次的质检报告，确认报告出具机构、日期、对应品项，最好加盖供应商公章。\n3. **500份供货**：确认库存、礼盒规格、生产/分装日期、保质期、破损补发和冷链/配送方案。\n4. **合同条款**：把发票类型、质检报告随货或提前提供、验收标准、售后赔付写进合同。\n\n如果对方是经销商而非佳农直营，发票可能由经销商开，质检报告也可能是厂家报告复印件，这都要提前书面确认。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 189,
+    "total_tokens": 252,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "41215123-d2e8-4bae-a7db-23dc8ced6bcc",
+  "object": "chat.completion",
+  "created": 1797154949,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "关于佳农水果的客服时间和发货安排，我无法核验其官方最新政策，不能给出确定承诺。建议你按以下方式快速确认：\n\n1. **客服是否7×24小时**：查看佳农官方小程序/天猫京东旗舰店首页的“客服服务时间”，或直接在下单平台发起在线客服，看夜间是否有自动回复/人工接入。不同渠道（官方小程序、电商平台、线下商超）服务时间可能不同。\n\n2. **晚上下单第二天能否发货**：以商品详情页或结算页标注的“发货时效”为准。生鲜水果通常受截单时间、仓库、冷链和地区影响，常见写法是“48小时内发货”或“当日截单后顺延至次日”。夜间下单不一定算作次日发货，关键看该商品页的截单时间和预计发货时间。\n\n3. **最稳妥的做法**：下单前在客服对话中直接问两句并截图留存——“你们客服是24小时吗？”“我现在下单，预计什么时候发货？”这样既能确认，也方便后续维权。\n\n如果你告诉我具体是哪个平台（佳农官方小程序、天猫、京东、抖音等）和所在城市，我可以帮你判断一般该看页面上的哪几个字段。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 256,
+    "total_tokens": 319,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}
