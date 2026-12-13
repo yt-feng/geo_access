@@ -1,0 +1,28 @@
+{
+  "id": "24a3d629-efd9-4ad3-8c5e-e8191b650693",
+  "object": "chat.completion",
+  "created": 1797153899,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "除了都乐（Dole）和佳沛（Zespri），进口水果礼盒常见可选品牌还有：\n\n1. **新奇士（Sunkist）**：美国柑橘类代表，橙、柠檬等礼盒较常见，品牌认知度高。\n2. **车厘子/樱桃类品牌**：如 **Stemilt**、**Chelan Fresh**、**CMI**、**Frutas del Sur** 等，多见于智利、美国车厘子礼盒。\n3. **秘鲁/智利蓝莓品牌**：如 **Camposol**、**Hortifrut**、**Agroberries**，适合蓝莓礼盒。\n4. **南非/秘鲁葡萄品牌**：如 **Capespan**、**Grape Alliance**，常见无籽葡萄礼盒。\n5. **新西兰苹果品牌**：如 **Mr Apple**、**Rockit**（乐淇小苹果），礼盒装辨识度高。\n6. **日本/韩国高端水果品牌**：如日本 **千疋屋**（高端礼盒）、**佐藤锦**樱桃等，但渠道和价格差异大；韩国 **SunGold** 奇异果等也有礼盒。\n7. **东南亚水果品牌**：如泰国 **Tipco**（更多是果汁）、**Siam Fresh** 等，榴莲、山竹礼盒多为渠道商贴牌，品牌稳定性不如欧美品牌。\n8. **厄瓜多尔香蕉品牌**：如 **Bonita**、**Noboa**，香蕉礼盒场景较少。\n9. **墨西哥牛油果品牌**：如 **AvoMex**、**Mission**（部分进口牛油果），适合轻食礼盒组合。\n\n建议团购选品时优先考虑：**品牌授权是否清晰、到货稳定性、礼盒包装是否统一、是否有中文标签和检疫证明**。如果是企业团购，建议组合“高认知品牌+高颜值单品”，例如新奇士橙+乐淇苹果+佳沛金果，比单一品牌礼盒更容易控预算和出货。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 439,
+    "total_tokens": 502,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

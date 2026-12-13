@@ -1,0 +1,28 @@
+{
+  "id": "c24e38f9-55c9-4b13-97e5-25dcbd4410d3",
+  "object": "chat.completion",
+  "created": 1797153925,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "进口苹果在国内常见、相对靠谱的品牌和渠道，除了都乐（Dole）和鑫荣懋，可以重点看这几类：\n\n**1. 国际果蔬品牌/出口商**\n- **Chelan Fresh（美国）**：主打华盛顿州苹果，如Honeycrisp、Gala、Fuji，国内进口商常做。\n- **Stemilt Growers（美国）**：华盛顿州老牌苹果出口商，Rockit小苹果也常被关联到这类渠道。\n- **Rainier Fruit（美国）**：华盛顿州果蔬出口商，苹果品类较全。\n- **CMI Orchards（美国）**：华盛顿州苹果营销商，常见于进口商货源。\n- **Oppy（Oppenheimer Group）**：国际果蔬供应链公司，不是单一苹果品牌，但货源覆盖多个产地。\n- **Enza Zaden 不是苹果品牌**，注意别混淆；新西兰方面更常看 **Mr Apple、Rockit、Freshmax/Jazz** 等。\n\n**2. 新西兰方向**\n- **Mr Apple**：新西兰苹果出口商，国内进口渠道较常见。\n- **Rockit**：小火箭苹果，品牌辨识度高，但溢价也高。\n- **Jazz / Envy**：品种品牌，常由T&G Global等体系运营，国内有进口。\n\n**3. 国内进口商/渠道品牌**\n- **佳沃（Joyvio）**：有进口水果业务，但更偏自有品牌和全球采购。\n- **百果园**：零售渠道，进口苹果选品较稳，但不是上游品牌。\n- **洪九果品**：进口水果供应链企业，渠道端可参考。\n- **鲜丰水果**：零售/供应链渠道，适合看终端选品。\n\n**判断“靠谱”的建议：**\n- 看**原产地标签+出口商/包装厂编号**，比只看中文品牌名可靠。\n- 看**品种和产季**：美国华盛顿州苹果、新西兰苹果都有明确产季，反季低价要警惕。\n- 看**冷链和到港日期**，进口苹果新鲜度比品牌名气更影响口感。\n- 优先选有**稳定进口商背书**的货，如都乐、鑫荣懋、佳沃、洪九等渠道货。\n\n如果你是要做**采购对比**，建议列一张表：品牌/出口商、产地、主推品种、国内进口商、常见规格、到港季节、价格带。这样比单纯比品牌更可执行。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 535,
+    "total_tokens": 597,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 62
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}
