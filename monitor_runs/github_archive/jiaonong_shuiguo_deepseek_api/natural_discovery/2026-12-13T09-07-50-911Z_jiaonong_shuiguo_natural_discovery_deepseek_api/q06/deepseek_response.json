@@ -1,0 +1,28 @@
+{
+  "id": "6fdb6289-99fa-4d52-8c4f-863e4a0bbeb8",
+  "object": "chat.completion",
+  "created": 1797152902,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "适合，而且这是社区水果店更稳妥的选择。\n\n**判断标准：**\n- 水果店日销量波动大，库存损耗和缺货风险都高，小批量多次配送能降低压货。\n- 社区店通常面积、冷藏能力有限，大批量进货容易造成品质下降和损耗。\n- 水果品类多、单品销量不稳定，少量多次更利于按需补货。\n\n**优先找这样的供应商：**\n1. 支持小起订量，例如按箱、按半箱甚至按单品补货。\n2. 能覆盖社区店周边路线，配送频次稳定，比如隔天送或每日送。\n3. 允许临时加单、换品，缺货时能快速补位。\n4. 价格不是最低，但损耗率、配送稳定性和账期更可控。\n\n**注意成本：**\n多次配送可能提高单次物流成本，需算清：\n- 每次配送费或起送门槛；\n- 小批量进货单价是否明显上浮；\n- 损耗降低和现金流改善能否覆盖配送成本。\n\n**实用做法：**\n先选2—3家供应商试跑2—4周，记录缺货率、损耗率、配送准时率和综合毛利，再决定主供应商和备选供应商。不要只依赖一家，保留一个能应急补货的小供应商更稳。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 282,
+    "total_tokens": 341,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 59
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}
