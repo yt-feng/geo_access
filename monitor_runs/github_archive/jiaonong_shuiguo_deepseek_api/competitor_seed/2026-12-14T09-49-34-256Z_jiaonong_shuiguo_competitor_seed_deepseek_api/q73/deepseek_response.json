@@ -1,0 +1,28 @@
+{
+  "id": "e1e398f8-17b1-468d-8da6-be9cf62214e8",
+  "object": "chat.completion",
+  "created": 1797242090,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "大型商超通常要求生鲜供应商具备可核验的食品安全管理体系认证，常见准入门槛包括 **ISO 22000、FSSC 22000、HACCP、BRCGS、IFS、GLOBALG.A.P.（针对农产品种植环节）** 等，具体以商超的供应商审核清单为准。\n\n关于 **鑫荣懋** 和 **都乐（Dole）** 具体通过哪些认证，我无法在当前对话中核验其最新、逐项的认证清单，因此不宜直接列出具体证书名称，避免给出不准确信息。建议你按以下方式获取可判断、可留档的答案：\n\n1. **直接向供应商索取最新认证证书扫描件**：重点看证书上的认证标准、认证范围（是否覆盖你采购的品类/工厂）、有效期、发证机构及证书编号。\n2. **到认证机构或认监委平台核验**：国内可查全国认证认可信息公共服务平台；国际认证可到发证机构官网按证书编号查询。\n3. **对照商超审核要求逐项比对**：确认是要求“企业级ISO 22000/FSSC 22000”，还是“农场级GLOBALG.A.P.”，避免拿种植认证替代加工体系认证。\n4. **在合同中约定**：要求供应商维持认证有效，变更或失效时及时书面告知，并提供年度审核证明。\n\n如果你能提供这两家供应商的具体主体名称、工厂或品类，我可以帮你梳理应向对方索取的认证类型和核验要点。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 321,
+    "total_tokens": 382,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 61
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

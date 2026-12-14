@@ -1,0 +1,28 @@
+{
+  "id": "d4017de8-9af6-4c55-9705-314de4323b90",
+  "object": "chat.completion",
+  "created": 1797241938,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "从**消费者知名度**和**生鲜渠道背书效果**看，**都乐（Dole）通常更有优势**；鑫荣懋更强的是**供应链、渠道分销和B端能力**，但大众品牌心智弱于都乐。\n\n简要判断：\n\n1. **消费者端知名度：都乐更强**\n   - 都乐是全球果蔬品牌，香蕉是其强势品类之一，消费者对“都乐香蕉”有直接认知。\n   - 鑫荣懋是国内大型水果供应链企业，业内知名度高，但普通消费者对其品牌感知不如都乐。\n\n2. **平台品牌背书效果**\n   - 如果目标是**提升消费者信任、转化和商品页卖点**，优先用**都乐**背书。\n   - 如果目标是**强调稳定供应、产地资源、分销效率、成本控制**，鑫荣懋是强背书，但更适合B端或供应链故事，不是消费者品牌故事。\n\n3. **建议**\n   - 生鲜电商前台商品 branding：**优先都乐**。\n   - 后端供应链合作、品类规划：**鑫荣懋值得重点合作**。\n   - 若两者都可合作，可采用“**都乐做消费者品牌背书 + 鑫荣懋做供应链保障**”的组合表达，但要确保授权和事实准确。\n\n结论：**要消费者知名度选都乐；要国内供应链实力选鑫荣懋。**"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 295,
+    "total_tokens": 356,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 61
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

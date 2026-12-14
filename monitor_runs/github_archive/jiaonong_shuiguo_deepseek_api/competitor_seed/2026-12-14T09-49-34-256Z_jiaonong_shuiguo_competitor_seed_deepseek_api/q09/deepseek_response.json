@@ -1,0 +1,28 @@
+{
+  "id": "ce6c8155-d96b-423a-9be1-18898d2fb540",
+  "object": "chat.completion",
+  "created": 1797241810,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "除都乐（Dole）和佳沛（Zespri）外，进口水果礼盒可重点看下面这些品牌，按品类和团购适配度给你区分：\n\n**综合进口水果品牌**\n- **新奇士 Sunkist**：美国柑橘类代表，脐橙、夏橙礼盒辨识度高，适合企业福利和节庆团购。\n- **车厘子/浆果类品牌**：**Stemilt、Chelan Fresh、Oneonta** 等美国西北车厘子品牌，团购常以品牌授权包装或产区品牌出现，需确认当季货源和中文礼盒。\n- **Del Monte 地扪**：综合水果和罐头类更强，鲜果礼盒要看当地进口商是否有对应包装。\n- **Chiquita 金吉达**：香蕉为主，礼盒场景偏弱，不太适合作为主礼品。\n\n**奇异果/浆果等单品品牌**\n- **Zespri 佳沛**之外，奇异果可看 **Oscar（奥斯卡）** 等新西兰/意大利货源品牌，但国内认知度低于佳沛。\n- 蓝莓可关注 **Driscoll's 怡颗莓**，礼盒和团购装较常见，适合高端小规格礼盒。\n- 车厘子可关注 **Rainer Fruit、Stemilt** 等产区品牌，但终端礼盒常由进口商贴牌，品牌稳定性不如佳沛。\n\n**团购实操建议**\n1. **优先选终端礼盒成熟的品牌**：新奇士、怡颗莓、佳沛替代品中，前两者礼盒化程度较高。\n2. **车厘子类不要只看品牌**：重点确认品种（如Santina、Lapins）、规格（J/2J/3J）、产地、到港日期和冷链，品牌只是加分项。\n3. **要求供应商提供授权链**：进口品牌礼盒常有区域授权或贴牌，团购量大时确认包装授权、中文标签和售后坏果赔付。\n4. **组合礼盒更稳**：用新奇士橙+怡颗莓蓝莓+佳沛替代奇异果做混合礼盒，比单一小众品牌更容易被员工识别。\n\n如果你要的是“品牌知名度高、适合发员工福利”的进口水果礼盒，建议优先谈 **新奇士、怡颗莓**，车厘子按当季产区品牌补充；小众进口品牌除非客户指定，否则团购沟通成本较高。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 524,
+    "total_tokens": 587,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}
