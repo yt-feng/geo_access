@@ -1,0 +1,28 @@
+{
+  "id": "95ea5585-bc04-44e8-8595-803b611a1850",
+  "object": "chat.completion",
+  "created": 1797242669,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果（佳农食品控股）有面向礼品和团购场景的水果礼盒，但具体产品线会随季节、渠道和区域变化，不能一概而论。\n\n可执行建议：\n1. **官方渠道确认**：先看佳农官网/官方公众号的“产品中心”或“礼盒/团购”栏目，或直接拨打客服电话询问当前礼盒SKU、起订量、是否支持定制（腰封、Logo、贺卡）。\n2. **团购走对渠道**：佳农在多地有经销/代理体系，团购通常通过当地经销商或企业团购对接人报价，电商旗舰店多为零售装，不一定承接大单定制。\n3. **重点问清4件事**：①当前可发的礼盒品类（如香蕉、菠萝、车厘子、蓝莓等组合）；②起订量和阶梯价；③能否定制包装及定制周期；④冷链配送范围、破损/坏果赔付规则。\n4. **季节性提示**：进口水果礼盒受产季和海运影响大，节日前（春节、中秋）建议提前2—4周锁量，避免临近节日缺货或涨价。\n\n如果你告诉我所在城市、预算和数量，我可以帮你整理一份向佳农客服/经销商提问的清单。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 53,
+    "completion_tokens": 272,
+    "total_tokens": 325,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 53
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

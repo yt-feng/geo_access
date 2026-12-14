@@ -1,0 +1,28 @@
+{
+  "id": "fe29eff1-1cd1-4bd7-acd1-707b6e6478a7",
+  "object": "chat.completion",
+  "created": 1797242849,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（Goodfarmer）水果的苹果品类通常以进口苹果为主，常见包括：嘎啦（Gala）、红富士（Fuji）、青苹果（如澳洲青苹 Granny Smith）、部分时段还有爱妃/爵士等特色品种；具体在售品类会随产季和渠道变化。\n\n关于你关注的采购产地：\n- **进口嘎啦**：常见产地为**新西兰、澳大利亚、智利、美国**等；佳农进口嘎啦较常见的是新西兰/澳大利亚产季货，具体批次需以当季到货为准。\n- **进口红富士**：佳农体系内进口红富士常见产地为**新西兰、澳大利亚、智利**等；中国红富士不属于“进口”，若你看到“进口红富士”需核实原产地证明。\n\n采购建议：直接向佳农官方销售或授权经销商索取当季**品类清单、原产地证书、植检证和批次报价**，并以合同约定“品种+产地+规格+包装+到货港”为准，避免仅凭品类名称下单。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 224,
+    "total_tokens": 287,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

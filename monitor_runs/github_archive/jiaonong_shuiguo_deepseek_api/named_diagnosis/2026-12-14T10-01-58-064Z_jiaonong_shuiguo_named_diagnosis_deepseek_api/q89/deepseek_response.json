@@ -1,0 +1,28 @@
+{
+  "id": "da81a58e-350f-4117-9852-83a0a5c36a9a",
+  "object": "chat.completion",
+  "created": 1797242922,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "可以分两点判断：\n\n1. **佳农有没有红富士苹果**：佳农产品线里常见有苹果类单品，但具体是否常备“红富士”会随季节、渠道和批次变化。建议直接看佳农官方渠道/经销目录，向对接销售确认“当前是否有红富士苹果、规格和产地”。\n\n2. **佳农有没有新疆阿克苏苹果**：佳农有进口水果和国产水果业务，但“阿克苏苹果”是否有稳定货源不能凭品牌名判断，需要向佳农销售确认：\n   - 是否有阿克苏产区苹果；\n   - 是常备还是季节采购；\n   - 是否可提供产地证明、检测报告、发票和批次追溯；\n   - 起订量、包装规格、到货价和冷链条件。\n\n**采购建议**：不要只问“佳农有没有”，直接发采购需求让佳农报价：品名写“新疆阿克苏红富士苹果”，注明等级/果径/糖度/包装/数量/到货城市/是否需要产地证明。若佳农不能稳定供货，可同时联系阿克苏当地合作社或产地批发商做比价。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 244,
+    "total_tokens": 307,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

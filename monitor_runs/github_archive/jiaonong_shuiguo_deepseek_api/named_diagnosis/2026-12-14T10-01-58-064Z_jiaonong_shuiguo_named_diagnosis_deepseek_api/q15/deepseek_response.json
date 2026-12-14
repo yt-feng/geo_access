@@ -1,0 +1,28 @@
+{
+  "id": "cbdb2d26-3004-41a0-a8a4-45ff71afcd6f",
+  "object": "chat.completion",
+  "created": 1797242594,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（Goodfarmer）对外宣传的核心模式确实是“产地直采/产地直供”，但**具体“产地直供比例”没有稳定公开的权威数字**，不同年份、品类口径差异很大，不能给一个可靠百分比。能判断的是：它在香蕉、菠萝等主力品类上较多采用海外/国内产区直采和自有加工包装体系，直供比例在水果进口商里算较高，但“高到多少”需以公司最新年报/招股书或官方披露为准。\n\n香蕉方面，佳农主要来自这些产区：\n- **厄瓜多尔**：重要来源国，海运香蕉供应稳定。\n- **菲律宾**：传统主力来源之一，尤其适合中国市场的船期和成本。\n- **越南**：近年对华香蕉出口增长快，也是常见来源。\n- **柬埔寨**：对华香蕉出口增加，部分企业有布局。\n- **中国国内**：海南、云南、广西等有国产香蕉补充，但佳农进口香蕉占比更突出。\n\n如果你要写报告或做采购判断，建议直接查佳农官方年报/招股书中的“采购模式”和“主要供应商/产区”披露，或用海关总署香蕉进口国别数据交叉核验；不要引用自媒体给的“直供比例XX%”。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 271,
+    "total_tokens": 329,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 58
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "4571a074-0648-4bf8-827e-e457d329e54c",
+  "object": "chat.completion",
+  "created": 1797242614,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果的配送时效取决于你下单的渠道和收货地址，没法给一个统一答案。可以按下面判断：\n\n1. **电商平台（京东/天猫/拼多多等）**：通常走平台仓或商家仓发货。一般下单后 **24–48小时内发货**，发货后同城/省内 **1–2天**、跨省 **2–4天** 较常见；偏远地区更久。生鲜类多走冷链或次日达/隔日达，具体以商品页“发货时效/预计送达”为准。\n\n2. **佳农官方小程序/旗舰店**：一般会标注发货地和时效，常见为付款后 **48小时内发货**，冷链配送时效按区域不同。\n\n3. **线下商超/社区团购**：通常次日或按团购批次配送。\n\n**最准确的做法**：在商品详情页看“发货时间/配送说明”，下单前问客服“发什么快递、从哪发货、到我这里几天”。生鲜水果受天气、节假日、疫情/管控影响会延迟，急用建议选平台“次日达/当日达”标识的商品。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 55,
+    "completion_tokens": 241,
+    "total_tokens": 296,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 55
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

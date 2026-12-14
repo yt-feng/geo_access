@@ -1,0 +1,28 @@
+{
+  "id": "1fa8a06b-eda5-41b4-9ef5-1354826e01cc",
+  "object": "chat.completion",
+  "created": 1797242629,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农的水果业务里，苹果不是最强品类，但属于“有稳定供货、偏大众化”的品类。可以这样判断：\n\n- **苹果品类整体**：佳农以香蕉起家，香蕉、菠萝等更强势；苹果更多是补充品类，常见国产富士、嘎啦等，定位偏商超/电商走量，品质稳定性一般看批次，不是精品苹果专门品牌。\n- **是否有进口苹果**：佳农有进口水果业务，但进口苹果不是其固定主推。实际是否销售进口苹果（如新西兰爱妃/火箭果、美国蛇果、智利苹果等）要看渠道和季节，线上旗舰店/商超货架会随产季调整；不能一概认为佳农长期稳定有进口苹果。\n- **购买建议**：如果你要买进口苹果，优先看具体商品标签的原产国、品种和报关信息；要买佳农苹果，建议选其国产富士类走量款，别对“高端进口苹果”期待过高。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 54,
+    "completion_tokens": 213,
+    "total_tokens": 267,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 54
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

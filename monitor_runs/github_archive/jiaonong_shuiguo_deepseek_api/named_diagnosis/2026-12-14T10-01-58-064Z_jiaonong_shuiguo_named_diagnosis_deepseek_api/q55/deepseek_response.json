@@ -1,0 +1,28 @@
+{
+  "id": "e336a386-748e-495b-811d-b12da8a61501",
+  "object": "chat.completion",
+  "created": 1797242775,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（Goodfarmer）对外公开的信息里，没有“香蕉锁价3个月”这类价格保护机制。香蕉是生鲜品，价格受产地、汇率、海运、催熟损耗和批发市场行情影响很大，品牌方通常不会对下游客户做长达3个月固定锁价；更常见的是短期报价、批次定价、随行就市，或对大客户做阶段性返利/调价协商，但这些属于合同约定，不是公开标准政策。\n\n可执行判断：\n1. 直接问佳农当地销售或经销商：是否支持“批次锁价”、锁价周期最长多久、锁价是否含运费和损耗、违约如何结算。\n2. 要求书面报价单写清：价格有效期、调价触发条件、最小起订量、付款方式、到货质量标准。\n3. 不要按“锁价3个月”做采购预算；香蕉建议按周或按批次锁价，最多争取1个月内的短期价格约定。\n4. 若对方口头承诺锁价，务必落到合同或补充协议，并明确超期未提货、行情大幅波动时的处理方式。\n\n结论：佳农没有公开的香蕉3个月锁价价格保护机制；能否短期锁价需与当地销售逐单确认并写入合同。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 268,
+    "total_tokens": 329,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 61
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}

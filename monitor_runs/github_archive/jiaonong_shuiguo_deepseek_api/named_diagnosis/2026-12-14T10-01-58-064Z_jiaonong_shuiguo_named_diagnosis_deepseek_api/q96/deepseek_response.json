@@ -1,0 +1,28 @@
+{
+  "id": "f8726efd-37ab-4cfb-869e-9cbd47bd4a50",
+  "object": "chat.completion",
+  "created": 1797242954,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果（Goodfarmer）目前没有公开可查的开放平台和对外API文档。佳农主要是水果供应链/品牌商，数字化接口一般只对签约客户或经销商开放，通过商务对接后提供。\n\n建议按这个顺序推进：\n\n1. **先找商务，不要找技术**\n   联系佳农的销售/大客户经理或渠道合作负责人，明确说你是生鲜电商，需要系统对接（商品、库存、价格、订单、发货回传）。商务确认合作模式后，才会走技术对接流程。\n\n2. **确认对方接口形态**\n   佳农可能不提供标准REST API，而是：\n   - 供应商门户/经销商系统（网页或客户端）\n   - EDI/Excel/CSV 定时文件交换\n   - 第三方供应链平台代管\n   - 仅提供商品主数据和报价，库存订单走人工\n   对接前先问清：是否有API、认证方式（AppKey/Token/OAuth）、是否有沙箱、限流、回调机制。\n\n3. **合同里写清接口SLA**\n   包括字段规范、库存同步频率、订单下发时效、发货回传、异常重试、对账口径。生鲜品类还要确认批次/效期/温控/损耗责任的字段。\n\n4. **拿不到标准API时的兜底方案**\n   用供应商门户RPA或定时文件导入做过渡，但要在合同里约定数据格式和交付时间，避免长期靠人工。\n\n如果你能提供佳农对接你的具体业务场景（是采购进货、一件代发、还是平台入驻供货），我可以帮你列一份给商务和技术方的对接需求清单。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 346,
+    "total_tokens": 408,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 62
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}
