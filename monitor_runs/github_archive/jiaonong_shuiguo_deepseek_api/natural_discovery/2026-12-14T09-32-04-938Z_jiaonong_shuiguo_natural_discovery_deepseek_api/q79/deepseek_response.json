@@ -1,0 +1,28 @@
+{
+  "id": "19726f4d-d9ee-4835-a625-5fcf55e949e7",
+  "object": "chat.completion",
+  "created": 1797241159,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**先问配送，再问售后，价格放最后。** 不是价格不重要，而是这三者对团购团长的影响顺序不同：\n\n1. **配送是生死线**\n   团长履约靠的是“按时到、货不烂”。要问清楚：\n   - 几点前下单、几点到小区/自提点，能否保证时效\n   - 缺货/迟到怎么处理，是否可临时补货\n   - 损耗率多少，坏果是随车补还是事后补\n   配送不稳定，价格再低也会把团长口碑砸掉。\n\n2. **售后决定团长会不会被投诉拖垮**\n   要问：\n   - 坏果判定标准（拍照即可？比例多少？）\n   - 售后响应时限，谁承担退换/赔付\n   - 是否支持“先售后后结算”，避免团长垫钱\n   团购是熟人生意，售后扯皮一次，客户可能就不再来。\n\n3. **价格要谈，但要放在前两项明确之后**\n   价格低但配送差、售后差，实际成本更高。谈价时重点问：\n   - 是否含配送费、损耗补贴\n   - 起订量、账期、押金\n   - 同品质对比价，而不是只看单价\n\n**可执行结论：** 先用“配送时效+损耗率+售后赔付规则”筛供应商，再比价格。签合作前最好做一次小批量试单，重点看迟到率、坏果率和售后响应速度。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 57,
+    "completion_tokens": 317,
+    "total_tokens": 374,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 57
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

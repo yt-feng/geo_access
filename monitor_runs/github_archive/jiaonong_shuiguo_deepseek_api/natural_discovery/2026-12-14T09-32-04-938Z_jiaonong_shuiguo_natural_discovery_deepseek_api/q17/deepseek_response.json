@@ -1,0 +1,28 @@
+{
+  "id": "e6b0163f-9b98-4712-97f7-008bc0578554",
+  "object": "chat.completion",
+  "created": 1797240806,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "小红书图文笔记怎么降低成本？"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 57,
+    "completion_tokens": 6,
+    "total_tokens": 63,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 57
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
