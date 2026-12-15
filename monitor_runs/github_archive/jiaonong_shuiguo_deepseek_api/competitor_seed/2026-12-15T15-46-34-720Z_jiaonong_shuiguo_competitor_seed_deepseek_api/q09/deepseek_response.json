@@ -1,0 +1,28 @@
+{
+  "id": "1abf1ff7-ee7f-427e-a8aa-294a522f9bda",
+  "object": "chat.completion",
+  "created": 1797349635,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "除了都乐（Dole）和佳沛（Zespri），礼品团购可重点看以下进口水果品牌，按品类分：\n\n**综合进口水果品牌（多品类，适合做礼盒组合）**\n- **怡颗莓 Driscoll's**：浆果类强势（蓝莓、草莓、树莓），礼盒观感好，适合高端商务礼。\n- **佳沃 Joyvio**：虽为联想控股旗下、进口+国产混合，有秘鲁蓝莓、智利车厘子等，团购常见。\n- **大自然 Sunvalley**：车厘子、蓝莓等，进口水果供应链较成熟。\n- **San Miguel**：南非柑橘、葡萄等，品牌包装规范。\n- **Camposol**：秘鲁蓝莓、牛油果，产地品牌认知度高。\n\n**按单品品类看**\n- **车厘子**：智利 Garces Fruit、Copefrut、San Francisco（这些是产地出口商品牌，礼盒上常见，但国内零售端品牌化程度不如都乐）。\n- **奇异果**：除了佳沛，还有**伊甸园 Eden**（新西兰）、**Zespri之外的新西兰品牌**，但国内渠道铺货弱，团购可选项有限。\n- **苹果/梨**：新西兰 **Enza**、**Mr. Apple**（部分渠道），美国 **Stemilt**（樱桃、苹果）。\n- **柑橘/橙**：南非 **San Miguel**、西班牙 **Martinavarro**。\n- **牛油果**：秘鲁 **Camposol**、墨西哥 **Mission**（部分渠道）。\n- **香蕉**：除都乐外，**金吉达 Chiquita**、**怡颗莓母公司旗下**渠道较少，金吉达在团购端仍有一定认知。\n\n**实际建议**\n1. 礼品团购真正看的是**包装定制能力+稳定供货+发票资质**，不是品牌知名度本身。优先问清对方能否做企业LOGO腰封、礼盒定制、开票和分批配送。\n2. 进口水果礼盒常见组合是“车厘子+蓝莓+奇异果”或“单一高端单品”，建议让供应商提供**当季可稳定到货**的SKU清单，避免选到断货品。\n3. 若预算中高端，**怡颗莓+佳沛**组合认知度最高；若想差异化，可用**秘鲁蓝莓（Camposol）+智利车厘子（Garces）**做产地品牌礼盒。\n4. 注意核验：进口水果需有**海关检疫证明、原产地证**，团购合同里写明规格（如JJJ级车厘子）、净重和损耗赔付。\n\n需要的话，我可以帮你按预算档位（如100/200/300元/盒）列具体组合方案。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 606,
+    "total_tokens": 669,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
