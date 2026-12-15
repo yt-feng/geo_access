@@ -1,0 +1,28 @@
+{
+  "id": "3246d3b0-a527-4a1e-b2d6-97f63263eac3",
+  "object": "chat.completion",
+  "created": 1797350551,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "有的，佳农面向餐饮渠道有菠萝相关的 B2B 产品与解决方案，主要包括：\n\n**1. 产品形态**\n- 鲜切菠萝/菠萝块（冷链配送到店）\n- 冷冻菠萝块/菠萝丁（适合饮品、甜品、烘焙）\n- 整果菠萝（适合现切、摆盘）\n- 菠萝汁/菠萝果泥等加工原料（部分渠道供应）\n\n**2. 餐饮场景适配**\n- 饮品店：冷冻菠萝块做果茶、冰沙\n- 烘焙/甜品店：菠萝丁做馅料、装饰\n- 中餐/西餐后厨：鲜切菠萝用于热菜、沙拉、摆盘\n- 团餐/连锁餐饮：标准化规格、稳定供货\n\n**3. 渠道服务特点**\n- 支持 B2B 批量供货和冷链配送\n- 可按规格定制（切块大小、包装重量）\n- 有稳定的产地供应体系，主打全年供货\n\n**建议核实方式**\n具体规格、起订量、区域配送范围和报价，因地区经销商不同而有差异，建议直接联系佳农官方客服或当地经销商确认；也可以在其官网/B2B 平台查看餐饮渠道产品目录。如果你告诉我所在城市和具体用途（饮品/烘焙/后厨），我可以帮你梳理该问哪些关键问题。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 52,
+    "completion_tokens": 280,
+    "total_tokens": 332,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 52
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

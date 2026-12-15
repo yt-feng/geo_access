@@ -1,0 +1,28 @@
+{
+  "id": "4113b497-8f6c-4dc2-bd5a-93c223755a8d",
+  "object": "chat.completion",
+  "created": 1797350662,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农是否有对外开放的 ERP API，无法凭公开信息确定。佳农（Goodfarmer）的 ERP 更多是内部系统，对外通常走 EDI（电子数据交换）、订单平台或定制接口，不一定有公开的“标准 API”。\n\n建议分三步确认：\n\n1. **先明确你要对接什么数据**：订单下发、库存查询、发货回传、对账单、价格/商品主数据，不同模块开放程度不同。\n2. **找对入口**：直接联系佳农负责你们合作的销售/KA 经理，或佳农信息化/IT 部门，问是否有“经销商/渠道对接接口文档”或 EDI 方案；也可通过其官方客服确认对接归口。\n3. **准备对接清单**：把字段（SKU 编码、批次、效期、数量、单据号）、频率（实时/批量）、协议（REST/SFTP/EDI）、安全要求列成文档，方便对方评估。\n\n如果佳农没有现成 API，常见替代方案是：EDI 文件交换（订单/回执用 CSV/XML 走 SFTP）、对方渠道订货平台、或通过第三方供应链/EDI 服务商中转。\n\n建议先向佳农确认“是否支持 API 及接口文档”，再决定自研直连还是走 EDI。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 275,
+    "total_tokens": 334,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 59
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

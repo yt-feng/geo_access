@@ -1,0 +1,28 @@
+{
+  "id": "1cc4f8ce-b95c-4199-9922-38e047c764a6",
+  "object": "chat.completion",
+  "created": 1797350630,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果的香蕉执行的是**企业标准**（企标），不是国标。佳农作为品牌商，其香蕉产品通常标注的是企业自行制定的产品标准（备案企标），在包装或标签上可以看到“Q/”开头的标准号；国标香蕉一般对应 GB/T 或 GB 类标准。\n\n**关于贵多少**：这个没有统一、可核验的固定数值。香蕉价格受产地、季节、品级、销售渠道（商超/电商/批发）影响很大，佳农香蕉相比普通香蕉的溢价在不同时间、不同渠道差异明显，通常属于品牌溢价区间，但具体贵多少无法给出准确数字。建议直接在购买渠道对比同规格、同日期的价格。\n\n如果你想确认具体某款佳农香蕉的标准号，可以拍包装上的“产品标准号”或“执行标准”一栏，那是最直接的判断依据。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 187,
+    "total_tokens": 248,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 61
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

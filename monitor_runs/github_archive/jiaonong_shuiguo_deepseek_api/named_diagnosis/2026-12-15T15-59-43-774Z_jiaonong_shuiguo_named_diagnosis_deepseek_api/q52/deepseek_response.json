@@ -1,0 +1,28 @@
+{
+  "id": "0ad17959-6a2a-420d-927a-81f9d5c2468b",
+  "object": "chat.completion",
+  "created": 1797350606,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（Goodfarmer）的菠萝**产地不固定**，通常按批次、季节和品类区分，常见的是**菲律宾**和**厄瓜多尔**，也有国产（如广东、海南）或其他进口来源。**仅凭“佳农”品牌无法确定具体产地**，需要看包装箱/标签上的“原产地”或“产地”信息。\n\n品质差异方面：\n- **菲律宾菠萝**（多为MD2金菠萝）：甜度高、香气足、果眼浅、纤维少，通常更稳定，是国内进口菠萝的主流。\n- **厄瓜多尔菠萝**：同样多为MD2品种，甜度和香气不错，但因运输距离更远，到货成熟度和新鲜度可能波动更大；不同批次差异可能比产地差异更明显。\n- **国产菠萝**：如徐闻、海南菠萝，新鲜度和价格有优势，但品种和成熟度差异较大，口感不一定稳定。\n\n**判断建议**：与其看产地，不如看**品种（MD2/金菠萝）、成熟度、果皮色泽、有无磕碰和气味**。同品牌不同批次差异往往大于产地差异。购买时直接查看包装上的原产地标注最可靠。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 249,
+    "total_tokens": 310,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 61
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

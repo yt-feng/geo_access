@@ -1,0 +1,28 @@
+{
+  "id": "e6f2bd13-6d3d-4f38-814a-e4bb8a6f2f02",
+  "object": "chat.completion",
+  "created": 1797350603,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果礼盒定制团购的思路可以这样判断：\n\n**1. 最小起订量**\n佳农属于品牌方，团购定制礼盒通常需要走经销/团购渠道，MOQ没有统一公开标准，一般取决于：\n- 礼盒规格（单果几斤、几种水果组合）\n- 是否印logo\n- 是否需要重新设计包装\n- 配送城市和季节（水果有产季限制）\n\n实操建议：直接提供三个信息去问——**预算区间、预计采购数量（如100/300/500盒）、logo定制需求**，让对方给阶梯报价。通常100盒起是较常见的团购门槛，印logo往往要300～500盒起，但最终以佳农授权经销商或官方团购客服的书面报价为准，不能凭经验当承诺。\n\n**2. 能否印logo**\n可以谈，但要注意：\n- 品牌方礼盒一般允许在**外箱、封套、贺卡、贴纸**上加印企业logo，不一定能改水果本身包装和佳农品牌标识；\n- 通常要求logo文件（矢量AI/CDR/SVG）、打样确认、额外制版费；\n- 起订量会比无logo版本更高，交付周期也更长（打样+生产一般多出7～15天）。\n\n**3. 建议立刻确认的事**\n- 找佳农官方团购或授权经销商，确认对方能否提供**授权书**；\n- 要求写明：MOQ、logo位置与尺寸、打样费、制版费、交货期、破损/坏果赔付标准；\n- 水果礼盒务必约定**坏果率与补发条款**，这是团购最容易扯皮的点。\n\n最终数字以对方书面报价为准，我可以帮你把询价清单整理成一句话直接发给供应商。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 385,
+    "total_tokens": 451,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 66
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

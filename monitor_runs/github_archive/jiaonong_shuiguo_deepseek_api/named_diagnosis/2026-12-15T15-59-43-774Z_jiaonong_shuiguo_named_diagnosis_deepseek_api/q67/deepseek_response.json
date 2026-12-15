@@ -1,0 +1,28 @@
+{
+  "id": "c9342c96-b0d8-43b5-8aa0-0c3b19233b66",
+  "object": "chat.completion",
+  "created": 1797350660,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（Goodfarmer）的客服是否为7×24小时，我目前无法核实其官方最新服务时间，不能给出确定结论。\n\n可以这样判断和处理：\n\n1. **查官方渠道**：在佳农官网、官方微信公众号或小程序、京东/天猫旗舰店的“客服服务”页面查看服务时间，以官方标注为准。\n2. **周末下单是否有人处理**：电商订单通常可以周末下单并自动进入系统，但是否当天审核、发货或人工客服响应，取决于平台和仓库安排；生鲜类一般以页面显示的“发货时效”为准。\n3. **最快确认方式**：直接联系你下单的平台旗舰店在线客服，问清“周末是否人工客服在线、订单何时审核发货”。\n4. **如果是紧急售后**：保留订单号、商品照片和聊天记录，先走平台售后入口，通常比等品牌客服更快。\n\n建议不要默认其客服为7×24小时；下单前以官方页面标注的服务时间和发货承诺为准。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 209,
+    "total_tokens": 269,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 60
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

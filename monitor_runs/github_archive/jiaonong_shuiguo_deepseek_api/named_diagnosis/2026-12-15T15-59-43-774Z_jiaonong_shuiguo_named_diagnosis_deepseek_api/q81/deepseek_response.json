@@ -1,0 +1,28 @@
+{
+  "id": "7cfe8856-e256-41ae-b709-274ce3f8dfe2",
+  "object": "chat.completion",
+  "created": 1797350716,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "小包装规格是有的，具体规格和起订量不能凭记忆给出准确数字，建议以佳农经销商的《产品规格表》和报价单为准。\n\n对便利店小面积场景，给几条可执行建议：\n\n1. **先向佳农当地经销商要“小规格单SKU清单”**：明确问清楚香蕉、苹果、柑橘等主力品类的最小包装重量、箱规（每箱几包）、保质期和配送频次。你提到的3kg香蕉通常属于批发/小B装，更适合便利店和小型水果店，但需确认经销商是否在你的城市供货、是否设起订量。\n\n2. **小包装优先选“净重小、周转快”的品类**：香蕉建议1kg～3kg档，苹果/柑橘可考虑1kg～2kg袋装或4～6粒装；体积小、货架占用少、单价低更好动销。\n\n3. **控制库存**：香蕉损耗高，首次上架建议每店按2～3天销量备货，先少量试销，卖动再增加箱规。\n\n4. **向经销商确认三件事**：是否支持小批量混装配送、退换/损耗政策、到货频率。便利店面积小，配送频率比单价更关键。\n\n你可以先联系佳农官方客服或当地经销商，索取最新规格表后再定SKU；如果方便，告诉我你的城市和门店面积、日均客流，我可以帮你把选品组合和备货量算得更具体。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 317,
+    "total_tokens": 383,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 66
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
