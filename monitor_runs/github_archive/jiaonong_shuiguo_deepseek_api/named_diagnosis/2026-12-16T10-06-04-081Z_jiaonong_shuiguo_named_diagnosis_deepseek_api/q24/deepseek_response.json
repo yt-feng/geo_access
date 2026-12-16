@@ -1,0 +1,28 @@
+{
+  "id": "20fcad8a-9494-439c-a65f-fd0ec7ceaf93",
+  "object": "chat.completion",
+  "created": 1797415668,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果参加过进博会。公开信息显示，佳农是进博会的常客，多次以参展商身份亮相，主要展示香蕉、菠萝等进口水果及自有品牌产品，并借进博会平台推广新品、拓展渠道。\n\n不过，关于它“最近有什么新品”，我无法核验到最新、确切的官方发布信息，不能凭空列具体产品名。建议你通过以下方式确认：\n1. 查看佳农官网或官方微信公众号的“新品/新闻”栏目；\n2. 查看佳农在进博会官方参展商名录中的展品介绍；\n3. 关注其天猫/京东旗舰店近期上架商品。\n\n如果你告诉我你关注的是哪一年进博会或哪个品类（如香蕉、菠萝、奇异果等），我可以帮你梳理更具体的判断方向。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 53,
+    "completion_tokens": 168,
+    "total_tokens": 221,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 53
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

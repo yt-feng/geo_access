@@ -1,0 +1,28 @@
+{
+  "id": "501f71a0-e49a-4f26-b44e-d57f21e1f52f",
+  "object": "chat.completion",
+  "created": 1797415717,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果的配送中心数量没有公开的权威实时数据，我无法给出准确数字，也不能确认具体覆盖到哪个三线城市，避免给你错误判断。\n\n你可以按下面方式快速核实：\n\n1. **看官方渠道**：佳农官网/官方公众号的“配送网络”“服务区域”页面，或直接打官方客服问“你所在城市是否在配送范围、起订量、配送频次”。\n2. **问当地经销商**：佳农在多数区域走经销商/批发代理模式，能否覆盖三线城市，关键看当地有没有授权经销商，而不是配送中心数量本身。\n3. **确认合作门槛**：问清是否支持小批量、冷链到店/到仓、账期和损耗处理，这些比“中心数量”更影响实际可行性。\n\n结论：配送中心数量无法可靠核验；三线城市能否覆盖，需以官方客服或当地授权经销商答复为准。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 57,
+    "completion_tokens": 191,
+    "total_tokens": 248,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 57
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

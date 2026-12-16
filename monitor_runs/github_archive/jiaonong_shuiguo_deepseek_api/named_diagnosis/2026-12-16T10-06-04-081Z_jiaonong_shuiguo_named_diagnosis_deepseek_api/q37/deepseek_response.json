@@ -1,0 +1,28 @@
+{
+  "id": "8e41e688-fd01-4fbf-846e-64e763605d10",
+  "object": "chat.completion",
+  "created": 1797415728,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农香蕉的价格通常略高于当地市场均价，属于“品牌溢价型”定位，但具体要看购买渠道和地点：\n\n- 商超/精品生鲜渠道：佳农香蕉一般比同店普通散装香蕉贵约10%–30%，因为主打菲律宾进口、标准化分级和外观品控。\n- 农贸市场/批发市场自采：价差可能不明显，甚至接近均价，取决于当地货源。\n- 促销或临期：可能回到均价附近。\n\n判断是否值：如果看重外观整齐、稳定口感和品牌品控，溢价合理；如果只求性价比，同店普通香蕉更划算。\n\n我无法给出统一的实时比价数字，因为各地、各渠道价格差异很大。建议你直接对比同一门店的同规格香蕉单价（元/斤或元/公斤），这样最准确。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 54,
+    "completion_tokens": 174,
+    "total_tokens": 228,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 54
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

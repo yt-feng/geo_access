@@ -1,0 +1,28 @@
+{
+  "id": "416dfa15-ac62-4d59-8dc2-cc53e6ad65ae",
+  "object": "chat.completion",
+  "created": 1797415709,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我无法确认这个数据是不是去年的。这类具体进口量数字我无法核验来源，也不能凭空判断它的统计年份。\n\n建议你按以下方式判断：\n\n1. **看原始出处的时间标注**：如果来自佳农官方新闻稿、年报或行业报告，通常会在文中写明“2023年”“2024年”等统计年度，以原文标注为准。\n2. **看发布媒体和日期**：同一数字在不同年份的报道中可能被反复引用，看首次发布的时间更可靠。\n3. **直接向佳农核实**：通过官网、投资者关系渠道或客服确认是否为最新年度数据。\n\n如果你把原文段落或链接发给我，我可以帮你分析这个数字的上下文和可能的年份线索。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 152,
+    "total_tokens": 211,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 59
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

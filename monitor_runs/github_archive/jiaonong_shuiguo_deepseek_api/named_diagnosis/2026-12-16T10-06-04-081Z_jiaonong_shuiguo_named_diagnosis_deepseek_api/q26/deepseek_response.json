@@ -1,0 +1,28 @@
+{
+  "id": "d90c6851-f8d9-4648-856b-1b0c9a9549b7",
+  "object": "chat.completion",
+  "created": 1797415676,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（Goodfarmer）主要以香蕉进口和分销为主，**不面向普通消费者提供“上门催熟”或零售催熟服务**。它的香蕉催熟通常属于供应链环节：在港口或区域配送中心用催熟库集中处理，再按成熟度配送到商超、水果店等渠道。\n\n如果你是想让香蕉更快熟，可参考：\n\n- **买已催熟香蕉**：向佳农经销商/商超确认到货成熟度，选“可即食”批次。\n- **自己催熟**：把香蕉和苹果/梨装进纸袋，室温放置1–3天；或用报纸包裹，避免塑料袋闷出水汽。\n- **少量快速催熟**：用纸箱+苹果，放在20–25℃环境，每天检查软硬和果皮变化。\n- **注意**：不要低温冷藏未熟香蕉，否则易“僵果”不熟；也不要密封过严导致发霉。\n\n如果你说的是**批发采购、门店配送或定制成熟度**，需要直接联系佳农当地经销商或官方销售渠道确认是否有催熟库及配送能力，普通客服渠道一般只处理商品售后。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 53,
+    "completion_tokens": 245,
+    "total_tokens": 298,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 53
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
