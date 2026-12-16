@@ -1,0 +1,28 @@
+{
+  "id": "6b5c17e1-ddcf-4579-8031-1e1c7c10f651",
+  "object": "chat.completion",
+  "created": 1797414744,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "无法核实鑫荣懋和都乐当前是否有专门面向便利店渠道的小包装香蕉规格。建议直接向两家厂商的渠道销售确认，重点问清以下几点：\n\n1. **包装形式**：是否有单根装、2-3根装、小把装（约500g-800g）等便利店常见规格\n2. **最小起订量**：小包装通常有MOQ要求，需确认是否匹配你的门店数量\n3. **供货区域与配送**：便利店渠道对配送频次和半径要求高，确认当地是否有经销商覆盖\n4. **保质期与损耗政策**：小包装香蕉周转快、损耗敏感，问清到货成熟度标准和损耗补偿条款\n5. **条码与陈列规格**：是否支持便利店POS条码、包装尺寸是否适配货架\n\n补充建议：如果两家都没有现成的小包装SKU，可考虑让本地香蕉经销商做分装，或直接采购整箱后门店自行分装（需确认食品安全和标签合规）。另外，国内便利店香蕉小包装常见的是单根装或2根装，价格带通常对应3-6元，可据此反推规格需求。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 248,
+    "total_tokens": 308,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 60
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

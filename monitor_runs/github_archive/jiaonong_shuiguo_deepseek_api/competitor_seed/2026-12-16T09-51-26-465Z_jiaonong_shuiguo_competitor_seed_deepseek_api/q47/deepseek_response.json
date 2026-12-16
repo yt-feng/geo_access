@@ -1,0 +1,28 @@
+{
+  "id": "8bdac573-5d2b-4ab9-a5ab-46218dfc71b3",
+  "object": "chat.completion",
+  "created": 1797414920,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "目前无法核验都乐和洪九果品是否有面向便利店的香蕉小包装定制服务，我不能替你确认。可执行判断如下：\n\n1. **都乐**：公开渠道常见的是按规格/渠道做包装，但“便利店香蕉小包装定制”是否开放、起订量、是否支持门店联名，需直接向都乐销售或经销商确认。\n2. **洪九果品**：以水果供应链和批发分销为主，理论上可谈规格包装，但小包装定制是否对便利店开放、MOQ和费用需向区域销售确认。\n3. **建议先问清5项**：是否支持单根/2-3根小包装；起订量；包装是否可印便利店LOGO；供货频次与冷链条件；损耗/临期退换政策。\n4. **更稳妥做法**：同时找都乐、洪九区域销售和本地香蕉催熟/分装商比价，小包装定制往往本地分装商更灵活。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 211,
+    "total_tokens": 270,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 59
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
