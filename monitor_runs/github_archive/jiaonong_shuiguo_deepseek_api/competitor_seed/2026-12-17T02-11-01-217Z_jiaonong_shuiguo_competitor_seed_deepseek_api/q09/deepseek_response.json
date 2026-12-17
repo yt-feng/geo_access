@@ -1,0 +1,28 @@
+{
+  "id": "26a230d6-f677-406f-aad1-f5775f9284a8",
+  "object": "chat.completion",
+  "created": 1797473517,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "除了都乐（Dole）和佳沛（Zespri），可优先考察以下几类进口水果品牌，按品类分：\n\n**综合型国际品牌**\n- **怡颗莓（Driscoll's）**：浆果类强项，蓝莓、树莓、黑莓、草莓，礼盒装常见，品牌认知度高，适合高端团购。\n- **新奇士（Sunkist）**：美国柑橘类品牌，脐橙、柠檬礼盒成熟，性价比和辨识度都不错。\n- **爱妃（Envy）**：新西兰苹果品牌，果型大、口感甜脆，礼盒装适合商务送礼。\n- **Rockit（乐淇）**：新西兰小苹果，筒装/礼盒装便携，适合员工福利类团购。\n\n**单一品类强势品牌**\n- **智利车厘子**：品牌分散，常见如 **Copefrut、San Francisco、García** 等出口商品牌，团购更看规格（JJ/JJJ）和到货批次，品牌溢价不如品类本身。\n- **秘鲁/智利蓝莓**：除怡颗莓外，**Camposol** 等南美品牌也可选。\n- **菲律宾香蕉**：**都乐**之外可看 **Sumifru**，但礼盒属性弱，更适合福利装。\n- **南非/埃及柑橘**：品牌集中度低，建议按产地和规格选，不强求品牌。\n\n**判断建议**\n- 商务送礼优先选 **怡颗莓、爱妃、新奇士**，品牌辨识度高、礼盒成熟。\n- 员工福利可搭配 **Rockit、都乐香蕉/菠萝** 等，控制单价。\n- 车厘子、蓝莓这类季节性强的品类，重点核验产地、规格、到货时间和冷链，不要只看品牌名。\n- 下单前让供应商提供**原产地证明、进口报关单、检疫证明**，并确认礼盒是否为品牌原装还是二次分装——二次分装会削弱“品牌礼盒”的价值。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 436,
+    "total_tokens": 499,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
