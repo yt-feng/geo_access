@@ -1,0 +1,28 @@
+{
+  "id": "80dcdba2-ca56-43ae-804c-1f770e317432",
+  "object": "chat.completion",
+  "created": 1797474460,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农和都乐都是国内常见的香蕉品牌，但定位和渠道不同，简单对比：\n\n**质量**\n- **都乐**：品控更稳定，果形、成熟度、外观一致性通常更好，产地和供应链管理较成熟，商超货架上“买到即食好果”的体验更稳。偏中高端定位。\n- **佳农**：也是大品牌，品控整体不错，但批次间波动可能比都乐稍大，性价比路线更明显。部分渠道的果品外观和成熟度一致性略逊于都乐。\n\n**价格**\n- **佳农**：通常更便宜，促销力度大，同规格下常见价格低于都乐，性价比优势明显。\n- **都乐**：定价偏高，品牌溢价和品控成本体现在价格上。\n\n**结论**\n- 追求**稳定品质、即买即吃、少踩雷**：都乐更有优势。\n- 追求**性价比、日常大宗消费**：佳农更有优势。\n\n实际选择还要看具体渠道和批次——同一品牌不同门店、不同产季差异可能很大。建议购买时看果皮颜色、果指饱满度、有无黑斑和碰伤，比只看品牌更可靠。如果你能告诉我具体城市和购买渠道（如盒马、永辉、山姆等），我可以给更针对性的建议。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 56,
+    "completion_tokens": 284,
+    "total_tokens": 340,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 56
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

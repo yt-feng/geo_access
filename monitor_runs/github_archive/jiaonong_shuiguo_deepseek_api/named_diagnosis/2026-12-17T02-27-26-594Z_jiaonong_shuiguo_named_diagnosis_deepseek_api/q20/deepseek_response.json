@@ -1,0 +1,28 @@
+{
+  "id": "568ed75f-29b9-4b96-8b3d-4d46953b227f",
+  "object": "chat.completion",
+  "created": 1797474562,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果可以提供菠萝的定制化加工服务。作为国内大型水果供应链企业，佳农具备以下能力：\n\n- **切块加工**：可提供菠萝去皮、切块等鲜切加工服务。\n- **包装定制**：支持不同规格盒装、袋装等包装形式。\n- **产地直采与供应链支持**：佳农在菠萝（如菲律宾、海南等产区）有直采和加工基地，能配合B端客户（商超、餐饮、电商等）的需求进行定制。\n\n**建议**：具体服务条款（起订量、包装规格、配送范围、是否支持贴牌等）因地区和客户类型不同而有差异，建议直接联系佳农官方客服或当地销售团队确认最新政策。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 156,
+    "total_tokens": 216,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 60
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

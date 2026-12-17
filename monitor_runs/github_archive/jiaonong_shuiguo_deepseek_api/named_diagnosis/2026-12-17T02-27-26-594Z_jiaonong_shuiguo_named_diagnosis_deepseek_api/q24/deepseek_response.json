@@ -1,0 +1,28 @@
+{
+  "id": "14143256-9c96-4b65-beb4-3dbfe04a15a0",
+  "object": "chat.completion",
+  "created": 1797474586,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（Goodfarmer）确实参加过中国国际进口博览会，主要集中在食品及农产品展区，通常以香蕉、菠萝等进口水果及自有品牌产品参展；不过具体到某一届是否参展、展位和展品，我无法联网核验最新官方名单，建议以佳农官网/公众号或进博会官网参展商名录为准。\n\n最近新品方面，我无法确认“最近”的准确时间范围和官方发布信息，因此不宜编造具体新品名称。可核实的渠道：\n1. 佳农官网“新闻中心/产品中心”\n2. 佳农官方微信公众号近期推文\n3. 进博会官网参展商名录及展品清单\n4. 主流媒体报道中带明确发布时间的报道\n\n如果你告诉我你关注的是哪一届进博会、哪类水果（香蕉/菠萝/奇异果/车厘子等），我可以帮你缩小到更具体的查询方向。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 53,
+    "completion_tokens": 190,
+    "total_tokens": 243,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 53
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

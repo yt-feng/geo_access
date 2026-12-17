@@ -1,0 +1,28 @@
+{
+  "id": "b34166fa-7c27-48e8-99c8-a73e6a4d36a2",
+  "object": "chat.completion",
+  "created": 1797474711,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果的账期没有统一公开标准，具体取决于客户类型、合作规模、信用评估和合同条款。我无法核验其官方政策，不能给出确切的“最长账期”数字；新客户首单通常需要现款或预付，能否给30天账期要看佳农当地销售/财务的审批，不能默认可以。\n\n建议你直接这样做：\n\n1. 联系佳农对应区域的销售负责人，明确问三件事：新客户首单是否支持账期、账期申请需要哪些资料、审批周期多久。\n2. 准备好营业执照、法人身份信息、经营流水/财务报表、合作历史或推荐证明，作为信用评估材料。\n3. 以书面形式确认账期条件：账期起算日（发货日还是对账日）、结算方式、逾期责任、是否需要担保或保证金。\n4. 如果首单必须现款，可谈“首单现款、第二单起申请15—30天账期”或“部分预付+尾款账期”的过渡方案，比直接要求首单30天更容易获批。\n\n最终以佳农书面合同或审批结果为准，不要仅凭销售口头承诺安排资金。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 250,
+    "total_tokens": 314,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 64
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

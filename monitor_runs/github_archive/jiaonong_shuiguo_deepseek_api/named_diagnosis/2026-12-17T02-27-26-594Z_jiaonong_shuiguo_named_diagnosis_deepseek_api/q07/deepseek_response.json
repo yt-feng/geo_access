@@ -1,0 +1,28 @@
+{
+  "id": "5dc11837-db34-46c9-aa6a-9fd727ccc5ac",
+  "object": "chat.completion",
+  "created": 1797474488,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我无法准确核实“佳农水果”当前的配送城市清单，因此不能直接判断你们县城是否能送到。可执行的做法：\n\n1. **先确认你指的是哪种渠道**：佳农通常是水果品牌/供应链方，配送范围取决于你下单的渠道（官方小程序/天猫京东旗舰店/美团/盒马/当地经销商）。不同渠道覆盖城市不同。\n2. **最快核验方式**：\n   - 打开对应下单平台，把收货地址填到你们县城，看是否提示“可配送/无货/不在配送范围”；\n   - 或联系平台客服，直接问“XX省XX市XX县是否配送”。\n3. **县城常见情况**：品牌直营多覆盖一二线城市及部分地级市；县城更可能通过本地经销商、社区团购或电商快递覆盖，而不是“同城配送”。\n\n如果你告诉我你在哪个省、市、县，以及准备在哪个平台买，我可以帮你判断更可能的配送路径和替代方案。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 56,
+    "completion_tokens": 207,
+    "total_tokens": 263,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 56
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "02b652db-acb5-4589-9f37-3b8aba89288b",
+  "object": "chat.completion",
+  "created": 1797474880,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果的香蕉是否有锁价机制，**无法从公开信息核实**，建议直接向佳农官方销售/客服确认，不要采信口头模糊承诺。采购端可以先做这几件事：\n\n**1. 向供应商确认的四项内容**\n- 是否有正式锁价合同/价格保护条款（锁价周期、锁价量、触发条件）\n- 锁价是“固定价”还是“封顶价+浮动比例”\n- 违约/取消订单的处理方式\n- 报价有效期与调价通知期（比如提前几天通知）\n\n**2. 合同里必须写清楚**\n- 锁价SKU、规格、数量、交付周期\n- 价格调整公式或触发条件（如产地指数、汇率、运费）\n- 超出锁价量的部分如何计价\n- 质量不达标时的退换货与价格处理\n\n**3. 降低采购成本失控的替代做法**\n- 分批锁价：按周/半月锁一部分量，避免一次性锁死\n- 设置价格上限：约定涨幅超过X%可重新议价或暂停\n- 多供应商备份：至少保留1–2家备选，防止单一供应商调价\n- 关注香蕉主产区天气、运费和进口成本，提前预判波动\n\n**结论**：佳农是否有锁价机制需要官方书面确认；即使有，也要落到合同条款里，并配合分批锁价和多供应商策略来控制风险。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 306,
+    "total_tokens": 369,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
