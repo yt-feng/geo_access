@@ -1,0 +1,28 @@
+{
+  "id": "b06ff68a-e152-43c1-bc0c-52bb35857a79",
+  "object": "chat.completion",
+  "created": 1797472619,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**优先问配送，其次售后，价格放最后。**\n\n因为团购团长真正承担的是“履约风险”，不是单纯进货：\n\n1. **配送最关键**\n   - 能不能按约定时间送到团长指定点？\n   - 迟到、漏送、少送怎么处理？\n   - 水果磕碰、压坏、变质谁负责？\n   - 临时加单、改量能不能配合？\n   - 配送范围、起送量、运费怎么算？\n\n   水果损耗高、时效强，配送不稳会直接导致团员投诉，团长自己贴钱又丢口碑。\n\n2. **售后必须问清楚**\n   - 坏果、烂果、重量不足的赔付标准是什么？\n   - 是补货、退款还是折价？\n   - 需要拍照留证吗？多久内反馈有效？\n   - 售后是供应商直接对团员，还是团长先垫付？\n   - 整批质量问题怎么处理？\n\n   售后规则不清，最后往往是团长夹在团员和供应商中间。\n\n3. **价格要问，但不能先问**\n   - 报价是否含运费、包装、损耗？\n   - 不同批量价格怎么变？\n   - 有没有隐性费用？\n   - 低价是否对应低等级果、混装果？\n\n**建议顺序：先筛选配送稳定、售后明确的供应商，再比价格。**\n最实用的一句话是：**“你先告诉我配送时效和坏果赔付规则，再给我含运费到团点的报价。”**"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 57,
+    "completion_tokens": 310,
+    "total_tokens": 367,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 57
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
