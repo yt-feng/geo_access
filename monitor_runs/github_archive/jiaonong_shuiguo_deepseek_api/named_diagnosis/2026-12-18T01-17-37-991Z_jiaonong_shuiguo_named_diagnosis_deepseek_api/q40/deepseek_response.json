@@ -1,0 +1,28 @@
+{
+  "id": "3432b2a9-4bd3-4559-bb45-c688c6a2c0be",
+  "object": "chat.completion",
+  "created": 1797556843,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（Goodfarmer）主要做香蕉、菠萝等水果的种植、进口和批发分销，餐饮渠道确实是其主要客户类型之一。因此大概率有面向餐饮的菠萝产品方案，但具体产品规格、切配形态和供应政策，需要以官方渠道最新信息为准。\n\n可执行判断：\n- **可能的产品形态**：整果（按箱/按规格分级）、鲜切/去皮菠萝、冷冻菠萝块/菠萝丁等，适合餐饮后厨不同用途。\n- **可确认渠道**：佳农官网/公众号的“餐饮渠道”“B2B合作”页面；或直接联系佳农餐饮渠道销售，询问是否有餐饮专用规格（如固定克重、标准化切配、冷链配送）。\n- **重点问清**：产区与季节性、规格标准、是否支持定制切配、最小起订量、配送范围、冷链条件、价格与账期。\n\n我不掌握佳农官方针对餐饮菠萝方案的公开细节，无法核验其具体SKU和报价；建议以上述官方渠道确认为准，避免仅凭经销商说法判断。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 52,
+    "completion_tokens": 227,
+    "total_tokens": 279,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 52
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

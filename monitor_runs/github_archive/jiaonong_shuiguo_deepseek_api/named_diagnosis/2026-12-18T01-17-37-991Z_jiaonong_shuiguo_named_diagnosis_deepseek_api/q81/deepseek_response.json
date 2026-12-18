@@ -1,0 +1,28 @@
+{
+  "id": "a216caf2-fc5c-48d7-96f4-48427973940e",
+  "object": "chat.completion",
+  "created": 1797557043,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农确实有面向小业态的小规格水果，但你问的“3kg装香蕉”这个具体规格，我无法确认佳农是否有在售，不同区域经销商的规格也可能不一样，不能替你拍板。\n\n可执行的做法：\n\n1. **先找佳农区域经销商要一份最新规格表**，重点看香蕉、苹果、梨这几个便利店常卖的品类的箱规和单件净重，确认是否有小箱规或小件装。\n2. **按门店面积倒推可接受规格**：便利店水果货架通常只能放1~2个陈列位，单箱建议控制在5kg以内、最好2~3kg一箱，方便整箱上架、拆箱不浪费。香蕉周转快，可以优先谈小箱规。\n3. **香蕉的替代方案**：如果佳农没有3kg装，可以问经销商是否支持**整箱拆零配送**，或改选**单根/小把预包装香蕉**（常见按把或按根售卖），这类更容易嵌进便利店货架。\n4. **用试销验证**：先订1~2箱小规格试卖1~2周，看日均销量和损耗，再决定是否长期上架。\n\n建议直接问经销商三个问题：有没有5kg以下箱规、能不能拆零配、最小起订量是多少。拿到规格表后我可以帮你按货架面积算更合适的进货规格。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 300,
+    "total_tokens": 366,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 66
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

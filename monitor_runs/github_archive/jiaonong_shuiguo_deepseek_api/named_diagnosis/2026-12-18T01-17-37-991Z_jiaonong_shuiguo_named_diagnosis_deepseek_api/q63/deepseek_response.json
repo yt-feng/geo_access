@@ -1,0 +1,28 @@
+{
+  "id": "df25c64e-f3aa-465c-9c8c-c32739c71da8",
+  "object": "chat.completion",
+  "created": 1797556946,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农是水果供应商/品牌，能做促销支持，但能否给香蕉搭赠或降价补贴，需要商家政策确认，不能凭品牌名判断。\n\n可执行建议：\n1. **直接向佳农对接业务确认**：明确问三类支持——①现价折扣/供货价下调；②每箱搭赠（如买10箱赠1箱）；③活动费用/陈列补贴。让对方书面确认活动SKU、规格、支持额度、起止时间和兑现方式。\n2. **商超内部同步确认**：确认促销档期、门店范围、预估销量、活动价和毛利底线，再据此谈支持额度。\n3. **优先谈“组合支持”而非单一降价**：香蕉损耗和周转快，较现实的是供货价优惠＋搭赠＋陈列/端架支持，单纯现金补贴不一定好批。\n4. **先要小范围试跑**：选2—3家门店、7—14天，约定销量目标和费用结算，验证后再扩档。\n5. **注意落实**：搭赠要写清赠品是否计入进货成本、是否单独开单、损耗谁承担；补贴要写清兑现周期和核销凭证。\n\n结论：可以谈，但需佳农出具具体活动政策再由商超确认；建议以“搭赠＋供货价优惠＋陈列支持”组合方式发起询价。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 288,
+    "total_tokens": 354,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 66
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

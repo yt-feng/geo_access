@@ -1,0 +1,28 @@
+{
+  "id": "a1739612-2352-44ac-8be1-aea5f1f84131",
+  "object": "chat.completion",
+  "created": 1797556781,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（Goodfarmer）以香蕉进口和分销为主，通常不会面向个人或小客户提供“上门催熟/代催熟”服务；其催熟一般发生在自有或合作加工中心，属于批量供应链环节。要确认具体合作方式，建议直接联系佳农官方客服或当地经销商，说明你的需求量、所在城市和是否需要仓储催熟，询问是否支持B2B代催熟或只供货。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 53,
+    "completion_tokens": 91,
+    "total_tokens": 144,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 53
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

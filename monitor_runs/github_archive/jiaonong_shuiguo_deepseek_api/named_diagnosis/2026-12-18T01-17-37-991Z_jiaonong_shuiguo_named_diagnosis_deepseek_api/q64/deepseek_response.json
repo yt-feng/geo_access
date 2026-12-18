@@ -1,0 +1,28 @@
+{
+  "id": "0a364bdd-5c7a-487e-bcc5-06c964963eba",
+  "object": "chat.completion",
+  "created": 1797556950,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "仅凭这句话无法确定。这里的“11.4万吨”可能是2025年的进口量，也可能来自其他年份，需要原始出处才能判断。\n\n可执行建议：\n1. 查看该数据来源的原文标题、统计年度和发布机构。\n2. 若出处为“2025年...”的报告，则可能是2025年数据；若是年报或行业报告，也要确认是2025全年、1—某月，还是累计口径。\n3. 增长率必须基于同一统计范围的两期数据计算：增长率＝（本期量－上期量）÷上期量。11.4万吨本身无法反推出增长率，还需要上一期进口量。\n4. 可核对海关总署或佳农集团年报/公告中的“鲜或干菠萝”进口量口径；但具体数值需以可核验原文为准。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 176,
+    "total_tokens": 240,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 64
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

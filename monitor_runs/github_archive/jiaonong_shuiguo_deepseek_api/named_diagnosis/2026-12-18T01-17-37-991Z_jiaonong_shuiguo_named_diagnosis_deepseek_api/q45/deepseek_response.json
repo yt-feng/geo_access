@@ -1,0 +1,28 @@
+{
+  "id": "c85a56d3-558b-4965-a94e-dd008b6f4b49",
+  "object": "chat.completion",
+  "created": 1797556865,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果的账期没有公开的统一标准，取决于客户类型、合作规模、信用评估和经销渠道，通常需与销售或财务确认。  \n新客户首单一般较难直接申请到30天账期，常见做法是先款后货或较短账期，首单后按合作记录逐步授信。  \n建议直接联系佳农当地销售或官方客服，询问“新客户首单授信政策及最长账期”，以书面报价/合同为准，避免按传闻判断。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 107,
+    "total_tokens": 171,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 64
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

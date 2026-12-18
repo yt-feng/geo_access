@@ -1,0 +1,28 @@
+{
+  "id": "63d554f2-a7bb-4b5a-8b86-fb3c6ae22f4c",
+  "object": "chat.completion",
+  "created": 1797556957,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "可以，但需要先确认几个关键信息，才能给你可执行的结论。\n\n**发票**：500份团购通常可以开增值税普通发票或专用发票，具体取决于对方是否一般纳税人、你的开票需求和发票抬头/税号。下单前把开票信息、票种、是否随货或事后补开确认清楚。\n\n**质检报告**：佳农水果类礼盒通常能提供当批次或品类相关的质检/农残检测报告，但要看具体SKU和供应商。需要提前确认：报告是厂家出具还是第三方检测机构出具、是否对应你要的批次/品类、有效期是否覆盖交付时间。\n\n**建议你现在直接向供应商确认这4件事**：\n1. 500份是否能开票、开哪种票、开票时间；\n2. 具体礼盒SKU和规格，质检报告能否对应到该SKU/批次；\n3. 报告是电子版还是盖章纸质版，能否随货或提前提供；\n4. 合同里写明“提供发票及对应批次质检报告”作为交付条件。\n\n如果你要的是最终下单判断：**能开票和提供质检报告在佳农这类品牌团购中是常规可谈项，但不能默认一定有，必须在下单前书面确认到具体SKU和批次。**"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 268,
+    "total_tokens": 331,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
