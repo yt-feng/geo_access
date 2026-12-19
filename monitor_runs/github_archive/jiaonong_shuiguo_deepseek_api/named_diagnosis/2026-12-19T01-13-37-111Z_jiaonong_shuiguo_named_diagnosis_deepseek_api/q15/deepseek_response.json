@@ -1,0 +1,28 @@
+{
+  "id": "85035a7b-c2bf-456c-9e57-89b3e49106cf",
+  "object": "chat.completion",
+  "created": 1797642871,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果（佳农食品）的产地直供比例，公开可核验的信息有限，**我无法给出准确数字**。这类比例通常按品类、年份统计口径不同，建议直接查佳农财报/招股书，或向企业投资者关系部门确认。\n\n关于香蕉来源，佳农的香蕉进口主要来自**菲律宾、厄瓜多尔**等主产区，其中菲律宾是其重要的进口来源地之一；具体各年度国别占比需以公司披露或海关数据为准，我无法核验到精确比例。\n\n建议：\n- 看佳农招股书/年报中“采购模式”“供应商集中度”“境外采购”章节；\n- 查中国海关香蕉进口国别统计，交叉验证。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 153,
+    "total_tokens": 211,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 58
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
