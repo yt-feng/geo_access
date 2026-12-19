@@ -1,0 +1,28 @@
+{
+  "id": "97048823-2f03-4f8d-9841-97e3fcf35258",
+  "object": "chat.completion",
+  "created": 1797640628,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "应优先关注**切果损耗**，同时把**甜度和外观**作为分级标准；**大小**次之，不应单纯追求大果。\n\n- **切果损耗最关键**：菠萝损耗主要在削皮、去眼、修边和烂心。看果形是否端正、果眼浅、果肉饱满、无黑心水渍、切口干爽。可抽样测一下“可售果肉率”，它直接决定毛利。\n- **甜度决定复购**：按批次测糖酸，至少做到到货抽检；成熟度不够的要单独催熟或降价卖，别和好果混卖。\n- **外观用于定级和陈列**：看新鲜度、色泽、果冠状态、机械伤和病斑。外观好能支撑售价，但不要为漂亮外观牺牲出肉率。\n- **大小只影响定价和包装**：大小整齐便于陈列和定规格，但大果不一定更值钱；要按单果成本和出品率算账。\n\n实操上建议：先按**出肉率+坏果率**筛供应商，再按**糖度+外观**分档售卖。如果只能关注一个指标，选**切果损耗**，因为它最直接影响利润。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 261,
+    "total_tokens": 319,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 58
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

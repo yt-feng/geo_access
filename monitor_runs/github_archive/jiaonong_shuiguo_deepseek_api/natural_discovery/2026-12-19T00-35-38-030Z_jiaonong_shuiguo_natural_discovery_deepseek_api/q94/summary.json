@@ -1,0 +1,50 @@
+{
+  "questionId": "q94",
+  "prompt": "便利店水果销量不稳定，供应商能不能支持小批量试卖很重要吗？",
+  "createdAt": "2026-12-19T00:43:16.938Z",
+  "summary": [
+    {
+      "questionId": "q94",
+      "prompt_index": 94,
+      "promptIndex": 94,
+      "promptHash": "803cbd987d05",
+      "platform": "deepseek",
+      "interface": "api",
+      "status": "ok",
+      "prompt": "便利店水果销量不稳定，供应商能不能支持小批量试卖很重要吗？",
+      "model": "deepseek-flash",
+      "finish_reason": "stop",
+      "finishReason": "stop",
+      "textLength": 820,
+      "text_length": 820,
+      "sourceCount": 0,
+      "source_count": 0,
+      "referenceItemCount": 0,
+      "referenceLinkCount": 0,
+      "usage": {
+        "prompt_tokens": 56,
+        "completion_tokens": 520,
+        "total_tokens": 576,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 56
+      },
+      "prompt_tokens": 56,
+      "completion_tokens": 520,
+      "total_tokens": 576,
+      "latencyMs": 3177,
+      "latency_ms": 3177,
+      "createdAt": "2026-12-19T00:43:16.938Z",
+      "url": "https://api.deepseek.com/chat/completions",
+      "files": {
+        "prompt": "q94/prompt.txt",
+        "answer": "q94/deepseek.txt",
+        "response": "q94/deepseek_response.json",
+        "sources": "q94/deepseek_sources.json",
+        "references": "q94/deepseek_references.json"
+      }
+    }
+  ]
+}
