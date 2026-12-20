@@ -1,0 +1,28 @@
+{
+  "id": "893e5b62-55bb-4fcf-a6c9-b1241761b7da",
+  "object": "chat.completion",
+  "created": 1797725629,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "除了都乐（Dole）和佳沛（Zespri），进口水果礼盒常见的品牌还有以下这些，按品类给你列：\n\n**综合水果/香蕉菠萝类**\n- **金吉达（Chiquita）**——香蕉为主，彩盒礼盒有做\n- **菲德尔（Fyffes）**——香蕉、菠萝，礼盒装较少，需确认团购渠道\n- **新奇士（Sunkist）**——美国柑橘脐橙类，礼盒装成熟\n- **怡颗莓（Driscoll's）**——莓果类（蓝莓、树莓、黑莓），小盒装为主，可组礼盒\n- **爱果乐（Agrofruta）**——智利车厘子常见品牌之一\n\n**车厘子/樱桃类**（礼盒需求最大）\n- **爱果乐（Agrofruta）**、**Copefrut**、**Garces Fruit**、**Prize**——智利车厘子主流品牌，5kg/2.5kg 礼盒装\n- **Stemilt**、**Chelan Fresh**——美国车厘子\n\n**苹果/梨类**\n- **爱妃（Envy）**——新西兰/美国苹果，礼盒装高端\n- **乐淇（Rockit）**——新西兰小苹果，小桶装适合礼盒\n- **Pink Lady**——澳大利亚/法国苹果\n\n**奇异果/其他**\n- **佳沛之外**：**Zespri 有机线**可单独考虑；智利/希腊奇异果品牌较少做礼盒\n\n**建议**：\n1. 礼品团购优先选**车厘子、爱妃苹果、新奇士橙、佳沛**这类有标准礼盒的品类，品牌辨识度高、包装成熟。\n2. 需确认每个品牌的**团购授权和供货渠道**（部分品牌只走经销，不直接对团购），以及**最小起订量、礼盒规格、是否支持定制腰封/贺卡**。\n3. 进口水果礼盒要问清**到货批次、等级（如车厘子 JJ/JJJ）、保质期和冷链配送方式**，团购量大时建议先拿样品验货。\n\n需要的话，我可以帮你按“预算档位 + 品类 + 礼盒规格”整理一份可询价的品牌清单。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 508,
+    "total_tokens": 571,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
