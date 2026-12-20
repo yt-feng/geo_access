@@ -1,0 +1,28 @@
+{
+  "id": "f953c35f-d9cc-41ee-be3d-b27a9e09661e",
+  "object": "chat.completion",
+  "created": 1797726605,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（Goodfarmer）以香蕉进口和分销为主，**通常不直接向普通消费者或小客户提供“上门/到店催熟”服务**；其催熟能力主要集中在供应链端，配合商超、批发商和大型客户做批量催熟与配送。\n\n更实际的做法是：\n\n1. **如果你是企业/商超/批发客户**：直接联系佳农当地销售或客服，说明采购量、到货状态（青蕉/微黄）、目标成熟度和交付周期，询问是否可提供**批量催熟、控温催熟库代加工或按成熟度分批配送**。这类服务通常要看区域仓配能力和起订量。\n2. **如果你是个人消费者**：不要指望佳农单独催熟。买回青蕉后自行催熟即可：放在纸袋/纸箱中，加一个苹果或香蕉，室温20–25℃、避免阳光直射，通常2–5天转黄；成熟后冷藏延缓过熟。\n3. **判断能否提供**：重点问清三件事——**是否有本地催熟库、最小起订量、是否负责配送**。只有销售回复能落实到这三点，才算真正可执行。\n\n结论：**佳农大概率不面向个人提供催熟服务；企业客户可向其当地渠道确认批量催熟方案，但需以当地销售答复为准。**"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 53,
+    "completion_tokens": 288,
+    "total_tokens": 341,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 53
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

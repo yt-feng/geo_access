@@ -1,0 +1,28 @@
+{
+  "id": "df50191f-a513-4149-882b-53dffaa07cec",
+  "object": "chat.completion",
+  "created": 1797726644,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "关于佳农水果的客服响应速度，我没有可核验的官方服务承诺或第三方测评数据，无法给出确定评价。佳农的售后通常取决于购买渠道，建议按以下方式处理：\n\n**1. 先找购买渠道**\n- 电商平台（京东、天猫、拼多多等）：直接在订单页申请售后或联系平台客服，通常最快，平台会介入。\n- 商超/水果店：找门店退换，保留小票和问题水果照片。\n- 佳农官方旗舰店：通过店铺客服入口沟通。\n\n**2. 找佳农官方**\n- 可通过佳农官网或官方微信公众号查找客服电话/在线客服入口（具体号码请以官方页面为准，我不便凭记忆提供）。\n- 包装箱上通常印有生产商信息和客服热线，可直接查看。\n\n**3. 提高处理效率的做法**\n- 问题水果拍照/拍视频，保留包装、批次号、购物凭证。\n- 明确诉求（退款/补发/赔付），一次说清。\n- 若渠道客服拖延，可要求升级处理或通过平台投诉入口介入。\n\n**判断建议**：下单前可在店铺页查看客服响应标识（如“平均响应时间”）、评价区里关于售后的反馈，比笼统问“快不快”更可靠。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 55,
+    "completion_tokens": 275,
+    "total_tokens": 330,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 55
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

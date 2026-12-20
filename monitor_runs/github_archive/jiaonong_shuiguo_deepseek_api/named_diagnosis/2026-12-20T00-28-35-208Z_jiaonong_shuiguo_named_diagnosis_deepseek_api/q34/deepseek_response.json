@@ -1,0 +1,28 @@
+{
+  "id": "cf805ae8-11fc-46cc-ae5d-69d13d285de0",
+  "object": "chat.completion",
+  "created": 1797726641,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（Goodfarmer）具体有多少个配送中心，我无法核验到可靠的最新数据，因此不能给出确切数字。公开资料通常只提及其全国仓储物流布局，具体数量和分布建议以佳农官网、官方公众号或客服答复为准。\n\n**能否覆盖三线城市**：能否覆盖取决于你的具体城市、合作模式（商超供货/批发/电商）和采购量。佳农业务覆盖全国多数区域，但“全国覆盖”不等于每个三线城市都有本地配送中心或冷链直配能力——很多三线城市是通过区域仓+经销商或第三方冷链覆盖的，时效和成本会不同。\n\n**可执行建议**：\n1. 直接联系佳农官方客服或区域销售，提供你的城市、月采购量、品类（香蕉/菠萝等）和配送要求，让他们确认是否直配、由哪个仓发货、起订量和运费。\n2. 若量小，可同时问当地水果批发商是否有佳农货源，通常比直采更现实。\n3. 关注配送条件：冷链是否到门、时效、损耗承担、账期。\n\n如果你告诉我具体城市和预计采购量，我可以帮你梳理该问对方的关键问题清单。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 57,
+    "completion_tokens": 250,
+    "total_tokens": 307,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 57
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

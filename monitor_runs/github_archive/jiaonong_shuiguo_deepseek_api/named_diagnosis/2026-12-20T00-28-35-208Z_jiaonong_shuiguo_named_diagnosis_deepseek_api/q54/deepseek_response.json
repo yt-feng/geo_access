@@ -1,0 +1,28 @@
+{
+  "id": "d1badae8-4c6c-4ca1-80b5-dfaa6d1bfba6",
+  "object": "chat.completion",
+  "created": 1797726711,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（佳农食品控股/Goodfarmer）的配送模式不是单一“三通一达或自有车队”的二选一。\n\n- **干线运输**：以第三方物流（3PL）承运为主，含冷链专线承运商，不完全自建干线车队。  \n- **仓储与区域配送**：自有或租赁冷库 + 区域配送商/第三方车队混合运作，部分城市有自有或长期合作配送资源。  \n- **三通一达**：主要用于非冷链、常温或电商小件场景，不是佳农水果冷链干线的主力。生鲜水果尤其是进口香蕉、菠萝等，一般走冷链专线而非普通快递网络。\n\n**冷链覆盖率**：公开资料通常只提“全程冷链”“冷链仓储配送网络”等定性表述，**没有可核验的统一冷链覆盖率数字**。实际覆盖取决于品类、区域和渠道：进口水果、商超/批发渠道冷链要求高；部分短保或末端配送可能使用保温箱、冰袋等“准冷链”方案。若你需要精确覆盖率，建议直接向佳农官方或其区域经销商索取冷链服务范围与温控标准。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 241,
+    "total_tokens": 299,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 58
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

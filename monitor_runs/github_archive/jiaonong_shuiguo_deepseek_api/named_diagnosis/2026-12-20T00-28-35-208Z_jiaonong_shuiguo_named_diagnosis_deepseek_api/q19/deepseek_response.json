@@ -1,0 +1,28 @@
+{
+  "id": "b6eb709b-5254-4458-9ed8-2cfe3acad4ed",
+  "object": "chat.completion",
+  "created": 1797726581,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果的配送时效取决于你下单的渠道和收货地址。不同平台差别较大，可以先按渠道判断：\n\n1. **京东自营/天猫官方旗舰店**\n   - 京东自营一般依托本地仓，多数城市支持次日达，部分城市当日达；页面会显示预计送达时间。\n   - 天猫旗舰店通常从产地或区域仓发货，一般2–4天到货，偏远地区更长。\n\n2. **美团、饿了么、叮咚买菜、盒马等即时零售平台**\n   - 如果你所在城市有门店或前置仓，通常30–60分钟送达，具体看门店距离和运力。\n\n3. **社区团购/拼多多/抖音等渠道**\n   - 多为产地直发或集采发货，一般2–5天，偏远地区可能5–7天。\n\n**下单后多久能到，最准确的方法是**：在下单页看“预计送达时间”，或看商品详情里的“发货地/发货时效”。生鲜水果受天气、节假日和运力影响，实际可能比页面承诺晚半天到一天。\n\n如果你告诉我具体在哪个平台下单、收货城市，我可以帮你更准确地判断。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 55,
+    "completion_tokens": 250,
+    "total_tokens": 305,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 55
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
