@@ -1,0 +1,50 @@
+{
+  "questionId": "q12",
+  "prompt": "水果店卖菠萝总有损耗，采购时怎么判断菠萝熟度比较合适？",
+  "createdAt": "2026-12-19T23:55:18.653Z",
+  "summary": [
+    {
+      "questionId": "q12",
+      "prompt_index": 12,
+      "promptIndex": 12,
+      "promptHash": "116f4c3bf95d",
+      "platform": "deepseek",
+      "interface": "api",
+      "status": "ok",
+      "prompt": "水果店卖菠萝总有损耗，采购时怎么判断菠萝熟度比较合适？",
+      "model": "deepseek-flash",
+      "finish_reason": "stop",
+      "finishReason": "stop",
+      "textLength": 816,
+      "text_length": 816,
+      "sourceCount": 0,
+      "source_count": 0,
+      "referenceItemCount": 0,
+      "referenceLinkCount": 0,
+      "usage": {
+        "prompt_tokens": 58,
+        "completion_tokens": 604,
+        "total_tokens": 662,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 58
+      },
+      "prompt_tokens": 58,
+      "completion_tokens": 604,
+      "total_tokens": 662,
+      "latencyMs": 3645,
+      "latency_ms": 3645,
+      "createdAt": "2026-12-19T23:55:18.653Z",
+      "url": "https://api.deepseek.com/chat/completions",
+      "files": {
+        "prompt": "q12/prompt.txt",
+        "answer": "q12/deepseek.txt",
+        "response": "q12/deepseek_response.json",
+        "sources": "q12/deepseek_sources.json",
+        "references": "q12/deepseek_references.json"
+      }
+    }
+  ]
+}
