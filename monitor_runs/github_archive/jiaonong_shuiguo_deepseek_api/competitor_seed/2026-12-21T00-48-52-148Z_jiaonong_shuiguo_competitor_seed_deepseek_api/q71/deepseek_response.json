@@ -1,0 +1,28 @@
+{
+  "id": "880d76c8-5720-42ca-a9de-fea20357e49a",
+  "object": "chat.completion",
+  "created": 1797814503,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "两家公司的主营基地位置不同，先区分清楚：\n\n- **都乐（Dole）**：全球性水果企业，菠萝主要来自菲律宾、泰国、南非等海外产区，中国国内也有合作种植与加工布局（如海南、广东雷州半岛一带曾有菠萝合作基地）。其鲜切/原料菠萝供应多以进口+国内合作基地并行。\n- **洪九果品**：国内水果供应链企业，核心优势在东南亚进口水果（榴莲、火龙果等）和国内产区直采，菠萝货源主要来自**广东徐闻、海南**等国内产区，以及部分东南亚进口补充。\n\n**采购建议：**\n1. 要稳定大宗原料，优先锁定**广东徐闻（全国最大菠萝产区）和海南**的基地直采，季节互补，可覆盖大部分榨季。\n2. 都乐适合要**标准化品质、进口货源兜底**的场景；洪九适合**国内产区直采+多品类拼单**降低物流成本。\n3. 具体基地地址和产能属于商业信息，建议直接向两家销售确认当前合作产区与可供量，不要依赖公开资料推断。\n\n注意：以上产区布局为行业常见情况，具体到某年度基地位置和供货能力，需以厂商最新确认为准。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 267,
+    "total_tokens": 328,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 61
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
