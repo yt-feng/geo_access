@@ -1,0 +1,28 @@
+{
+  "id": "ff15ae6c-5ab8-4d28-8ab7-99b261a63472",
+  "object": "chat.completion",
+  "created": 1797815376,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农食品有供餐饮/工业渠道的冷冻菠萝产品线，但**具体是否有“冷冻菠萝丁”、确切规格和包装，需要以其当前产品目录或销售确认**。我不能凭空给你规格数据，建议这样核实：\n\n1. **直接问佳农官方/区域经销**：问清三点——①是否有冷冻菠萝丁（IQF丁）；②丁的尺寸（常见餐饮规格如 8×8mm、10×10mm 等，但要以佳农实际为准）；③包装（如 1kg/袋、10kg/箱）和是否含糖/是否需要解冻后水分控制。\n2. **确认是“冷冻丁”还是“冷冻菠萝块/片”**：茶饮店要做小料，丁的尺寸直接影响出杯口感与吸管通过性，别只看“冷冻菠萝”就下单。\n3. **先拿样品试**：重点测解冻出水率、甜度稳定性、纤维感、是否易碎，以及每杯用量成本。\n4. **如果佳农无合适丁型**，可备选：其他餐饮渠道品牌冷冻菠萝丁，或门店自行用冷冻菠萝块改刀（但要注意人工和出水问题）。\n\n结论：**佳农大概率能提供冷冻菠萝类产品，但“冷冻丁+规格”必须以官方在售目录/销售报价为准，现场确认后再锁供应商。**"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 291,
+    "total_tokens": 353,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 62
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

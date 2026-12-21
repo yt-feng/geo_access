@@ -1,0 +1,28 @@
+{
+  "id": "a1f46298-2564-4c30-8f6a-6b0cc90086ee",
+  "object": "chat.completion",
+  "created": 1797815141,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我无法核验佳农水果香蕉的实时价格，因此不能准确判断它比市场均价高还是低。价格会受地区、渠道（商超/电商/批发）、规格和促销影响。\n\n可执行的做法：\n1. **同渠道对比**：在同一个超市或电商平台，对比佳农香蕉与同规格（如每斤/每公斤、是否进口、是否有机）的其他品牌香蕉。\n2. **看单位价格**：统一换算成“元/500克”再比较，避免被包装规格误导。\n3. **参考平台均价**：用美团、京东到家、盒马等本地即时零售的“同类商品均价”作参照。\n4. **注意促销与会员价**：佳农常有活动价，单次标价不代表常态。\n\n如果你告诉我城市、购买渠道和具体规格（例如“上海某永辉，佳农香蕉约X元/斤”），我可以帮你判断相对高低。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 54,
+    "completion_tokens": 198,
+    "total_tokens": 252,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 54
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
