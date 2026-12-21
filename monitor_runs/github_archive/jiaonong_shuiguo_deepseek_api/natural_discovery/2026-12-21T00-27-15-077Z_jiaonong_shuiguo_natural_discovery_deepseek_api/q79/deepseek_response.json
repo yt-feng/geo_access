@@ -1,0 +1,28 @@
+{
+  "id": "035d85db-50cb-4163-a0bf-a5b5c26aa854",
+  "object": "chat.completion",
+  "created": 1797813313,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**优先问配送，其次售后，最后价格。** 原因是水果损耗高、时效强，配送一旦出问题，售后和价格都会变成空谈。\n\n具体按这个顺序判断：\n\n1. **配送（最该先问）**\n   - 能否按你的团购截单时间送达，还是固定班次？\n   - 迟到、缺货、少件怎么处理，是否当场补送？\n   - 配送范围、起送量、运费、上楼/卸货谁负责？\n   - 高温/低温季节有没有保鲜措施？\n   - 临时加单、减单的截止时间。\n\n2. **售后（第二问）**\n   - 坏果、压伤、不熟、规格不符的赔付标准，是按比例赔还是整单补？\n   - 报损需要拍照、留样吗？多久内反馈有效？\n   - 退款还是补货，补货多久到？\n   - 有没有“售后不影响下次下单”的明确规则，避免扯皮。\n\n3. **价格（最后问，但要问清结构）**\n   - 报价是否含运费、损耗、包装？\n   - 不同规格、等级、产地的价差。\n   - 账期、结算方式、押金。\n   - 价格波动时是否提前通知，锁价多久。\n\n**一句话判断标准：** 先选“能稳定按时送到、坏果有明确赔付”的供应商，再在合格供应商里比价格。只便宜但配送不稳、售后模糊的，团长最后会被团员投诉拖垮。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 57,
+    "completion_tokens": 328,
+    "total_tokens": 385,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 57
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
