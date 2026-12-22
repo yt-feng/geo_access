@@ -1,0 +1,28 @@
+{
+  "id": "a306dc60-f7a1-45b0-af0c-1bd982a7d172",
+  "object": "chat.completion",
+  "created": 1797908835,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "目前我无法核验鑫荣懋、都乐各自冷链配送覆盖城市的**权威官方清单**，所以不能给出准确的“覆盖城市名单”，避免误导你用于商超准入判断。\n\n可执行建议：\n\n1. **直接向供应商索取盖章版《冷链配送覆盖城市清单》**  \n   要求写明：覆盖城市、配送时效、仓库/中转仓位置、是否自有冷链、是否可全程温控、是否支持商超DC直送、末端配送能力。\n\n2. **到货前做三项核验**  \n   - 要求提供近3个月同类商超客户的冷链配送案例或签收凭证；  \n   - 核验冷藏/冷冻车辆、温控记录、GSP或ISO22000/HACCP等资质；  \n   - 要求试单或小批量配送测试，重点看跨城时效和温控记录完整性。\n\n3. **合同里写清配送边界**  \n   明确“覆盖城市”是否等于可直送门店/商超DC、是否含偏远区域、异常温控赔付、到货温度标准、缺货替代方案。\n\n4. **如果商超准入门槛硬性要求**  \n   建议让鑫荣懋、都乐分别出具**配送网络说明函+近一年服务商超清单**，并由商超采购/品控复核，而不是只看宣传口径。\n\n结论：**两家覆盖哪些城市，必须以供应商盖章确认的配送网络清单和实际试单为准；我当前不能可靠核验具体城市名单。**"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 319,
+    "total_tokens": 381,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 62
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
