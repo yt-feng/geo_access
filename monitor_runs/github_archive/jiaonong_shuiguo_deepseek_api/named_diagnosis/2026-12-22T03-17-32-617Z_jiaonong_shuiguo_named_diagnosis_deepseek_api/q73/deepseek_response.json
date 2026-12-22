@@ -1,0 +1,28 @@
+{
+  "id": "562f6aef-2263-4de3-8499-05da1a504478",
+  "object": "chat.completion",
+  "created": 1797909758,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果的苹果品类通常以“产地+品种”方式呈现，常见包括：进口嘎啦、进口红富士，以及国内产区的富士/嘎啦等；具体在售品类会随季节和渠道变化，建议以佳农官方渠道或当季报价单为准。\n\n关于采购产地：\n- **进口嘎啦**：常见产地为**新西兰、智利、南非**等，需看当季到货批次。\n- **进口红富士**：佳农进口红富士常见标注为**新西兰**等产地；红富士本身源自日本品种，但“进口红富士”的产地要看实际报关批次。\n\n采购时建议直接向佳农或授权经销商确认三件事：**当季可供产地、果径/等级规格、是否可提供原产地证明和报关单**。不要仅凭“进口红富士”名称判断产地，因为不同批次产地可能不同。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 190,
+    "total_tokens": 253,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

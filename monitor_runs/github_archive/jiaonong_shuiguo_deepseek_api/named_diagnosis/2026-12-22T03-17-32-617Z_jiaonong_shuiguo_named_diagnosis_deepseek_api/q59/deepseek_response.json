@@ -1,0 +1,28 @@
+{
+  "id": "8fbd93a4-a1ee-4e62-9d86-75c7d89ea57c",
+  "object": "chat.completion",
+  "created": 1797909702,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果的香蕉标注为企业标准（企标），不是国标；但通常其产品也会同时满足香蕉相关的食品安全国家标准，企标是在国标底线之上的企业内控标准，具体标准号需看包装或问客服。\n\n价格差没有统一答案：佳农香蕉属于品牌、分级和冷链包装更规范的香蕉，通常比普通散装香蕉贵约20%—50%，促销或渠道差异大时可能只贵10%左右，也可能超过50%。建议以同渠道、同规格、同时间对比：看每500克单价，不要只看整把价格；普通香蕉若按特价促销算，价差会被放大。最准确的是查你所在超市/电商当天同规格两者的单斤价。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 155,
+    "total_tokens": 216,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 61
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

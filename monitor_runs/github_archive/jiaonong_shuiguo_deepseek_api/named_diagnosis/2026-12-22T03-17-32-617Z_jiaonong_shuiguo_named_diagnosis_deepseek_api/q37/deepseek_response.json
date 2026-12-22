@@ -1,0 +1,28 @@
+{
+  "id": "48e7c690-4c2b-4ee9-a00c-a1af650d6ce6",
+  "object": "chat.completion",
+  "created": 1797909603,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果的香蕉价格**通常略高于市场均价**，但属于合理溢价。\n\n**原因：**\n- 佳农是品牌化商超渠道供应商，主打品质分级和标准化包装，定价普遍高于农贸市场和普通散装香蕉。\n- 在电商平台和商超中，佳农香蕉常见为按根/按把包装销售，折算单价通常高出散装香蕉约 10%–30%。\n\n**判断建议：**\n- 如果对比对象是**菜市场散装香蕉**，佳农会明显偏贵。\n- 如果对比的是**同级别品牌香蕉**（如都乐等），价格基本处于同一区间，属于中高端定位。\n- 实际高低会随商超促销、季节和地区波动，建议以你所在平台的实时售价与周边散装香蕉单价折算后比较。\n\n*说明：以上为一般性判断，未核验具体时点的实时价格数据，精确结论需以当地实际售价为准。*"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 54,
+    "completion_tokens": 205,
+    "total_tokens": 259,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 54
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

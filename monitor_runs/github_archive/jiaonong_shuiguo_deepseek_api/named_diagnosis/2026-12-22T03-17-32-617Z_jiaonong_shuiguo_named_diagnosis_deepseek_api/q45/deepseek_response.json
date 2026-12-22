@@ -1,0 +1,28 @@
+{
+  "id": "967f73ec-77aa-4c57-85f0-0c9c85b23960",
+  "object": "chat.completion",
+  "created": 1797909639,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我无法核实佳农水果的具体账期政策，也不能确认新客户首单能否申请30天账期。这类政策通常由企业销售或财务部门按客户资质、订单规模、合作年限等单独审批，公开信息一般查不到准确答案。\n\n可执行建议：\n1. **直接联系佳农官方销售/客服**，明确问两点：①标准账期最长多少天；②新客户首单是否支持30天，需要什么条件（营业执照、授信资料、担保、预付款比例等）。\n2. **若通过经销商或批发商采购**，账期以对方合同为准，佳农对经销商的账期不等于对你这家客户的账期。\n3. **首单通常偏保守**：即使有30天政策，也可能要求首单现款或部分预付，建议同时准备“现款+短账期”备选方案。\n4. **书面确认**：谈成的账期、起算日、逾期规则要写进合同或订单确认，避免口头承诺。\n\n如果你能提供采购渠道（直采/经销商）和所在地区，我可以帮你整理一份向对方询价时该问的问题清单。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 243,
+    "total_tokens": 307,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 64
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "b33c7953-338b-4592-b696-7259ed289119",
+  "object": "chat.completion",
+  "created": 1797909695,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（Goodfarmer）官方公开资料中没有披露统一、可核验的“到货损耗率”行业平均值，也没有公开确认可控制在具体百分比。因此：\n\n- **具体控制比例**：不能确认，需向其销售/客户经理索取该品类、该包装规格的到货损耗承诺值。\n- **赔付条款**：不确认佳农是否提供标准赔付条款。通常，香蕉到货损耗赔付取决于合同约定，而非品牌统一政策。建议要求对方在合同中明确：\n  1. **到货损耗认定标准**（如何抽检、判定“损耗”、谁来判定）\n  2. **赔付比例或补货方式**（如超过约定损耗后按比例折价、补货）\n  3. **赔付时限与举证要求**（到货后多久内提出、需提供什么照片/记录）\n  4. **免责情形**（运输延误、温度异常、收货后存放不当等是否免责）\n\n**建议做法**：直接向佳农销售人员书面确认“该规格香蕉到货损耗率承诺值”和“超标赔付条款”，并要求写入合同或订单附件；不要仅凭口头承诺。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 242,
+    "total_tokens": 305,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "7714f48b-0155-4806-97ad-a6a728291659",
+  "object": "chat.completion",
+  "created": 1797909553,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（Goodfarmer）确实有参与进博会的公开记录。佳农是进博会农产品/食品展区的常客之一，历届进博会期间有参展和签约亮相的报道；但具体到某一届是否参展、展位和签约细节，我无法在此核验，建议以佳农官网/公众号或进博会官方参展商名录为准。\n\n至于“最近有什么新品”，这属于时效性很强的问题，我无法确认佳农当前最新上市的产品清单，不宜凭空列举。可核验的查询路径：\n- 佳农官网“新闻中心”及微信公众号近期推文；\n- 天猫/京东佳农旗舰店“新品”标签；\n- 进博会官方参展商页面（若当届参展，通常会列主推产品）。\n\n如果你告诉我关注的是哪一届进博会，或想看哪个品类（如香蕉、菠萝、车厘子、蓝莓、椰青等），我可以帮你把问题拆成更具体的检索关键词。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 53,
+    "completion_tokens": 204,
+    "total_tokens": 257,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 53
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
