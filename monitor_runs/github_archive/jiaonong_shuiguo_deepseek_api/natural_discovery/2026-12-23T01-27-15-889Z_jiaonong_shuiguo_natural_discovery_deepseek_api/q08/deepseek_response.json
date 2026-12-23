@@ -1,0 +1,32 @@
+{
+  "id": "6bddb354-b7d6-4265-9a3c-8662b1489fe8",
+  "object": "chat.completion",
+  "created": 1797989277,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "如果进货量不大，**优先考虑批发市场，但不要长期只靠批发市场**。更合适的方式是：\n\n1. **初期用批发市场试货**\n   - 适合小批量、多品类、需要看实物和比价的阶段。\n   - 优势：起订量低、现金交易灵活、能快速换供应商。\n   - 风险：货源不稳定、价格不透明、品质批次差异大，售后基本靠自己。\n\n2. **逐步筛选1—2个固定供应商**\n   - 当你发现某几类货卖得稳、复购高，再转向固定供应商。\n   - 优势：价格和账期更好谈、品质更稳定、补货快、能留货或小批量定制。\n   - 注意：小店不要一上来就签长期大单，先小批量试单，观察3—5次供货的稳定性。\n\n3. **建议组合使用**\n   - 主力畅销品：找固定供应商，锁定品质和补货效率。\n   - 新品、季节性货、测试款：去批发市场小批量拿。\n   - 固定供应商至少留2家备选，避免单一依赖。\n\n4. **判断标准**\n   - 单品类月进货额不大、款式变化快：批发市场更划算。\n   - 某品类持续稳定出货、对品质和交期有要求：固定供应商更合适。\n   - 固定供应商谈判时重点问清：最小起订量、补货周期、次品退换、是否支持混批、价格有效期。\n\n简单说：**小量试货去批发市场，稳定品类逐步养固定供应商，最后做成“市场补新+供应商保主力”的组合。**"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 358,
+    "total_tokens": 416,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 58
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

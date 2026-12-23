@@ -1,0 +1,54 @@
+{
+  "questionId": "q72",
+  "prompt": "批发商想做稳定大客户，水果供应商的账期和额度怎么谈？",
+  "createdAt": "2026-12-23T01:33:55.896Z",
+  "summary": [
+    {
+      "questionId": "q72",
+      "prompt_index": 72,
+      "promptIndex": 72,
+      "promptHash": "ef7cefb96c92",
+      "platform": "deepseek",
+      "interface": "api",
+      "status": "ok",
+      "prompt": "批发商想做稳定大客户，水果供应商的账期和额度怎么谈？",
+      "model": "deepseek-flash",
+      "finish_reason": "stop",
+      "finishReason": "stop",
+      "textLength": 1430,
+      "text_length": 1430,
+      "sourceCount": 0,
+      "source_count": 0,
+      "referenceItemCount": 0,
+      "referenceLinkCount": 0,
+      "usage": {
+        "prompt_tokens": 58,
+        "completion_tokens": 930,
+        "total_tokens": 988,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "safety_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 58
+      },
+      "prompt_tokens": 58,
+      "completion_tokens": 930,
+      "total_tokens": 988,
+      "latencyMs": 5508,
+      "latency_ms": 5508,
+      "createdAt": "2026-12-23T01:33:55.896Z",
+      "url": "https://api.deepseek.com/chat/completions",
+      "files": {
+        "prompt": "q72/prompt.txt",
+        "answer": "q72/deepseek.txt",
+        "response": "q72/deepseek_response.json",
+        "sources": "q72/deepseek_sources.json",
+        "references": "q72/deepseek_references.json"
+      }
+    }
+  ]
+}

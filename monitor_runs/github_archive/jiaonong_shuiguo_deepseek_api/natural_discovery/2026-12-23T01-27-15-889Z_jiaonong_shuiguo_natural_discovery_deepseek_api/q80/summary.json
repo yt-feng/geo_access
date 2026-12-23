@@ -1,0 +1,54 @@
+{
+  "questionId": "q80",
+  "prompt": "生鲜电商需要水果详情页素材，供应商一般能不能提供图片和卖点？",
+  "createdAt": "2026-12-23T01:34:45.530Z",
+  "summary": [
+    {
+      "questionId": "q80",
+      "prompt_index": 80,
+      "promptIndex": 80,
+      "promptHash": "211b514100bd",
+      "platform": "deepseek",
+      "interface": "api",
+      "status": "ok",
+      "prompt": "生鲜电商需要水果详情页素材，供应商一般能不能提供图片和卖点？",
+      "model": "deepseek-flash",
+      "finish_reason": "stop",
+      "finishReason": "stop",
+      "textLength": 656,
+      "text_length": 656,
+      "sourceCount": 0,
+      "source_count": 0,
+      "referenceItemCount": 0,
+      "referenceLinkCount": 0,
+      "usage": {
+        "prompt_tokens": 59,
+        "completion_tokens": 417,
+        "total_tokens": 476,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "safety_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 59
+      },
+      "prompt_tokens": 59,
+      "completion_tokens": 417,
+      "total_tokens": 476,
+      "latencyMs": 3220,
+      "latency_ms": 3220,
+      "createdAt": "2026-12-23T01:34:45.530Z",
+      "url": "https://api.deepseek.com/chat/completions",
+      "files": {
+        "prompt": "q80/prompt.txt",
+        "answer": "q80/deepseek.txt",
+        "response": "q80/deepseek_response.json",
+        "sources": "q80/deepseek_sources.json",
+        "references": "q80/deepseek_references.json"
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "0c81d346-75f6-4963-8849-cfcbb1d1c83c",
+  "object": "chat.completion",
+  "created": 1797989760,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "优先级：**配送频次 > 包装 > 保质期标注**——但不是不管保质期，而是保质期应该由前两者共同保证。\n\n**1. 配送频次是首要控制点**\n菠萝切块属于即食鲜切水果，微生物风险高、货架期短。便利店如果卖得慢又配送稀，门店就会出现“未过期但已不新鲜”的情况。建议按销量定频：日销高的门店每日配送；低销量门店小批量、隔日配送，并设最高在店时长（如到店后24小时内未售完下架）。\n\n**2. 包装决定能不能守住保质期**\n重点看：是否密封防污染、是否冷藏陈列、包装日期和制作时间是否清晰、有没有胀袋/渗液。鲜切菠萝通常需0–5℃冷藏，常温陈列会大幅缩短安全期。包装不严密，再好的配送频次也白搭。\n\n**3. 保质期标注是结果，不是唯一抓手**\n标签上的保质期必须和储存条件绑定（如“0–5℃冷藏条件下24小时”）。更实用的是门店执行“制作/到店时间+最长在店时限”双控，而不是只看印刷日期。\n\n**结论**：便利店卖菠萝切块，先控配送频次和冷链，再查包装密封与温差，最后用保质期标签兜底。三者中配送频次最容易被忽视，也最影响实际品质。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 304,
+    "total_tokens": 362,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 58
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
