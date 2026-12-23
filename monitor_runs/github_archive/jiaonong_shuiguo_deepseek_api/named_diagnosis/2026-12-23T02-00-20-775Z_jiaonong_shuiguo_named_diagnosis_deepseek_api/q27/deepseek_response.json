@@ -1,0 +1,32 @@
+{
+  "id": "02bf1fc1-9dd4-482d-a225-f57f5a5a577a",
+  "object": "chat.completion",
+  "created": 1797991329,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果的账期没有公开统一标准，通常要按客户类型、采购规模、合作年限和信用评估逐单审批。可参考的判断如下：\n\n1. **常见账期范围**\n   - 商超、电商、连锁水果店等稳定客户，行业惯例多为 **月结30～60天**，部分大型渠道可能到 **60～90天**。\n   - 批发市场、小型门店、新客户，通常要求 **现款现货、款到发货**，或先做 **预付+短账期**。\n   - 具体到佳农，需以销售合同/对账周期为准，不能默认一定给月结。\n\n2. **新客户能否申请**\n   - 一般 **可以申请，但不一定批**。新客户通常要先通过资质审核和信用评估，常见做法是：\n     - 首单现款或预付款；\n     - 合作3～6个月、回款正常后再申请短账期；\n     - 提供营业执照、经营流水、门店/渠道证明，部分情况需担保或保证金。\n\n3. **建议直接确认**\n   - 联系佳农当地销售或大客户经理，问清：结算方式、对账日、开票时间、逾期政策。\n   - 申请账期时准备：公司资质、采购计划、历史销售/回款记录、渠道证明。\n   - 合同里明确账期起算日（发货日/对账日/开票日）和逾期责任，避免口头承诺。\n\n**结论：佳农水果账期没有固定公开值，老客户常见月结30～60天，新客户可申请但通常需先现款合作并接受信用审核；最终以合同审批为准。**"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 56,
+    "completion_tokens": 366,
+    "total_tokens": 422,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 56
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

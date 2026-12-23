@@ -1,0 +1,32 @@
+{
+  "id": "b51222fe-3f8d-49b0-b352-5e59529d8ef6",
+  "object": "chat.completion",
+  "created": 1797991581,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农香蕉属于**采后乙烯催熟**，不是自然熟。商业香蕉基本都这样：青蕉采收后运输，到销地再用乙烯（或乙烯利）在催熟库控温控湿催熟，不会等它自然熟。\n\n**对你商超控时的关键点：**\n- 佳农一般按“到货青度+目标货架期”供货，具体催熟参数（温度、乙烯浓度、时长）属供应商工艺，需向佳农业务或区域经销索取**到货成熟度等级和推荐后熟计划**，不要自己套用通用值。\n- 常见做法参考：催熟库18–22℃、相对湿度90%左右，乙烯处理通常24–48小时，随后转常温后熟；从青蕉到可售一般4–7天，具体看青度和季节。冬季、青度深时偏长，夏季偏短。\n- 商超自控建议：按“**到货日+目标上架日**”倒排，留1–2天缓冲；入库前测果指硬度和果皮色级，分批次催熟，避免整批同时压熟。\n- 控损重点：催熟期温度别超24℃，乙烯处理后及时通风；后熟阶段13–15℃存放可延缓过熟，低于12℃易冷害发黑。\n\n一句话：工艺是乙烯催熟，但**具体时长以佳农供货批次标注的成熟度为准**，通用天数只能做排期参考。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 322,
+    "total_tokens": 388,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 66
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

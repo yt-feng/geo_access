@@ -1,0 +1,32 @@
+{
+  "id": "99c52155-2580-4dcb-9dfb-99a13496c4b2",
+  "object": "chat.completion",
+  "created": 1797991476,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农的水果品类里**确实有红富士苹果**（多为山东/陕西产区，按规格分级销售）。不过是否当前在售、具体规格和价格要看你所在渠道的实时货架，我没法核验具体报价。\n\n**性价比没法直接比，因为两家定位不同：**\n\n- **佳农**：以香蕉为核心品类，苹果多为其扩展品类，SKU相对少，通常走“原料直采+标准化分级”，价格偏中端，适合日常吃。\n- **鑫荣懋**：水果品类更全，苹果（含红富士）供应链成熟，分档更细（如按果径、糖度、包装规格），中高端礼盒和散装都有，价格区间更宽。\n\n**可执行的判断方法：**\n1. 同一渠道、同一规格（果径/净重/等级）下对比**每斤单价**，这是唯一有意义的比较口径。\n2. 看等级标识：佳农多标“一级/优级”，鑫荣懋常见“特级/精选”等，等级不同不能直接比价。\n3. 看损耗和口感：红富士性价比不只是单价，脆度、糖度、坏果率影响实际“每口成本”。\n4. 若你买散装日常吃，优先比同规格每斤价；买礼盒则比包装+等级+净重。\n\n**结论**：两家都有红富士，谁性价比高取决于你所在渠道的**同规格实时报价**，建议拿两家的果径等级和每斤价直接比，而不是按品牌整体判断。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 336,
+    "total_tokens": 399,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

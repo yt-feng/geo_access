@@ -1,0 +1,32 @@
+{
+  "id": "c5097191-b781-4542-a888-e83458710e72",
+  "object": "chat.completion",
+  "created": 1797991297,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果的配送时效没有全国统一标准，主要取决于你下单的平台、收货地址和配送方式。可分成三种情况判断：\n\n1. **在京东、天猫等平台购买**  \n   时效按平台物流规则走：  \n   - 京东自营通常同城/次日达，偏远地区2–4天；  \n   - 天猫旗舰店一般48小时内发货，快递运输2–5天不等。  \n   具体以下单页显示的“预计送达时间”为准。\n\n2. **在美团买菜、朴朴、盒马等即时零售平台购买**  \n   通常30分钟–2小时送达，但要看当地是否有佳农合作门店或前置仓，不是所有城市都覆盖。\n\n3. **社区团购/批发渠道**  \n   一般次日或隔日自提，时效由团长或经销商安排。\n\n**最可靠的做法**：下单前在商品页看“配送至”你所在地址后显示的预计送达时间，或直接问店铺客服“发什么快递、几天到”。佳农官方本身不直接面向消费者统一配送，所以不存在一个固定的“下单后多久到”的答案。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 55,
+    "completion_tokens": 239,
+    "total_tokens": 294,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 55
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

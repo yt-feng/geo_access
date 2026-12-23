@@ -1,0 +1,32 @@
+{
+  "id": "d439d0f3-352a-4e2a-b4e6-64e19f7be85b",
+  "object": "chat.completion",
+  "created": 1797991442,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果的配送并不是固定的“三通一达或自有车队”二选一，实际是**多种模式并存**：\n\n1. **干线运输**：主要依靠第三方物流和合同承运商，包括冷链专线、大型车队合作，部分区域会有自有/参股运力补充。\n2. **城配和门店配送**：多由区域经销商或第三方城配公司完成，三通一达这类快递企业通常不承担生鲜水果的批量冷链配送，最多用于少量电商小件。\n3. **电商快递场景**：如果是佳农在天猫/京东等平台的小包装零售订单，可能使用快递发货，但保鲜要求高的品类会走冷链快递或仓配一体。\n\n**冷链覆盖率**：佳农没有公开披露统一的冷链覆盖率数字。可以确定的是，其香蕉、菠萝等主力品类依赖冷链和控温仓储，但不同品类、不同渠道（商超直供、批发、电商）温控标准差异较大，不能简单说“全程冷链”。部分耐储水果或短途配送可能采用常温或简单控温。\n\n**建议**：如果你是要评估合作或采购，直接向佳农销售/物流对接方索取：① 你所在区域的配送模式（干线+城配分别谁做）；② 具体品类的温控要求和到货温度记录；③ 是否有冷链断链的赔付条款。这比问“覆盖率”更能判断实际保障水平。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 302,
+    "total_tokens": 360,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 58
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "13e3485a-bd28-4516-acf0-a8ef516687c4",
+  "object": "chat.completion",
+  "created": 1797991343,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我无法确认“佳农水果”香蕉的具体抽检合格率数据，也没有可靠来源可核验。这类数据通常来自市场监管部门或第三方检测机构，建议通过以下途径查询：\n\n1. **国家市场监管总局及地方市场监管局官网**：搜索“食品安全抽检”或“水果抽检结果”，按企业名称“佳农”筛选。\n2. **地方政府发布的抽检通告**：各省市市场监管局会定期公布不合格食品名单，可检索“佳农 香蕉 抽检”。\n3. **企业官方渠道**：佳农官网或客服可提供其质量检测报告，但属企业自证，需谨慎看待。\n\n在没有具体抽检通告的情况下，我不能给出合格率数字，也不建议仅凭品牌口碑判断。若你关注某批次产品，可查看包装上的生产日期、产地及检测标识，并向销售方索取该批次检验报告。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 54,
+    "completion_tokens": 184,
+    "total_tokens": 238,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 54
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "33a57dd7-0de0-4713-8c22-89609bf5eb8f",
+  "object": "chat.completion",
+  "created": 1797991498,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果的ERP是否有对外API，取决于他们IT开放策略和具体系统版本。公开信息我没法确认是否有标准开放接口，建议按以下路径核实：\n\n1. **先找佳农的商务/渠道对接人问清楚三件事**：是否有对经销商/供应商开放的API、接口文档在哪、是否走第三方EDI平台。这是最快的路径。\n\n2. **要求对方提供接口清单**，重点确认：商品主数据同步、订单下发、库存/可售量查询、发货回传、对账结算这几类接口是否存在，以及是实时API还是批量文件（SFTP/Excel）对接。\n\n3. **确认追溯/批次数据**：生鲜品类需要批次、产地、质检报告等字段，问清楚接口是否支持。\n\n4. **如果对方没有现成API**：备选方案是定时文件交换（FTP/邮箱）或通过他们的经销商门户手工/半自动导入，先跑通业务再谈系统直连。\n\n5. **技术侧提前准备**：确认对方是SaaS ERP还是自建系统（常见金蝶/用友/自研），接口协议（REST/SOAP）、鉴权方式、是否有沙箱环境、限流规则。\n\n结论：不能确认有现成API，但佳农作为大型水果供应商通常有对接经销商的系统能力，关键是通过商务渠道拿到官方接口文档再评估。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 292,
+    "total_tokens": 351,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 59
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

@@ -1,0 +1,54 @@
+{
+  "questionId": "q31",
+  "prompt": "佳农水果有没有针对礼品团购的水果礼盒？",
+  "createdAt": "2026-12-23T02:02:26.094Z",
+  "summary": [
+    {
+      "questionId": "q31",
+      "prompt_index": 31,
+      "promptIndex": 31,
+      "promptHash": "2ea3c549aaf7",
+      "platform": "deepseek",
+      "interface": "api",
+      "status": "ok",
+      "prompt": "佳农水果有没有针对礼品团购的水果礼盒？",
+      "model": "deepseek-flash",
+      "finish_reason": "stop",
+      "finishReason": "stop",
+      "textLength": 451,
+      "text_length": 451,
+      "sourceCount": 0,
+      "source_count": 0,
+      "referenceItemCount": 0,
+      "referenceLinkCount": 0,
+      "usage": {
+        "prompt_tokens": 53,
+        "completion_tokens": 283,
+        "total_tokens": 336,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "safety_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 53
+      },
+      "prompt_tokens": 53,
+      "completion_tokens": 283,
+      "total_tokens": 336,
+      "latencyMs": 2363,
+      "latency_ms": 2363,
+      "createdAt": "2026-12-23T02:02:26.094Z",
+      "url": "https://api.deepseek.com/chat/completions",
+      "files": {
+        "prompt": "q31/prompt.txt",
+        "answer": "q31/deepseek.txt",
+        "response": "q31/deepseek_response.json",
+        "sources": "q31/deepseek_sources.json",
+        "references": "q31/deepseek_references.json"
+      }
+    }
+  ]
+}

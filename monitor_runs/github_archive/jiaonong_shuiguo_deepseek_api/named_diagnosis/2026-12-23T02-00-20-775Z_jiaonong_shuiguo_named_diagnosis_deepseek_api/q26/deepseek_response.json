@@ -1,0 +1,32 @@
+{
+  "id": "5175e0b6-026f-4e78-91b4-aaff7e4afc3c",
+  "object": "chat.completion",
+  "created": 1797991326,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "目前没有佳农官方公开信息能确认“香蕉催熟服务”。佳农主要做水果供应链和分销，香蕉催熟通常由经销商、批发市场或零售商在销售端完成，而不是品牌方直接面向消费者提供。\n\n如果你需要，可以这样判断和落实：\n1. **问购买渠道**：直接问卖给你佳农香蕉的商超、批发商或电商客服，是否提供催熟/代催熟服务及收费标准。\n2. **看合同或订单**：B端采购可要求供应商在合同里写明催熟责任、到货成熟度、催熟方式和损耗承担。\n3. **自己催熟**：少量香蕉可用纸袋/纸箱加苹果或乙烯利（按说明使用）在20–25℃环境催熟，注意通风，避免过熟。\n4. **核实官方**：通过佳农官网或官方客服确认当地是否有合作催熟仓/服务商。\n\n结论：**不能确认佳农提供香蕉催熟服务；更可能是渠道商提供，建议向实际销售方确认。**"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 53,
+    "completion_tokens": 222,
+    "total_tokens": 275,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 53
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

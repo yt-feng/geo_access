@@ -1,0 +1,32 @@
+{
+  "id": "0b5c27e0-3a4c-44d2-94c0-b05a30ef4aad",
+  "object": "chat.completion",
+  "created": 1797991318,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（佳农食品控股/佳农水果）参加过进博会，但具体届次和展位信息我无法在不核验来源的情况下给出准确表述，建议以佳农官方公众号或进博会官网参展商名录为准。\n\n新品方面，佳农近年主要方向是进口水果品类的扩展和预包装产品，公开报道中出现过的包括菲律宾香蕉、厄瓜多尔香蕉、秘鲁蓝莓、智利车厘子、泰国椰青等品类的持续引进和规格升级；具体到“最近”的新品，我无法确认最新批次，避免给你过时或错误信息。\n\n建议你直接查：①佳农官方微信公众号/官网的“新品”或“进博会”相关推文；②进博会官网参展商查询；③佳农在天猫/京东旗舰店的“新品”标签。如果你告诉我关注的是哪个品类（香蕉、蓝莓、车厘子等），我可以帮你梳理判断新品真伪和季节性上市窗口的方法。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 53,
+    "completion_tokens": 204,
+    "total_tokens": 257,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 53
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

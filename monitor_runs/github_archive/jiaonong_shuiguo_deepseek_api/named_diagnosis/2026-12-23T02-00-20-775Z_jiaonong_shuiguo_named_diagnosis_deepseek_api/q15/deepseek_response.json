@@ -1,0 +1,32 @@
+{
+  "id": "a7223d8c-02a4-4220-a502-68c3cb9728be",
+  "object": "chat.completion",
+  "created": 1797991283,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（Goodfarmer）是较知名的水果供应链企业，主打“产地直采/直供”，但**公开可核验的“产地直供比例”具体数字，我无法确认**。这类比例通常要看其年报、招股书或官方披露口径（是按采购量、SKU还是销售额计算），不同口径差异很大；没有可靠来源时不宜给具体百分比。\n\n**香蕉产地方面**，佳农香蕉业务确实以进口为主，常见来源国包括：\n- **菲律宾**：传统主力来源之一；\n- **厄瓜多尔**：重要进口香蕉来源；\n- **越南**：近年对华香蕉出口增长较快；\n- **柬埔寨**等东南亚国家也有对华出口。\n\n但“佳农具体从哪些国家采购、各占多少”属于企业采购结构信息，公开资料未必完整准确，建议以其官网、年报/招股书或客服披露为准。如果你要做供应商评估，可以要求其提供**按品类和产地的采购占比、直采合同/基地证明、进口报关单**来核验，而不是只看“产地直供”宣传口径。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 233,
+    "total_tokens": 291,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 58
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

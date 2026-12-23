@@ -1,0 +1,32 @@
+{
+  "id": "ffa43d69-92bb-4422-9ef0-6ce907031638",
+  "object": "chat.completion",
+  "created": 1797991418,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "关于佳农水果针对年采购量 1000 吨以上客户的具体优惠政策，我目前没有可核验的官方政策资料，无法给出准确答复。建议按以下方式推进：\n\n1. **直接联系佳农官方渠道确认**：拨打佳农水果官网公布的销售热线，或联系你所在区域的销售负责人，说明年采购量意向，索取书面报价和阶梯政策。\n2. **明确提出需求清单**：询价时带上品类结构（如香蕉、菠萝、火龙果等）、月度提货节奏、包装方式、交货城市和账期要求，便于对方给出定制方案。\n3. **重点争取的谈判维度**：通常大客户可谈的方向包括阶梯价格、年度返利、运费与冷链支持、账期、坏果损耗补偿、市场推广与陈列支持、专属客户经理等，但具体以佳农书面确认为准。\n4. **要求书面确认**：任何口头承诺都应落到合同或补充协议中，明确返利计算方式、结算周期和附加条件。\n\n如需，我可以帮你起草一份大客户询价函或谈判要点清单。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 232,
+    "total_tokens": 293,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 61
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

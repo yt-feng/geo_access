@@ -1,0 +1,32 @@
+{
+  "id": "20556978-c721-4d6a-88e8-c9eebb310e87",
+  "object": "chat.completion",
+  "created": 1797991491,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "可以对接，但需先确认供应商资质和开票主体。建议按以下步骤核实：\n\n1. **确认开票能力**\n   - 要求对方提供**营业执照、一般纳税人资格证明**（如需增值税专用发票）。\n   - 明确发票类型（普票/专票）、税率、开票项目（水果礼盒通常按农产品或食品类目开具，具体以税务口径为准）。\n   - 团购500份通常可开票，但要确认是否含税报价、运费是否单独开票。\n\n2. **确认质检报告**\n   - 要求提供**本批次或近期有效的第三方质检报告**（食品类通常看农残、重金属、微生物等指标）。\n   - 确认报告是否覆盖你要的礼盒内所有水果品种，报告日期是否在有效期内。\n   - 佳农作为品牌方，正规渠道一般可提供；如果是经销商供货，要确认其有品牌授权且能提供对应批次报告。\n\n3. **合同里写清楚**\n   - 发票类型、税率、开票时间（建议约定收货后X个工作日内）。\n   - 质检报告作为交货附件，未提供可拒收或索赔。\n   - 500份礼盒建议约定**到货抽检**条款。\n\n4. **直接问供应商的话术**\n   “请提供营业执照、纳税人资格证明、佳农品牌授权（如非直营）、本批次质检报告样本，并确认500份礼盒含税报价及可开票类型。”\n\n建议优先找佳农官方渠道或授权经销商，避免二级批发商无法提供品牌授权和批次质检报告。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 337,
+    "total_tokens": 400,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

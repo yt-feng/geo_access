@@ -1,0 +1,32 @@
+{
+  "id": "f54a983f-c484-4a8f-a5e9-6fdf1ed3d53f",
+  "object": "chat.completion",
+  "created": 1797991349,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我无法确认这个数字对应的是哪一年，也无法核验来源。\n\n原因：我手头没有可核实的佳农水果年度菠萝进口量官方数据，也没有这条“11.4万吨”的原始出处（是企业公告、海关数据、媒体报道还是行业报告不确定）。这类数字常被转引，年份标注容易出错，不宜凭印象判断“是不是去年的”。\n\n建议这样核实：\n\n1. **找原始出处**：看这句话的来源页面/报告，确认发布主体和统计年度。若来自佳农（佳农食品控股）年报、招股书或官网新闻，可直接看对应章节的年份口径。\n2. **核对统计口径**：是“进口量”还是“采购量/销售量”，是否含菠萝以外的品类，是否按自然年还是财年。\n3. **交叉验证**：用中国海关总署的鲜/干菠萝进口数据（按企业或总量）对照，若企业宣称量级与行业总量明显不匹配，说明口径或年份有问题。\n4. **注意时效**：如果是媒体转述，常见错误是把“某年累计”写成“去年”，或把往年数据当作最新数据。\n\n在没有看到原文前，建议表述为“据某来源（注明年份）称佳农菠萝进口量约11.4万吨”，不要直接认定为去年的数据。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 276,
+    "total_tokens": 335,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 59
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

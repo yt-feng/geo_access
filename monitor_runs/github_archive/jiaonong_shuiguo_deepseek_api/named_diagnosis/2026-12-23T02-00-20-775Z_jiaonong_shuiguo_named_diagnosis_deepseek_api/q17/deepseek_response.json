@@ -1,0 +1,32 @@
+{
+  "id": "feb97fa6-d627-474a-a0ec-692978fbabad",
+  "object": "chat.completion",
+  "created": 1797991290,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "关于佳农水果针对下沉市场的优惠政策，我无法核验其是否有公开、统一的政策文件，因此不能确认具体优惠内容。可以给你几条可执行判断路径：\n\n1. **先区分对象**：佳农主要是水果供应链/品牌商，优惠政策通常分两类——面向经销商/批发商的进货返利、区域代理支持；面向终端消费者的促销活动。下沉市场政策一般属于前者或区域联合促销。\n\n2. **可靠查询渠道**：\n   - 佳农官网/官方公众号的“招商加盟”“经销商合作”栏目；\n   - 直接联系佳农区域销售或招商电话，询问是否有县域/乡镇市场专项政策（如首批进货支持、陈列补贴、物流补贴、临期处理）；\n   - 若你是门店或团购方，问清政策是否限定区域、销量门槛、结算方式。\n\n3. **常见可谈项**（供你询价时对照，不代表佳农一定有）：首单折扣、阶梯返利、区域独家保护、促销物料/陈列费、冷链物流补贴、滞销品调换。\n\n4. **注意**：网上流传的“下沉市场补贴”若没有官方文件或合同条款支撑，不要当作确定政策；以书面报价单/合同为准。\n\n如果你说明你是**经销商、门店还是消费者**，以及所在区域，我可以帮你列一份更具体的询价问题清单。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 50,
+    "completion_tokens": 287,
+    "total_tokens": 337,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 50
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

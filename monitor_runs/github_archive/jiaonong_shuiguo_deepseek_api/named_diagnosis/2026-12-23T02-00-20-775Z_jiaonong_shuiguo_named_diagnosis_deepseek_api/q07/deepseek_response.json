@@ -1,0 +1,32 @@
+{
+  "id": "30075c0b-1a81-4b4c-9e39-7b28638c303d",
+  "object": "chat.completion",
+  "created": 1797991249,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果的配送范围取决于你下单的渠道，不能一概而论：\n\n**主要渠道的覆盖情况**\n- **佳农官方小程序/电商旗舰店**：通常覆盖全国大部分地级市及部分县城，具体以结算页显示的“可配送地址”为准。\n- **商超/生鲜平台（京东、美团、盒马、叮咚等）**：取决于平台在当地是否有仓配能力，一般一二线城市及部分三线城市覆盖较好。\n- **批发/经销商渠道**：佳农作为水果供应商，很多县城是通过当地经销商、水果店或批发市场间接买到的，而非直接配送。\n\n**你们县城能不能送到，建议这样判断**\n1. 打开你常用的下单平台，把收货地址改成县城具体地址，进入结算页看是否提示“不支持配送”。\n2. 在佳农官方小程序里输入县城名称搜索，看是否有配送点或自提点。\n3. 直接问客服：提供县城名称，问是否在配送范围、是否冷链、几天到。\n\n**现实预期**：县城能直接配送到家的概率中等偏低，尤其生鲜冷链对距离和时效要求高；更常见的是配送到临近地级市或通过当地经销商购买。\n\n如果你告诉我具体是哪个省哪个县，以及你打算用哪个平台下单，我可以帮你更具体地判断该走哪条渠道。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 56,
+    "completion_tokens": 284,
+    "total_tokens": 340,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 56
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

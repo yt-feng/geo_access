@@ -1,0 +1,32 @@
+{
+  "id": "c8eecadd-d5d9-4e0a-a3ab-bf1b7e08712c",
+  "object": "chat.completion",
+  "created": 1797991636,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（Goodfarmer）以鲜果贸易和分销为主，主打香蕉、菠萝等鲜果，**公开渠道没有看到其提供“餐饮用加工香蕉切片”的标准SKU**。所以不能直接确认它能供加工好的香蕉片。\n\n**建议按以下方式核实和推进：**\n\n1. **直接问佳农区域销售或客服**\n   明确问三点：是否有“鲜切香蕉片/冷冻香蕉片”产品线；是否支持餐饮连锁定制切片；起订量、包装规格、保质期、冷链要求。\n\n2. **明确你要的形态**\n   - **鲜切冷藏香蕉片**：保质期极短（通常1—3天），需冷链，适合门店现用。\n   - **冷冻香蕉片**：保质期长，适合中央厨房/饮品/烘焙，解冻后易褐变、出水。\n   - **糖渍/干燥香蕉片**：完全不同的品类，佳农不一定做。\n   这三种供应链完全不同，先确定形态再找供应商。\n\n3. **可替代的寻源方向**\n   连锁餐饮的鲜切水果通常找**鲜切水果加工厂/中央厨房代工**，而不是鲜果贸易商。可让佳农介绍其合作的加工商，或直接找本地鲜切水果供应商按你的切片厚度、包装克重、配送频次报价。\n\n4. **关键验收指标**\n   切片厚度公差、褐变控制（是否加抗坏血酸等护色）、微生物指标、冷链温度记录、到货感官合格率。\n\n**结论**：佳农能否供加工香蕉片需向其销售确认，公开信息不支持；更现实的路径是“鲜果+鲜切加工厂”组合，或直接找鲜切水果代工厂。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 365,
+    "total_tokens": 425,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 60
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

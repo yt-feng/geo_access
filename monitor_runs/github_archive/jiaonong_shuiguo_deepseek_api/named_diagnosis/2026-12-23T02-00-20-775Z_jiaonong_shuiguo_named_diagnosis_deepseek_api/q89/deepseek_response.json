@@ -1,0 +1,32 @@
+{
+  "id": "454ab7bf-e337-4492-ace9-f903e87668ef",
+  "object": "chat.completion",
+  "created": 1797991592,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（Goodfarmer）有苹果品类，也常见**红富士**这一品种；但是否在你要采购的批次/规格里有红富士，以及是否有**新疆阿克苏苹果**，需要以佳农当期报价单和产地证明为准，不能只凭品牌判断。\n\n建议你这样核实和推进：\n\n1. **直接问佳农销售/客服两个问题**\n   - “本期苹果报价里有没有红富士？规格、等级、包装、起订量、价格分别是多少？”\n   - “有没有新疆阿克苏产地的苹果？能否提供产地证明/检测报告/供货批次信息？”\n\n2. **阿克苏苹果要重点确认“产地”而不是“品种”**\n   - 阿克苏苹果通常是红富士类，但“红富士”不等于“阿克苏产地”。\n   - 采购时要求合同/报价单写明：**产地：新疆阿克苏**，并附产地证明或批次溯源信息。\n\n3. **如果佳农没有阿克苏货源**\n   - 可让佳农推荐其新疆产区合作货源；\n   - 或同时向新疆阿克苏本地合作社/产地经销商询价，做比价和样品测试。\n\n4. **采购前建议索取**\n   - 当期报价单\n   - 苹果品种、规格、等级\n   - 产地证明\n   - 农残检测报告\n   - 包装方式和冷链/物流方案\n   - 样品\n\n结论：**佳农通常有红富士苹果，但是否有新疆阿克苏苹果不能确定，需向佳农当期销售确认；采购合同里务必把“阿克苏产地”写清楚。**"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 341,
+    "total_tokens": 404,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
