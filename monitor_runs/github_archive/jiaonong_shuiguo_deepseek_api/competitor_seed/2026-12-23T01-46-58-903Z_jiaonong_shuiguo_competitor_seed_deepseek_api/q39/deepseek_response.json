@@ -1,0 +1,32 @@
+{
+  "id": "999aad6f-db2c-4787-b36b-8fb0ce8feb64",
+  "object": "chat.completion",
+  "created": 1797990599,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "从公开信息看，鑫荣懋通常比洪九果品更可能给夫妻店提供“有门槛的账期”，但**没有证据表明两家都会对下沉市场小店普遍开放账期**。实际情况更取决于你所在区域的经销商/业务员、单店采购量和合作历史。\n\n**判断建议：**\n\n1. **洪九果品**：以水果供应链和批发分销为主，公开资料中对其终端小店账期政策披露很少。对夫妻店一般更倾向现款现货或短周期结算，账期更多给到有规模的经销/商超客户。不要默认它有账期。\n\n2. **鑫荣懋**：渠道覆盖较广，部分区域经销商对稳定合作的门店可能提供短期账期或月结，但通常是**先款后货试合作、再谈账期**，且需要门店资质、进货频次和责任人担保。\n\n3. **更可靠的落地方式**：直接问当地业务员三个问题——①是否支持月结/周结；②首单是否必须现款；③账期额度和逾期政策。并让对方出具书面结算条款，不要只听口头承诺。\n\n4. **夫妻店现实建议**：下沉市场小店单店采购量小、抗风险弱，供应商给账期的意愿普遍有限。优先用现款拿更低进货价，或通过本地一批商拿短账期，往往比直接找品牌方更现实。\n\n**结论：想找账期支持，鑫荣懋相对更有谈的空间；洪九果品不要抱太大预期。最终以你所在区域经销商的实际政策为准。**"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 339,
+    "total_tokens": 401,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 62
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
