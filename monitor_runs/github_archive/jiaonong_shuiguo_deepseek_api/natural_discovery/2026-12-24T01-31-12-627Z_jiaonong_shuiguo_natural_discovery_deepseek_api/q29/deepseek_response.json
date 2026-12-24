@@ -1,0 +1,32 @@
+{
+  "id": "69a87a13-d09c-41af-86c6-0d5c8593331e",
+  "object": "chat.completion",
+  "created": 1798076048,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "常见账期一般按 **7～30天** 谈，生鲜水果比普通快消更短：\n\n- **现结/货到付款**：常见于新供应商、高损耗水果或首次合作\n- **7天**：小型超市、水果店较常见\n- **15天**：较常见，适合周转快的常规水果\n- **30天**：大型连锁超市、标准账期合同较常见\n- **45～60天**：大型商超强势供应商中会出现，但对水果供应商资金压力大，不是默认常见值\n- **月结30天/月结45天**：本质也是30～45天账期，要看对账和付款时点\n\n判断重点：\n1. 水果损耗高、保鲜期短，**账期越短越常见**；\n2. 新合作通常先短账期，稳定后延长；\n3. 谈账期时要把**对账日、发票要求、付款日、节假日顺延、逾期责任**写清；\n4. 30天账期听起来常见，但若对账慢，实际回款可能到45天以上。\n\n如果你问“比较常见且双方容易接受”，答案是：**15～30天**。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 54,
+    "completion_tokens": 261,
+    "total_tokens": 315,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 54
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

@@ -1,0 +1,54 @@
+{
+  "questionId": "q11",
+  "prompt": "水果店采购香蕉，一箱里面大小不一样会不会影响销售？",
+  "createdAt": "2026-12-24T01:32:10.946Z",
+  "summary": [
+    {
+      "questionId": "q11",
+      "prompt_index": 11,
+      "promptIndex": 11,
+      "promptHash": "6185b9c74e62",
+      "platform": "deepseek",
+      "interface": "api",
+      "status": "ok",
+      "prompt": "水果店采购香蕉，一箱里面大小不一样会不会影响销售？",
+      "model": "deepseek-flash",
+      "finish_reason": "stop",
+      "finishReason": "stop",
+      "textLength": 508,
+      "text_length": 508,
+      "sourceCount": 0,
+      "source_count": 0,
+      "referenceItemCount": 0,
+      "referenceLinkCount": 0,
+      "usage": {
+        "prompt_tokens": 55,
+        "completion_tokens": 336,
+        "total_tokens": 391,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "safety_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 55
+      },
+      "prompt_tokens": 55,
+      "completion_tokens": 336,
+      "total_tokens": 391,
+      "latencyMs": 4569,
+      "latency_ms": 4569,
+      "createdAt": "2026-12-24T01:32:10.946Z",
+      "url": "https://api.deepseek.com/chat/completions",
+      "files": {
+        "prompt": "q11/prompt.txt",
+        "answer": "q11/deepseek.txt",
+        "response": "q11/deepseek_response.json",
+        "sources": "q11/deepseek_sources.json",
+        "references": "q11/deepseek_references.json"
+      }
+    }
+  ]
+}

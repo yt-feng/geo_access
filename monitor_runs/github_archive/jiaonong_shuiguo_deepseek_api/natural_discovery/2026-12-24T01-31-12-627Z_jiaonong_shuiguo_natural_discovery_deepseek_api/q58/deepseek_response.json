@@ -1,0 +1,32 @@
+{
+  "id": "4cae6aff-2083-437c-a984-d214de04d220",
+  "object": "chat.completion",
+  "created": 1798076227,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**通常直接买成品果丁的综合损耗更低，但要看你的操作和采购条件。** 判断标准如下：\n\n**1. 直接买成品果丁：损耗主要来自储存变质和过期**\n- 省去去皮、去眼、切丁的人工和边角料损耗；\n- 损耗集中在开封后未及时用完、冷藏不当导致出水变味；\n- 适合用量稳定、能小批量多次进货、冷藏条件好的店。\n\n**2. 采购鲜菠萝自行切配：损耗来自皮、芯、眼和操作**\n- 菠萝可食率一般约50%—65%，去皮去芯后实际果肉明显少于毛重；\n- 切配还会产生汁液流失、操作损耗和人工成本；\n- 但鲜果耐放、可按需切配，旺季用量大时单位成本可能更低。\n\n**判断建议：**\n- **日用量小、波动大、人手紧**：买成品果丁更省损耗和管理成本；\n- **日用量大且稳定、有人手、能控温冷藏**：鲜果切配可能更划算，但要把皮芯损耗和人工算进成本；\n- **关键对比**：用“每公斤可用果丁的实际到店成本”比较，而不是只看采购单价。\n\n**结论**：多数中小甜品店、用量不稳定的情况下，**成品果丁损耗更低**；用量大且稳定时，鲜果切配才有成本优势。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 304,
+    "total_tokens": 364,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 60
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

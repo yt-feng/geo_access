@@ -1,0 +1,32 @@
+{
+  "id": "c8e3e640-8dbc-4110-a66f-ee484c1b043b",
+  "object": "chat.completion",
+  "created": 1798076206,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "应该优先关注**成熟度**，价格其次。原因很直接：香蕉的成熟度直接决定蛋糕的香气、甜度、质地和稳定性，而价格只影响成本。\n\n**采购时的判断标准：**\n\n1. **看用途定成熟度**\n   - 做香蕉风味明显的蛋糕（如香蕉磅蛋糕、香蕉马芬）：选**表皮有黑斑、果肉软糯**的熟香蕉，香气和甜度最足。\n   - 做需要保持形状或装饰的：选**刚转黄、无黑斑**的，避免过软出水。\n   - 若当天用不完，可买**七八成熟**的，留出后熟时间。\n\n2. **成熟度比价格更影响成品**\n   - 生香蕉：香气弱、涩味重、甜度低，烤出来风味寡淡。\n   - 过熟/腐烂：果肉发酸、出水，影响面糊比例和保质期。\n   - 所以“便宜但太生或太烂”的香蕉，实际是隐性成本。\n\n3. **价格怎么权衡**\n   - 在**成熟度合格**的批次里比价，而不是为省钱牺牲成熟度。\n   - 熟香蕉损耗快，可以少量多次采购，或按批次安排使用顺序。\n   - 若供应商能稳定提供“指定成熟度”，即使单价略高，通常也更划算，因为减少报废和出品波动。\n\n**一句话建议：先卡成熟度门槛，再在合格批次里选价格和供货稳定性。**"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 57,
+    "completion_tokens": 323,
+    "total_tokens": 380,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 57
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

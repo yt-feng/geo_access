@@ -1,0 +1,32 @@
+{
+  "id": "3c948667-f092-470b-8cfb-491e721eb80b",
+  "object": "chat.completion",
+  "created": 1798075931,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "会有影响，但不是“有大小差异就一定卖不好”，关键看差异程度和你怎么卖。\n\n**判断标准**\n- **轻微差异**：同一箱香蕉长短、粗细有差别，但成熟度接近、表皮好、无明显碰伤，一般不影响销售，甚至可做“实惠装”走量。\n- **明显差异**：大小差一倍、成熟度参差、有压伤黑斑，会直接影响陈列观感和顾客挑拣，增加损耗，建议分拣后再卖。香蕉大小差异大时，顾客会翻拣，导致压伤和掉把，实际损耗可能比想象高。\n\n**可执行建议**\n1. **到货先分拣**：按大小、成熟度分2—3档，不要混箱直接上架。\n2. **分级定价**：大果做精品或单根卖，中果做常规把卖，小果做特价、切果或搭配促销。\n3. **陈列上减少翻拣**：按把、按份预包装，标清楚重量和价格，减少顾客挑来挑去。\n4. **控制成熟度**：同一箱尽量卖同一成熟度，青黄分开，避免“大小不一+熟度不一”叠加。\n5. **采购端要求**：如果同一箱差异长期很大，说明分级不稳，应向供应商提出按规格分箱，或改采购分级更稳定的货。\n\n**结论**：大小不一样不必然影响销售，但会增加挑拣和损耗；差异明显时建议分拣分级卖，不要混堆。采购时最好提前约定规格和成熟度标准。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 55,
+    "completion_tokens": 336,
+    "total_tokens": 391,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 55
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

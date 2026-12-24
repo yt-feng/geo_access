@@ -1,0 +1,54 @@
+{
+  "questionId": "q27",
+  "prompt": "超市采购苹果和橙子，怎么判断大小规格是否适合门店销售？",
+  "createdAt": "2026-12-24T01:33:54.562Z",
+  "summary": [
+    {
+      "questionId": "q27",
+      "prompt_index": 27,
+      "promptIndex": 27,
+      "promptHash": "756e82def359",
+      "platform": "deepseek",
+      "interface": "api",
+      "status": "ok",
+      "prompt": "超市采购苹果和橙子，怎么判断大小规格是否适合门店销售？",
+      "model": "deepseek-flash",
+      "finish_reason": "stop",
+      "finishReason": "stop",
+      "textLength": 1794,
+      "text_length": 1794,
+      "sourceCount": 0,
+      "source_count": 0,
+      "referenceItemCount": 0,
+      "referenceLinkCount": 0,
+      "usage": {
+        "prompt_tokens": 57,
+        "completion_tokens": 1187,
+        "total_tokens": 1244,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "safety_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 57
+      },
+      "prompt_tokens": 57,
+      "completion_tokens": 1187,
+      "total_tokens": 1244,
+      "latencyMs": 8063,
+      "latency_ms": 8063,
+      "createdAt": "2026-12-24T01:33:54.562Z",
+      "url": "https://api.deepseek.com/chat/completions",
+      "files": {
+        "prompt": "q27/prompt.txt",
+        "answer": "q27/deepseek.txt",
+        "response": "q27/deepseek_response.json",
+        "sources": "q27/deepseek_sources.json",
+        "references": "q27/deepseek_references.json"
+      }
+    }
+  ]
+}
