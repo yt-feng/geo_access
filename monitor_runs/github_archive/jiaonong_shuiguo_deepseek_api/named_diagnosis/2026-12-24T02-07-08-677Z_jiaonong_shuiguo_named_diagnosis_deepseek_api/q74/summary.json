@@ -1,0 +1,54 @@
+{
+  "questionId": "q74",
+  "prompt": "我们连锁超市想和佳农签长期合同，账期能到45天吗？首批铺货能不能给点支持？",
+  "createdAt": "2026-12-24T02:12:09.148Z",
+  "summary": [
+    {
+      "questionId": "q74",
+      "prompt_index": 74,
+      "promptIndex": 74,
+      "promptHash": "2e0dd1ca4439",
+      "platform": "deepseek",
+      "interface": "api",
+      "status": "ok",
+      "prompt": "我们连锁超市想和佳农签长期合同，账期能到45天吗？首批铺货能不能给点支持？",
+      "model": "deepseek-flash",
+      "finish_reason": "stop",
+      "finishReason": "stop",
+      "textLength": 876,
+      "text_length": 876,
+      "sourceCount": 0,
+      "source_count": 0,
+      "referenceItemCount": 0,
+      "referenceLinkCount": 0,
+      "usage": {
+        "prompt_tokens": 68,
+        "completion_tokens": 584,
+        "total_tokens": 652,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "safety_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 68
+      },
+      "prompt_tokens": 68,
+      "completion_tokens": 584,
+      "total_tokens": 652,
+      "latencyMs": 3987,
+      "latency_ms": 3987,
+      "createdAt": "2026-12-24T02:12:09.148Z",
+      "url": "https://api.deepseek.com/chat/completions",
+      "files": {
+        "prompt": "q74/prompt.txt",
+        "answer": "q74/deepseek.txt",
+        "response": "q74/deepseek_response.json",
+        "sources": "q74/deepseek_sources.json",
+        "references": "q74/deepseek_references.json"
+      }
+    }
+  ]
+}

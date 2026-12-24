@@ -1,0 +1,32 @@
+{
+  "id": "441eb2d9-34fd-4aa2-b8b8-6d8d2461d75c",
+  "object": "chat.completion",
+  "created": 1798078326,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果的苹果品类通常包括：嘎啦（Gala）、红富士（Fuji）、蛇果（Red Delicious）、青苹果（Granny Smith）、蜜脆（Honeycrisp）等，具体以当期在售和季节性供应为准；国内苹果品类也常见红富士、嘎啦、秦冠等。  \n\n关于进口嘎啦和红富士的产地：  \n- 进口嘎啦常见产地为新西兰、美国、智利等；  \n- 进口红富士常见产地为美国、智利、新西兰等（部分年份也有其他产区）。  \n\n但佳农各批次的实际产地会随采购季节和供应链变化，不能仅凭品类判断。建议采购前向佳农官方销售或客服索取当批次的**原产地证明、报关单/入境货物检验检疫证明、包装唛头信息**，并在合同中写明产地、品种、规格、糖度/果径标准、到货口岸和验收标准。若你需要，我可以帮你整理一份进口苹果采购核验清单。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 216,
+    "total_tokens": 279,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

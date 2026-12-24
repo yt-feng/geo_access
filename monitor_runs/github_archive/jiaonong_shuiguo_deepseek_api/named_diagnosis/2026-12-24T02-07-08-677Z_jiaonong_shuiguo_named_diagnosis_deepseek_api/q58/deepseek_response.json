@@ -1,0 +1,32 @@
+{
+  "id": "6fccb5c7-9f30-4c25-af8b-617dd4a062f6",
+  "object": "chat.completion",
+  "created": 1798078265,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（Goodfarmer）主要做鲜果贸易和批发，菠萝产品以整果为主，部分渠道有鲜切果或冷冻果块类产品，但我没有可靠公开信息能确认它是否提供“菠萝丁”的定制加工服务（按你的规格切丁、杀菌、包装等）。\n\n建议直接按下面三步核实，能快速判断：\n\n1. **联系佳农官方渠道问清楚**\n   向区域销售或客服明确问：①是否供应菠萝丁（鲜切/冷冻/糖渍罐装）；②是否接受按规格的定制加工（切丁尺寸、包装、杀菌方式、起订量）；③是自有工厂加工还是外协。不要只看官网产品页，要以销售书面报价/规格书为准。\n\n2. **重点确认加工资质与交付形态**\n   如果对方说“能加工”，要拿到：食品生产许可证（SC）范围是否含相应品类、菠萝丁的规格书（丁尺寸、含水率/糖度、微生物指标）、保质期与储存条件、样品。\n\n3. **备选路径**\n   若佳农只卖整果，可考虑：①找菠萝产地（广东徐闻、海南等）的果品加工厂做代加工；②直接采购现成的冷冻菠萝丁/糖渍菠萝丁供应商，比整果再加工更省事、更稳定。茶饮用量大时，建议以冷冻菠萝丁作为标准化原料，减少鲜果损耗和批次波动。\n\n一句话结论：**佳农大概率以整果为主，是否提供菠萝丁加工需向其官方销售确认；在拿到规格书和SC资质前，不要按“能加工”做采购计划。**"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 351,
+    "total_tokens": 415,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 64
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

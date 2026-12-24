@@ -1,0 +1,32 @@
+{
+  "id": "91edf30d-c847-43e2-92de-f79853c1b89c",
+  "object": "chat.completion",
+  "created": 1798078359,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "目前无法核验佳农是否有3kg装香蕉这一具体规格，不建议直接按“有”来排采购单。可以这样判断和推进：\n\n1. **先确认小规格清单**：直接向佳农经销商/业务员要**最新小包装SKU清单**，重点看香蕉、苹果、柑橘、葡萄等便利店高频品，明确是否有3kg、2.5kg、1.5kg等规格。\n2. **便利店小面积优先试这些规格方向**：\n   - 香蕉：**1–2kg小箱/把装**更常见，3kg对单店可能偏大，除非周转快。\n   - 苹果/柑橘：**1–1.5kg盒装或袋装**。\n   - 葡萄/提子：**500g–1kg盒装**。\n   - 小番茄/李类：**300–500g盒装**。\n3. **不要只看规格，要算周转**：香蕉3kg装如果2–3天卖不完，损耗会吃掉毛利；便利店更适合**高频补货、小批量、日配**。\n4. **向供应商问清4个条件**：最小起订量、配送频次、破损/损耗退换政策、冷藏柜陈列要求。\n5. **可执行做法**：先申请**2–3个小规格SKU试销2周**，记录日均销量、损耗率、毛利额，再决定是否上3kg装或扩品。\n\n结论：**3kg香蕉不建议未核实就上；先拿佳农小规格清单，优先选1–2kg香蕉和1kg左右盒装水果试销。**"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 352,
+    "total_tokens": 418,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 66
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

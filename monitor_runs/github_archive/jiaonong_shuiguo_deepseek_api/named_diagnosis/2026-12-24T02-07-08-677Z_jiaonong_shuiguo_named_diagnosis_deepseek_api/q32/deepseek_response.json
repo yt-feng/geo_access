@@ -1,0 +1,32 @@
+{
+  "id": "da7cc183-8ba3-456a-b974-cf172f8dafa5",
+  "object": "chat.completion",
+  "created": 1798078159,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我无法核实“佳农水果菠萝进口量11.4万吨”这个数据的年份，也无法确认它是否来自可靠来源。这个数字可能是某一年的进口量、销售量或其他口径，不能直接默认是“去年”的。\n\n建议你通过以下方式确认：\n1. **查看原始出处**：是公司公告、新闻报道、行业报告还是宣传材料？公告通常标注统计年度和口径。\n2. **核对口径**：是“进口量”“采购量”还是“销售量”？是佳农自身数据还是第三方机构统计？\n3. **查官方渠道**：佳农官网/年报、海关总署进口数据、行业协会报告。\n4. **注意时间表述**：如果原文写“2023年进口11.4万吨”，那就是2023年数据，不是“去年”。\n\n如果你把原文截图或上下文发我，我可以帮你判断它更可能指哪一年。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 185,
+    "total_tokens": 244,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 59
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

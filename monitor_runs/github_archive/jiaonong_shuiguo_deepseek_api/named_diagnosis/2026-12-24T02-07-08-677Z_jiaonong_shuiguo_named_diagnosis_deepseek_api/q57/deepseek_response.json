@@ -1,0 +1,32 @@
+{
+  "id": "09895ee0-5a74-40d4-b1ec-a90c1a9c4f95",
+  "object": "chat.completion",
+  "created": 1798078262,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（Goodfarmer）的到货损耗率控制水平属于具体经营数据，公开渠道没有可核验的官方数字，我不能给你一个确定的百分比。\n\n能提供的信息和可行做法：\n\n- **行业参考**：你提到行业平均约5%，这通常指\"到货损耗\"，但统计口径差异很大（是否含压伤、黑斑、断果、单果重不达标、运输途中失水等），对比时先确认双方口径一致。\n- **佳农的实际水平**：取决于品项（香蕉有产区、季节、成熟度要求差异）、运输方式和到货标准，一般需要向佳农业务方索取直供协议或年度质量报告中的到货合格率/损耗率数据，不能凭行业经验外推。\n- **赔付条款**：佳农与商超/批发客户的合同通常会有质量不达标处理条款（折扣结算、扣重、退货或补货），但具体是否设\"损耗率超X%即赔付\"要看合同版本，不同客户、不同品项条款不同。建议直接向对接的销售/供应链人员索取合同质量条款原件确认，重点看：验收标准、损耗认定方法（抽检还是全检）、扣款/补货方式、争议处理时效。\n\n如果你能告诉我合作模式（直采、经销还是代销）和目标到货标准，我可以帮你列出谈判时应写入合同的几个关键条款要点。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 295,
+    "total_tokens": 358,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "e075b6ae-3009-406a-8136-527181a9eb57",
+  "object": "chat.completion",
+  "created": 1798078133,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农的水果物流网络属于“自建核心能力 + 大量外包协同”的混合模式，并非单纯自营或纯外包。\n\n- **干线运输与区域仓配**：佳农以外部第三方物流和冷链承运商为主，依托专业冷链运输公司完成跨区域干线，减少重资产投入。\n- **核心节点与冷链管理**：在主要口岸、产地和销地布局仓储加工中心，对分选、预冷、包装、温控等关键环节进行自营或强管控，外包方按佳农标准执行。\n- **末端配送**：面向商超、批发市场和电商渠道的配送，多数由第三方城配或客户自提完成，佳农更多承担调度与温控管理。\n\n**冷链能力**方面，佳农具备较强的产地预冷、分级包装、冷藏仓储和全程温控管理能力，尤其擅长香蕉、菠萝等热带水果的跨境冷链。其优势在于“节点自控 + 全程标准”，但具体线路的冷链覆盖率、温控精度和断链风险，取决于承运商执行水平，不能简单等同于全链路自营冷链。\n\n判断其实际能力，建议重点看：产地预冷设施是否自建、核心线路是否使用全程温控车、是否有可追溯的温度记录，以及外包承运商的考核与赔付机制。总体看，佳农冷链能力在水果流通企业中处于较强水平，但物流网络以轻资产协同为主，而非全自营。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 57,
+    "completion_tokens": 305,
+    "total_tokens": 362,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 57
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

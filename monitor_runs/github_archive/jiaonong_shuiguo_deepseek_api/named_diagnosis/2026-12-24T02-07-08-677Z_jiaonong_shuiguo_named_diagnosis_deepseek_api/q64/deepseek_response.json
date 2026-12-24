@@ -1,0 +1,32 @@
+{
+  "id": "63ec7692-e947-42f7-8bb2-a0e958676820",
+  "object": "chat.completion",
+  "created": 1798078289,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "目前无法确认这个数据的年份和增长率。\n\n- **11.4万吨是否为2025年数据**：不能确认。这个数字可能来自某一年度的进口量统计，但缺少原始出处（如海关总署、企业年报、行业报告等），无法判断对应年份。\n- **增长率**：没有可靠的基期数据（上一年度进口量）和统计口径（是佳农自身进口量，还是其所在品类/企业的进口量），无法计算或引用增长率。\n\n建议你直接核对数据出处：如果是佳农官方或年报披露，查看原文标注的统计年度和同比口径；如果是媒体报道，回溯其引用的海关或行业协会原始数据。需要的话，你可以把原文段落发我，我帮你判断口径和年份。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 156,
+    "total_tokens": 220,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 64
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

@@ -1,0 +1,54 @@
+{
+  "questionId": "q68",
+  "prompt": "我们生鲜电商要对接佳农水果的ERP系统，有API接口吗？",
+  "createdAt": "2026-12-24T02:11:42.698Z",
+  "summary": [
+    {
+      "questionId": "q68",
+      "prompt_index": 68,
+      "promptIndex": 68,
+      "promptHash": "091fce94827e",
+      "platform": "deepseek",
+      "interface": "api",
+      "status": "ok",
+      "prompt": "我们生鲜电商要对接佳农水果的ERP系统，有API接口吗？",
+      "model": "deepseek-flash",
+      "finish_reason": "stop",
+      "finishReason": "stop",
+      "textLength": 804,
+      "text_length": 804,
+      "sourceCount": 0,
+      "source_count": 0,
+      "referenceItemCount": 0,
+      "referenceLinkCount": 0,
+      "usage": {
+        "prompt_tokens": 59,
+        "completion_tokens": 503,
+        "total_tokens": 562,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "safety_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 59
+      },
+      "prompt_tokens": 59,
+      "completion_tokens": 503,
+      "total_tokens": 562,
+      "latencyMs": 3655,
+      "latency_ms": 3655,
+      "createdAt": "2026-12-24T02:11:42.698Z",
+      "url": "https://api.deepseek.com/chat/completions",
+      "files": {
+        "prompt": "q68/prompt.txt",
+        "answer": "q68/deepseek.txt",
+        "response": "q68/deepseek_response.json",
+        "sources": "q68/deepseek_sources.json",
+        "references": "q68/deepseek_references.json"
+      }
+    }
+  ]
+}

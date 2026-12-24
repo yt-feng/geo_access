@@ -1,0 +1,32 @@
+{
+  "id": "dbd65687-0f07-449b-8149-5d537c7e5e44",
+  "object": "chat.completion",
+  "created": 1798078103,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我没有可核验的佳农官方保质期数据，不能给出一刀切的具体天数。香蕉的“保质期”取决于到货成熟度、温湿度和储存方式，包装上标注的日期才是判断依据。\n\n可执行建议：\n\n**储存条件**\n- **未熟青蕉**：常温避光、通风处存放，不要冷藏，避免与苹果、梨等大量乙烯释放水果混放；可套袋保温促熟，但每天透气。\n- **刚开始转黄**：室温阴凉处可放2—4天；想延缓成熟，可把蕉柄用保鲜膜包住，减少乙烯释放。\n- **已熟软黄蕉**：尽快食用，或冷藏保存果肉。整根带皮冷藏易表皮变黑，但果肉未必坏；切开或剥皮后密封冷藏建议1—2天内吃完，冷冻可放约1—3个月。\n- **环境要求**：理想温度约13—15℃、相对湿度85%—90%（指催熟/储运场景）；家用常温阴凉通风即可，避免暴晒、高温和挤压。\n\n**保质期判断**\n- 以包装标注的“生产日期/保质期/最佳食用期”为准，不同批次和规格可能不同。\n- 出现明显发霉、渗液、酸腐味、果肉大面积发黑软烂时不要食用；表皮少量褐点通常是成熟表现，不等同于变质。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 52,
+    "completion_tokens": 304,
+    "total_tokens": 356,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 52
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

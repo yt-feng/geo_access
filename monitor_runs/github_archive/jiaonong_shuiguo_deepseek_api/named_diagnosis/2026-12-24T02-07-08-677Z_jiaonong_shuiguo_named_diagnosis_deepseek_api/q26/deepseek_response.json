@@ -1,0 +1,32 @@
+{
+  "id": "3d263552-7b8e-4fb5-81f4-d5dd3bd489ae",
+  "object": "chat.completion",
+  "created": 1798078136,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "目前公开信息里没有看到“佳农水果”提供面向消费者的香蕉催熟服务，也没有可靠依据能确认其有这项服务。佳农主要是香蕉等水果的种植、进口和批发供应，香蕉通常在供应链环节完成催熟后再进入零售渠道。\n\n如果你是想让买到的香蕉更快熟，可参考：\n- **常温放置**：把香蕉放在室温、通风处，不要冷藏。\n- **加速催熟**：和苹果、梨一起放进纸袋，利用乙烯加速；每天检查软硬和表皮。\n- **判断成熟**：表皮转黄、果柄略软、轻按有弹性即可食用；出现大面积黑斑或果肉发软则偏熟。\n\n若你是想批量采购并要求到货成熟度，建议直接联系佳农官方客服或其经销商，确认是否可按成熟度供货或安排催熟，而不是默认其提供零售催熟服务。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 53,
+    "completion_tokens": 187,
+    "total_tokens": 240,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 53
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

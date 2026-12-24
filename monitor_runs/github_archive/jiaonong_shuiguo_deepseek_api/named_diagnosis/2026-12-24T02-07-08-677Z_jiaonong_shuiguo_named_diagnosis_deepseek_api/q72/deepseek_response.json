@@ -1,0 +1,32 @@
+{
+  "id": "71e414db-3579-4215-aaff-042f8acf17e5",
+  "object": "chat.completion",
+  "created": 1798078323,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（Goodfarmer）主要做水果种植、采购和批发贸易，常规产品线以整果、鲜切果盘/果杯为主，**不对外提供按客户要求的去皮切块代加工服务**。茶饮店需要的“去皮切块菠萝”属于定制化净菜加工，一般需要找专门的鲜切水果加工厂或中央厨房来做。\n\n可行的判断和建议：\n\n1. **直接向佳农确认**：联系佳农当地经销商或官方客服，问两个问题——“是否有面向茶饮/B端客户的鲜切菠萝块产品”“能否按门店规格代切”。如果有，通常是标准化鲜切产品（固定规格、有保质期和冷链要求），而不是来料定制加工。\n\n2. **更现实的路径**：\n   - 采购佳农整果菠萝，交给本地有资质的鲜切加工厂/中央厨房代加工（注意对方需有食品生产或净菜加工资质，能提供检测报告）。\n   - 或直接采购已切好的鲜切菠萝供应商，省去加工环节，但要核对规格、糖度、冷链和保质期。\n\n3. **关键风险点**：鲜切菠萝易氧化、易滋生微生物，代加工要考虑冷链配送半径、当日/次日使用周期、损耗率，以及是否加柠檬酸/抗坏血酸护色——这些要先和加工方谈清楚。\n\n建议先打佳农官方客服或问当地经销，确认有无B端鲜切产品；没有的话，就近找有资质的鲜切加工厂做代加工，别指望佳农做定制切块。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 331,
+    "total_tokens": 398,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 67
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

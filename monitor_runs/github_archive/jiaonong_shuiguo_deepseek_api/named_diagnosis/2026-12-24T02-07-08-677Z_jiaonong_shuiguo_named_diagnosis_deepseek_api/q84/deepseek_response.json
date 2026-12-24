@@ -1,0 +1,32 @@
+{
+  "id": "68ae661e-d53a-4915-b46d-02d06d21156b",
+  "object": "chat.completion",
+  "created": 1798078371,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果的香蕉企业标准通常以 Q/JN 开头的企业标准编号发布，但具体文本属于企业备案资料，公开可查的完整条款有限，我不能凭记忆确认其具体编号和指标值。你可在“企业标准信息公共服务平台”（qybz.cn）按企业名称“佳农食品控股（集团）股份有限公司”或相关主体检索备案标准原文。\n\n就你关心的两项指标，能确认的对比逻辑如下：\n\n- **糖度**：现行香蕉国标（如 GB/T 9827《香蕉》）主要按品种、外观、成熟度分等，并不把可溶性固形物/糖度作为强制性分级核心指标；企业标准若设定糖度下限，通常是为了体现“树上熟”或特定成熟度卖点，具体数值需看备案文本，不能套用国标推断。\n- **果指长度**：国标对香蕉果指长度有分级参考（不同品种、等级要求不同），但多数为推荐性指标；企业标准可能按自有品种和采购规格另设区间，常见做法是比国标更细化到单果指长、果指粗、梳形等。\n\n建议判断口径：\n1. 先拿到佳农备案标准全文，核对“感官要求”和“理化指标”表中的糖度、果指长度条款；\n2. 再看其标准号是 Q/ 企标还是直接引用 GB/T 9827；\n3. 若企标指标低于国标推荐值，需看是否为强制条款差异，不能简单说“企标不如国标”——企标可高于或细化国标，但不得低于强制性国标。\n\n如果你有该标准的编号或截图条款，我可以帮你逐条对比国标给出差异结论。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 367,
+    "total_tokens": 431,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 64
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

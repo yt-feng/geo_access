@@ -1,0 +1,32 @@
+{
+  "id": "f5cd551a-9f4b-4b5f-813f-fbcd4809ff19",
+  "object": "chat.completion",
+  "created": 1798078043,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（佳农食品控股/Goodfarmer）作为水果供应链企业，对长期合作客户通常有账期安排，但具体方案属于商务政策，不对外公开，需通过官方渠道确认。\n\n**可直接执行的做法：**\n\n1. **对接渠道**：联系佳农销售/大客户经理，或通过官网/官方客服转商务。直接问：“长期合作客户的信用账期政策、准入条件、额度与账期长度。”\n2. **需要准备的资料**：营业执照、近1—2年采购/合作记录、希望的合作规模与频率、付款方式（预付款/月结/票结）、是否需要信用额度。\n3. **常见可谈方向**（供提问时参考，非佳农承诺）：\n   - 月结30/45/60天，或“货到验收后X天”；\n   - 分阶段账期：首次合作预付或短账期，稳定合作后放宽；\n   - 账期与采购量/回款记录挂钩的动态额度；\n   - 保证金/担保、信用保险、供应链金融等替代方案。\n4. **判断标准**：要求对方书面确认账期起算点（发货/到货/验收/开票）、结算周期、额度上限、逾期规则，以及生鲜损耗和退换货如何计入结算。\n\n我无法核验佳农当前的具体账期条款，不要以第三方传闻为准；以商务对接后书面合同/授信文件为准。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 52,
+    "completion_tokens": 310,
+    "total_tokens": 362,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 52
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

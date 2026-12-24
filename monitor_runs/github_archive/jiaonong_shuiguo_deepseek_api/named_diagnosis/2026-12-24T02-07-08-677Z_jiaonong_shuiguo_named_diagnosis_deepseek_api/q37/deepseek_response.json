@@ -1,0 +1,32 @@
+{
+  "id": "78196535-6f77-4089-8ddd-1aee16b2c694",
+  "object": "chat.completion",
+  "created": 1798078177,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农香蕉的价格通常**高于普通市场均价**，但具体取决于购买渠道：\n\n**价格偏高的情况**\n- 同一商超内，佳农常比散装香蕉贵约 **15%—40%**；佳农旗下高端系列（如皇帝蕉、有机蕉）可高出 **50%以上**。\n- 品牌溢价主要来自分级筛选、外观标准、冷链和包装，并不代表甜度或营养明显更好。\n\n**可能接近均价的情况**\n- 部分电商平台促销、临期折扣、大包装整箱装时，单斤价格可能接近甚至低于普通零售均价；这类属于促销个例，不代表常态。\n\n**判断建议**\n- 比价时按“**单斤（500g）净重**”换算，别只看“每把/每袋”标价。\n- 把佳农和同规格、同品类（普通香蕉 vs 有机/皇帝蕉）的散装对照，才是同口径比较；拿佳农皇帝蕉比普通香蕉会失真。\n- 如果只是日常吃，普通香蕉性价比更高；如果你看重外观一致、少磕碰、品控稳定，佳农的溢价可理解为“标准化成本”。\n\n最终结论：**常态下佳农香蕉价格高于市场均价，促销时可能持平或略低，需按单斤换算同品类比较。**"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 54,
+    "completion_tokens": 282,
+    "total_tokens": 336,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 54
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
