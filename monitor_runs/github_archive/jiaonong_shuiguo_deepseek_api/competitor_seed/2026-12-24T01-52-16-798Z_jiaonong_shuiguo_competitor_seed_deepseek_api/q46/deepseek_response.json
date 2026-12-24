@@ -1,0 +1,32 @@
+{
+  "id": "71506888-672e-4ab5-a2b4-0ce678a08e5d",
+  "object": "chat.completion",
+  "created": 1798077365,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "没法直接给你一个“都乐更快”或“鑫荣懋更快”的确定答案，因为这两家都是供应商，不是快递公司，实际物流速度取决于它们各自给你配的承运商、发货仓和你所在区域，同一家在不同线路上可能差很大。\n\n可执行判断办法：\n\n1. **按线路实测**：让两家分别提供你目标城市的参考时效（如48小时/72小时达），并要求写明“从哪个产地仓发出、走哪家冷链承运商、末端派送方式”。\n2. **问清关键字段**：起运仓位置、是否全程冷链、是否带催熟仓、到货是七成熟还是可售状态、异常破损率及理赔标准。香蕉怕冻怕压，时效之外温控和成熟度更关键。\n3. **小批量对比试发**：各发1-2票到目标城市，记录实际签收时长、表皮损伤、到货成熟度，再决定主供。\n4. **季节和产区分开看**：都乐、鑫荣懋在不同产区（如广东、广西、云南、进口菲律宾）的集货仓不同，旺季差异明显，建议按季度复测。\n\n结论：先锁定你的目标城市和预计单量，再向两家索要“仓库—承运商—时效—温控”四要素书面数据，用小批量试发对比，这比问品牌更快更准。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 300,
+    "total_tokens": 364,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 64
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

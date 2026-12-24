@@ -1,0 +1,32 @@
+{
+  "id": "0bb6265e-f56d-4169-abe6-c5055d9f340a",
+  "object": "chat.completion",
+  "created": 1798077297,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "谁到货更快，**取决于你在哪个城市、从哪类品类拿货、以及走谁的仓配网络**，不能只看品牌下结论。\n\n**判断逻辑：**\n- **洪九果品**：优势品类是进口/国产精品水果（榴莲、火龙果等），仓配网络覆盖多个区域中心，但在部分区域依赖合作仓/第三方物流，到货时效波动较大。\n- **鑫荣懋**：商超渠道起家，供应链体系偏标准化，在华东、华南等重点区域仓配较成熟，但批发市场端的响应速度不一定比洪九快。\n\n**可执行建议：**\n1. **别按品牌选，按“你所在市场+该品牌当地是否有直营仓/服务商”选**。直接问两家当地业务员：从下单到进你摊位的标准时效、截单时间、是否当日达/次日达、缺货补发怎么算。\n2. **要最近7天的实际到货记录**（发货单时间戳），而不是听口头承诺。\n3. **首批小单测试**：同一品类各下一单，记录下单→装车→到货全流程，再定长期供应商。\n4. 如果货急，优先选**在你所在批发市场有常驻档口/驻点业务**的那家，比品牌整体时效更靠谱。\n\n一句话：**没有普适的“谁更快”，问你当地业务员要截单时间和近7天到货记录，是最快能判断的办法。**"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 317,
+    "total_tokens": 377,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 60
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

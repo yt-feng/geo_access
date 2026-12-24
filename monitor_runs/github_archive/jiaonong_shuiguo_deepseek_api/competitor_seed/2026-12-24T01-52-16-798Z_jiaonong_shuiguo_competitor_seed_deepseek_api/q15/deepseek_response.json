@@ -1,0 +1,32 @@
+{
+  "id": "0df6658f-9fa3-4925-b3ff-68e3b0f784d5",
+  "object": "chat.completion",
+  "created": 1798077208,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "进口苹果的“靠谱品牌”可以从两条线看：**国际鲜果巨头**和**国内头部水果供应链商**。都乐和鑫荣懋之外，比较有代表性的有：\n\n**国际品牌/进口商**\n- **佳沛 Zespri**：主打奇异果，苹果不是核心，参考意义有限。\n- **怡颗莓 Driscoll's**：浆果为主，苹果不突出。\n- **Sunkist（新奇士）**：美国老牌柑橘商，也有苹果业务，品牌认知度高，但国内苹果铺货不如柑橘。\n- **Chelan Fresh、Stemilt、Cmi Orchards**：美国华盛顿州苹果出口商，做进口苹果供应链比较专业，国内多见于批发和精品商超渠道。\n- **Enza、Jazz Apple（爵士苹果）、Rockit（乐淇）**：新西兰系，Rockit 是小苹果品类，Jazz 是品种品牌，适合做差异化选品。\n- **Pink Lady（粉红佳人）**：品种品牌而非公司品牌，授权种植、全球多产地，识别度高。\n\n**国内进口水果供应链**\n- **华圣果业**：国内苹果全产业链龙头，进口苹果也有布局。\n- **鲜丰水果、百果园**：渠道品牌，自采进口苹果，适合看终端选品标准。\n- **洪九果品**：进口鲜果供应链规模大，但以东南亚水果为主，苹果不是强项。\n- **佳农**：进口香蕉强，苹果业务相对弱。\n\n**判断“靠谱”的建议**\n1. **分清品牌类型**：品种品牌（Pink Lady、Jazz、Rockit）和公司品牌（Sunkist、Chelan）不是一回事，前者看授权和产地，后者看供应链稳定性。\n2. **看产地和分级**：进口苹果实际品质更取决于产地（美国华盛顿州、新西兰、智利、南非）和分级标准，品牌只是背书。\n3. **核验资质**：查海关进口水果注册登记、检疫许可，以及供应商是否有稳定的冷链和到货记录。\n4. **小批量试单**：先测糖度、硬度、损耗率和货架期，再谈长期合作。\n\n如果你们是做零售选品，建议重点看 **Chelan/Stemilt（美国系）、Rockit/Jazz（新西兰系）、Pink Lady（品种品牌）** 这几类，差异化和辨识度更强；如果做批发走量，Sunkist 和国内头部供应链商更稳。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 531,
+    "total_tokens": 593,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 62
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

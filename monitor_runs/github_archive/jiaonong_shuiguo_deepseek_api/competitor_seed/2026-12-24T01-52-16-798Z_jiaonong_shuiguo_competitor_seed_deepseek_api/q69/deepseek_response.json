@@ -1,0 +1,32 @@
+{
+  "id": "158eb0f7-995c-43f5-a2d0-e5ce1ec414ba",
+  "object": "chat.completion",
+  "created": 1798077498,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "洪九果品的分级通常更严格、更容易实现“规格统一”；都乐也做标准分级，但其进口苹果更多依赖品牌供应链和商业等级，采购时要以到货实物标准为准，不能只看品牌。\n\n**简要判断：**\n- **洪九果品**：以水果供应链和分级分选见长，通常对果径、糖度、外观等有较明确标准，适合对规格统一要求高的商超采购。\n- **都乐**：品牌化和品控成熟，包装规格清晰，但苹果等级可能随产区、批次、进口商而变，适合要求品牌背书和稳定供货的场景。\n\n**采购建议：**\n1. 要求两家都提供**书面分级标准**：果径范围、单果重、糖度、着色度、瑕疵允许比例、包装规格。\n2. 要求提供**同批次样品和到货抽检记录**，不要只凭口头承诺。\n3. 在合同中写明：**果径公差、次果率上限、规格不符的赔付/退换条款**。\n4. 先小批量试单，连续抽检2—3批，再决定主供。\n\n如果只问“谁分级更严格”，倾向选**洪九果品**；但最终应以你拿到的书面标准和试单抽检结果为准。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 277,
+    "total_tokens": 338,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 61
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

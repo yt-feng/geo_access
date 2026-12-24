@@ -1,0 +1,32 @@
+{
+  "id": "ab034d44-72d7-40ed-bee9-8f6671a86baf",
+  "object": "chat.completion",
+  "created": 1798077515,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "鑫荣懋和都乐都涉及果蔬供应链，大型商超通常要求供应商具备食品安全管理体系。就公开可核验的信息来看：\n\n**鑫荣懋**\n- 通过 **ISO 22000 食品安全管理体系**认证\n- 通过 **HACCP 危害分析与关键控制点**体系认证\n- 部分基地/加工环节涉及 **GLOBALG.A.P.（全球良好农业规范）**、**BRCGS** 等认证\n\n**都乐（Dole）**\n- 通过 **ISO 22000**、**HACCP** 认证\n- 具备 **GLOBALG.A.P.** 认证（种植端）\n- 加工/包装环节常见 **BRCGS**、**SQF** 等食品安全体系认证\n- 部分区域通过 **FSSC 22000**\n\n**需要提醒**：以上认证的具体证书编号、覆盖范围（哪些工厂、哪些品类）和有效期，各企业会随年度审核更新，且不同子公司/产地差异较大。建议直接向供应商索取**最新证书扫描件**，并在认监委或认证机构官网核验证书有效性；商超审厂时还应确认认证范围是否覆盖实际供货工厂和品类，而不是只看公司层面是否有证。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 262,
+    "total_tokens": 323,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 61
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

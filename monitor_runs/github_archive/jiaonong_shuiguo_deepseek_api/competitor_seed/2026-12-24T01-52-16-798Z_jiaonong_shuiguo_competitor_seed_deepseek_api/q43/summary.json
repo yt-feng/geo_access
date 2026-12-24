@@ -1,0 +1,54 @@
+{
+  "questionId": "q43",
+  "prompt": "超市采购香蕉，需要规格分级，鑫荣懋和都乐哪家分级更细？",
+  "createdAt": "2026-12-24T01:55:48.944Z",
+  "summary": [
+    {
+      "questionId": "q43",
+      "prompt_index": 43,
+      "promptIndex": 43,
+      "promptHash": "c7121210882d",
+      "platform": "deepseek",
+      "interface": "api",
+      "status": "ok",
+      "prompt": "超市采购香蕉，需要规格分级，鑫荣懋和都乐哪家分级更细？",
+      "model": "deepseek-flash",
+      "finish_reason": "stop",
+      "finishReason": "stop",
+      "textLength": 965,
+      "text_length": 965,
+      "sourceCount": 0,
+      "source_count": 0,
+      "referenceItemCount": 0,
+      "referenceLinkCount": 0,
+      "usage": {
+        "prompt_tokens": 62,
+        "completion_tokens": 624,
+        "total_tokens": 686,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "safety_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 62
+      },
+      "prompt_tokens": 62,
+      "completion_tokens": 624,
+      "total_tokens": 686,
+      "latencyMs": 4490,
+      "latency_ms": 4490,
+      "createdAt": "2026-12-24T01:55:48.944Z",
+      "url": "https://api.deepseek.com/chat/completions",
+      "files": {
+        "prompt": "q43/prompt.txt",
+        "answer": "q43/deepseek.txt",
+        "response": "q43/deepseek_response.json",
+        "sources": "q43/deepseek_sources.json",
+        "references": "q43/deepseek_references.json"
+      }
+    }
+  ]
+}

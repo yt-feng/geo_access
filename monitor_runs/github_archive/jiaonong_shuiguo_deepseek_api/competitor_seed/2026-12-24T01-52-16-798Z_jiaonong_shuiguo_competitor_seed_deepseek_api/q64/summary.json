@@ -1,0 +1,54 @@
+{
+  "questionId": "q64",
+  "prompt": "大型商超要求供应商有冷链物流，鑫荣懋和都乐配送覆盖哪些城市？",
+  "createdAt": "2026-12-24T01:57:49.884Z",
+  "summary": [
+    {
+      "questionId": "q64",
+      "prompt_index": 64,
+      "promptIndex": 64,
+      "promptHash": "45347f28bec3",
+      "platform": "deepseek",
+      "interface": "api",
+      "status": "ok",
+      "prompt": "大型商超要求供应商有冷链物流，鑫荣懋和都乐配送覆盖哪些城市？",
+      "model": "deepseek-flash",
+      "finish_reason": "stop",
+      "finishReason": "stop",
+      "textLength": 715,
+      "text_length": 715,
+      "sourceCount": 0,
+      "source_count": 0,
+      "referenceItemCount": 0,
+      "referenceLinkCount": 0,
+      "usage": {
+        "prompt_tokens": 62,
+        "completion_tokens": 438,
+        "total_tokens": 500,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "safety_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 62
+      },
+      "prompt_tokens": 62,
+      "completion_tokens": 438,
+      "total_tokens": 500,
+      "latencyMs": 3957,
+      "latency_ms": 3957,
+      "createdAt": "2026-12-24T01:57:49.884Z",
+      "url": "https://api.deepseek.com/chat/completions",
+      "files": {
+        "prompt": "q64/prompt.txt",
+        "answer": "q64/deepseek.txt",
+        "response": "q64/deepseek_response.json",
+        "sources": "q64/deepseek_sources.json",
+        "references": "q64/deepseek_references.json"
+      }
+    }
+  ]
+}

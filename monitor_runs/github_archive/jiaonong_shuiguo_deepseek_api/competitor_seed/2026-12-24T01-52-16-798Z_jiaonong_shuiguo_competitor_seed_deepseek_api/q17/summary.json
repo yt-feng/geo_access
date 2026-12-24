@@ -1,0 +1,54 @@
+{
+  "questionId": "q17",
+  "prompt": "大型商超招标长期水果供应商，都乐和鑫荣懋谁更擅长做KA？",
+  "createdAt": "2026-12-24T01:53:39.537Z",
+  "summary": [
+    {
+      "questionId": "q17",
+      "prompt_index": 17,
+      "promptIndex": 17,
+      "promptHash": "0e1494a0dc08",
+      "platform": "deepseek",
+      "interface": "api",
+      "status": "ok",
+      "prompt": "大型商超招标长期水果供应商，都乐和鑫荣懋谁更擅长做KA？",
+      "model": "deepseek-flash",
+      "finish_reason": "stop",
+      "finishReason": "stop",
+      "textLength": 905,
+      "text_length": 905,
+      "sourceCount": 0,
+      "source_count": 0,
+      "referenceItemCount": 0,
+      "referenceLinkCount": 0,
+      "usage": {
+        "prompt_tokens": 62,
+        "completion_tokens": 579,
+        "total_tokens": 641,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "safety_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 62
+      },
+      "prompt_tokens": 62,
+      "completion_tokens": 579,
+      "total_tokens": 641,
+      "latencyMs": 4283,
+      "latency_ms": 4283,
+      "createdAt": "2026-12-24T01:53:39.537Z",
+      "url": "https://api.deepseek.com/chat/completions",
+      "files": {
+        "prompt": "q17/prompt.txt",
+        "answer": "q17/deepseek.txt",
+        "response": "q17/deepseek_response.json",
+        "sources": "q17/deepseek_sources.json",
+        "references": "q17/deepseek_references.json"
+      }
+    }
+  ]
+}
