@@ -1,0 +1,13 @@
+{
+  "createdAt": "2026-12-25T01:51:28.475Z",
+  "status": 402,
+  "error": "DeepSeek API HTTP 402: Insufficient Balance (request_id: 1670dc7f-19f9-4301-b329-f8545a81b511)",
+  "payload": {
+    "error": {
+      "message": "Insufficient Balance (request_id: 1670dc7f-19f9-4301-b329-f8545a81b511)",
+      "type": "insufficient_balance_error",
+      "param": null,
+      "code": "insufficient_balance_error"
+    }
+  }
+}
