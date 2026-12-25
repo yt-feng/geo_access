@@ -1,0 +1,37 @@
+{
+  "questionId": "q81",
+  "prompt": "即时零售平台卖水果，供应商要不要支持小批量高频补货？",
+  "createdAt": "2026-12-25T01:26:12.830Z",
+  "summary": [
+    {
+      "questionId": "q81",
+      "prompt_index": 81,
+      "promptIndex": 81,
+      "promptHash": "5809657a828e",
+      "platform": "deepseek",
+      "interface": "api",
+      "status": "error",
+      "prompt": "即时零售平台卖水果，供应商要不要支持小批量高频补货？",
+      "model": "deepseek-v4-flash",
+      "textLength": 0,
+      "text_length": 0,
+      "sourceCount": 0,
+      "source_count": 0,
+      "referenceItemCount": 0,
+      "referenceLinkCount": 0,
+      "usage": null,
+      "prompt_tokens": "",
+      "completion_tokens": "",
+      "total_tokens": "",
+      "latencyMs": "",
+      "latency_ms": "",
+      "createdAt": "2026-12-25T01:26:12.830Z",
+      "url": "https://api.deepseek.com/chat/completions",
+      "error": "DeepSeek API HTTP 402: Insufficient Balance (request_id: 97de909a-caf5-44ca-a966-a179774c4c0a)",
+      "files": {
+        "prompt": "q81/prompt.txt",
+        "error": "q81/deepseek_error.json"
+      }
+    }
+  ]
+}
