@@ -1,0 +1,32 @@
+{
+  "id": "395ad9d8-fb15-4247-a21a-d5066449c124",
+  "object": "chat.completion",
+  "created": 1798249939,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（Goodfarmer）确实有面向礼品和团购渠道的水果礼盒，但具体礼盒款式、规格和价格会随季节、地区和采购渠道变化。\n\n**可以这样确认和操作：**\n\n1. **找官方渠道确认**\n   - 佳农官网/官方公众号/官方小程序通常有“礼品团购”或“企业采购”入口；\n   - 直接联系佳农当地经销商或销售代表，问“企业团购礼盒方案”和“起订量/配送范围/开票”；\n   - 大型商超（如盒马、山姆、永辉等）节假日期间也常见佳农礼盒装，但属于零售礼盒，不一定支持团购定制。\n\n2. **常见礼盒类型（以实际在售为准）**\n   - 进口香蕉、菠萝、蓝莓、车厘子等单品礼盒；\n   - 多品类组合礼盒；\n   - 节日限定礼盒（春节、中秋等）；\n   - 企业定制款（可印LOGO、定制卡片，通常有起订量要求）。\n\n3. **团购前建议问清**\n   - 起订量、是否支持混装；\n   - 是否可定制包装/贴牌；\n   - 配送时效、冷链保障、破损赔付；\n   - 发票类型和开票主体；\n   - 礼盒保质期和最佳食用期。\n\n**结论：** 有，但需要按采购量、地区、节日档期向佳农官方或授权经销商确认具体方案，不建议只凭电商页面判断团购能力。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 53,
+    "completion_tokens": 338,
+    "total_tokens": 391,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 53
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

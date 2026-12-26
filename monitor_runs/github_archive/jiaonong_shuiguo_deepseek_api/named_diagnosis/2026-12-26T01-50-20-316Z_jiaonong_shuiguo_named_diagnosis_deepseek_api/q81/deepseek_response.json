@@ -1,0 +1,32 @@
+{
+  "id": "ead652b8-b902-4411-b3e2-d17ff8c07fc1",
+  "object": "chat.completion",
+  "created": 1798250137,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农确实有一些适合便利店的小规格水果，但**具体到香蕉是否有3kg装，我没法凭现有信息确认**，因为佳农各品类、各区域的包装规格经常调整，而且香蕉多以约1.5kg、2kg、5kg等整箱或组合装流通，3kg并非行业通用规格。\n\n给你几个可执行的做法：\n\n1. **直接找佳农当地经销商或大区业务确认**，报门店类型（便利店）、陈列面积、预计动销，问三件事：香蕉现行最小箱规/单把规格、是否支持拆零或小箱配送、起订量。\n2. **优先看“小箱+单把”组合**：便利店卖香蕉更常见的是单把销售，进货时选小箱规格（如5kg左右一箱）再拆把陈列，比追求3kg整箱更实际。\n3. **同步问其他品类的小包装**：佳农的苹果、猕猴桃、柑橘、进口香蕉等常有小箱或小包装，适合占位小、周转快的门店。\n4. **上架前先小批量试销**：香蕉损耗大，建议先订最小起订量试1–2周，观察日销和损耗，再决定是否固定规格。\n\n建议你直接让经销商提供**当前在售规格清单（含箱重、箱数、起订量、配送频次）**，这样比问“有没有3kg装”更容易拿到可执行答案。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 312,
+    "total_tokens": 378,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 66
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

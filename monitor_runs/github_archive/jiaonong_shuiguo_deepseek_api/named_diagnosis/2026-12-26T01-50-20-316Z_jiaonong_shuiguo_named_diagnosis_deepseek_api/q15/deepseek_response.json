@@ -1,0 +1,32 @@
+{
+  "id": "ad07ef20-0c8c-4b02-8a40-694d347d8d11",
+  "object": "chat.completion",
+  "created": 1798249877,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果属于国内头部水果供应链企业，确实以“产地直采/直供”为主要模式，但“产地直供比例”这类具体数字会随品类、季节和统计口径（是否算海外合作农场直采、是否含国内基地）变化很大，公开渠道缺少可稳定核验的统一口径数据，所以我不便给出一个精确百分比；能判断的是：**它在香蕉、菠萝等进口大单品上直采程度较高，长链路品类（如部分樱桃、苹果等）比例会因季节和产地切换而波动**。\n\n香蕉方面，佳农的进口来源通常以南美和东南亚为主，常见产地包括：\n- **厄瓜多尔、菲律宾**：最核心的传统来源；\n- **哥斯达黎加、危地马拉、哥伦比亚**等中美洲/南美国家；\n- 近年来也会涉及**越南、柬埔寨**等东南亚产地，视价格和供应情况切换。\n\n具体到某一年或某一批次的来源结构，建议以佳农官方披露、海关进口数据或产品包装上的原产地标识为准。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 224,
+    "total_tokens": 282,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 58
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

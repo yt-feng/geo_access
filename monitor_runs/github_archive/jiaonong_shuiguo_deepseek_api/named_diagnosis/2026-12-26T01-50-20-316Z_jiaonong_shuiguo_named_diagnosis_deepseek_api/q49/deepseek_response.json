@@ -1,0 +1,32 @@
+{
+  "id": "cb93576f-97b4-4ebc-a5c1-b180635705bb",
+  "object": "chat.completion",
+  "created": 1798250008,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果的配送中心具体分布在哪些城市，我无法核实并给出准确名单——这属于企业最新物流网络信息，公开资料零散且可能过时，建议直接通过佳农官方客服、官网或经销商渠道确认。\n\n关于县城能否次日达，可以按以下思路判断：\n\n1. **次日达通常取决于“区域仓+本地经销商”两层**。佳农这类水果供应链企业，很多县级市场是通过当地经销商/批发商覆盖的，而非中心仓直发。如果你们县有佳农的授权经销商或合作配送商，当日下单次日到货的可能性较大。\n\n2. **直接问三个问题最快**：\n   - 你们县/市是否有佳农的区域经销商或前置仓？\n   - 从哪个仓发货、走什么物流（冷链干线还是普通快递）？\n   - 最小起订量和时效承诺是多少？\n\n3. **现实预期**：水果类次日达对冷链要求高，多数品牌的次日达覆盖到地级市或经济较强的县，偏远县城往往是“隔日达”或“按批次配送”。如果你们做下沉市场，建议优先谈本地经销商供货，或确认是否支持“次日达+冷链”的组合。\n\n最稳妥的做法：联系佳农官方销售，报出你们县名，让对方给出明确的配送时效和起订条件，再决定是否合作。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 282,
+    "total_tokens": 342,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 60
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

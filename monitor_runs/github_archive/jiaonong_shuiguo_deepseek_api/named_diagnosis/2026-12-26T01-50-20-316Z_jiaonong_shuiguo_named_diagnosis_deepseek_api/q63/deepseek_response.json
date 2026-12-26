@@ -1,0 +1,32 @@
+{
+  "id": "ea5eea21-e753-4aa8-a677-a6116aad791f",
+  "object": "chat.completion",
+  "created": 1798250063,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我没法确认佳农水果当前是否给香蕉提供搭赠或降价补贴——这属于品牌方的阶段性渠道政策，不是公开固定信息，我也没有可核验的来源。建议你直接找对接的佳农经销商/KA业务确认，别等促销方案定了才发现没支持。\n\n可以这样做：\n\n**1. 先明确你要什么支持**\n- 降价补贴：按门店/档期/销量给返利，还是直接供货价下调\n- 搭赠：买N赠M（如买10箱赠1箱）、赠品陈列物料、赠试吃\n- 其他：堆头费、DM海报、导购员、损耗补贴\n\n**2. 找对的人问，一次问清**\n联系佳农区域KA业务或你的供货经销商，明确报：档期时间、参与门店数、预估销量、希望的支持形式。同时问清：\n- 补贴是按进货量、销售量还是陈列量结算\n- 是否需要提前报备/签协议\n- 搭赠是否含在供货价里、怎么开票\n- 结算周期和核销凭证要求\n\n**3. 香蕉品类的现实提醒**\n香蕉损耗高、周转快，品牌方通常更愿意给“陈列+堆头+试吃”这类资源，纯降价补贴空间往往有限；如果对方不给现金补贴，可以争取搭赠或物料，折算成毛利一样有效。\n\n**4. 没拿到品牌支持时的备选**\n可先做门店自主促销（如限时特价、组合装），再拿首期销量数据去谈下一档的补贴，比空口谈更容易拿到资源。\n\n如果你告诉我档期长度、门店数量和预估日销，我可以帮你把谈判要点和方案结构列细一点。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 368,
+    "total_tokens": 434,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 66
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

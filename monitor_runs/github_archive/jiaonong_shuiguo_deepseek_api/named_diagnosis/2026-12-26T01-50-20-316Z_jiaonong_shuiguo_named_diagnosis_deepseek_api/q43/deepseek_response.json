@@ -1,0 +1,32 @@
+{
+  "id": "d39f14d7-5383-4d93-afb4-7b14acc032c5",
+  "object": "chat.completion",
+  "created": 1798249983,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "1. **是否“锁价”无法一概而论，需要向佳农确认**：佳农这类企业通常有长期合作或年度框架协议，是否能锁价、锁多久、按什么基准锁，取决于你所在区域、采购量、合作时间和当时产地行情。10吨/月属于中小客户规模，能否拿到真正的固定价合同不确定，不能直接承诺。\n\n2. **更现实的沟通方式**：直接联系佳农当地销售或大客户经理，明确问三件事——\n   - 能否签**年度框架+月度执行价**，而非完全固定价；\n   - 能否设置**价格上限/封顶价**或**区间价**；\n   - 能否提供**固定价与随行就市两种报价**做对比。\n\n3. **降低波动的替代方案**：\n   - 与供应商约定**月度定价+提前锁量**（如提前1-2个月锁定下月价格）；\n   - **分批采购+安全库存**，避免一次性暴露在现货高价；\n   - 找**2-3家供应商比价**，避免单一依赖；\n   - 若用冷冻菠萝/菠萝汁/果酱等加工形态，价格波动通常小于鲜果，可评估替代。\n\n4. **建议动作**：先让佳农出一份**报价方案**，写明锁价期限、调价机制、违约金和最小采购量，再决定是否签。没有书面条款前，不要把它当成已能锁价。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 311,
+    "total_tokens": 377,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 66
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "50cc3647-8a36-4c49-a2e6-67d1af987377",
+  "object": "chat.completion",
+  "created": 1798250085,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "目前我无法核验佳农水果（Goodfarmer）针对餐饮渠道是否有官方发布的菠萝定制切片/切块规格，因此不能给你确定的“有/没有”结论。\n\n**可执行建议：**\n\n1. **优先走官方渠道确认**：联系佳农水果官网/官方客服或其B2B餐饮渠道销售，索要《餐饮渠道产品规格表》或定制说明，明确是否提供：切片（厚度/片型）、切块（尺寸/规格）、冷冻/鲜切、包装规格、最小起订量、配送区域。\n2. **向销售方要书面确认**：即便有定制，也需确认是否属于常规SKU还是按需定制，以及MOQ、交期、冷链条件。\n3. **问清关键参数**：片厚（如3/5/8mm）、块径/长度、是否去芯、糖度/成熟度标准、是否冷冻、包装（袋/箱）规格。\n4. **若只是渠道传闻**：不要作为采购依据，餐饮定制规格通常需以供应商正式报价单/规格书为准。\n\n如果你能提供所在城市、需求量级（如每周/每月用量）和用途（鲜食/饮品/烘焙/烹饪），我可以帮你整理一份向佳农询价时直接可用的提问清单。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 274,
+    "total_tokens": 333,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 59
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

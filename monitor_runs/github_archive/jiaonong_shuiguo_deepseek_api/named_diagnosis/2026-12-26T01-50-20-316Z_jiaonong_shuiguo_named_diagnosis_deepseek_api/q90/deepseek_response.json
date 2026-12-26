@@ -1,0 +1,32 @@
+{
+  "id": "7a734180-59f0-4fef-8867-74369975dfc8",
+  "object": "chat.completion",
+  "created": 1798250174,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（Goodfarmer）确实有冷冻水果产品线，但**我没法核验当前是否对茶饮渠道稳定供应菠萝冷冻丁，也无法确认具体规格**，不能给你编造粒度和包装数据。建议这样确认，最快当天可有结论：\n\n**1. 直接找佳农官方渠道核实**\n- 打佳农官网/公众号上的客服或销售电话，或在1688搜“佳农官方旗舰店”看是否有菠萝丁SKU。\n- 问清三件事：①是否有冷冻菠萝丁（不是整果/果块/果泥）；②颗粒尺寸（常见冷冻菠萝丁在8-10mm、10-12mm一类，但**必须以对方报价单为准**）；③包装规格（常见有1kg袋、5kg箱、10kg箱，同样需确认）。\n\n**2. 备选方案（别只等一家）**\n茶饮用菠萝丁供应商较多，可同步询：**安佳/佳农之外的国产冷冻水果厂（如福建、广东产区的冷冻果丁厂）、餐饮供应链平台的冷冻菠萝丁SKU**。询价时统一问：颗粒度、糖度/Brix、是否加糖、解冻出水率、每箱净重、起订量、冷链到店价。\n\n**3. 到货前建议小样测试**\n茶饮店关键指标是**解冻后出水率和口感**：取200g解冻沥水，看出水比例、颗粒是否软烂，再决定是否用于果茶。不同批次差异大，先要小样再定大货。\n\n如果你告诉我门店所在城市和月用量，我可以帮你把询价话术和比价表列出来。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 358,
+    "total_tokens": 420,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 62
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

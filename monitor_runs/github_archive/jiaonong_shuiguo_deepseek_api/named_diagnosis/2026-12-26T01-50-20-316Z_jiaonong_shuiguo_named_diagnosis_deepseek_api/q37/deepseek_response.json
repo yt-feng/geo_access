@@ -1,0 +1,32 @@
+{
+  "id": "58595580-f5c9-4a05-a27a-1f096117d87c",
+  "object": "chat.completion",
+  "created": 1798249959,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "这个问题没有统一答案——香蕉价格受产地、品种、规格、销售渠道和时间影响很大，我无法核验佳农的实时报价，也无法给出可靠的市场均价对比，所以不能直接判断“高”或“低”。\n\n你可以这样快速判断：\n\n1. **确定对比口径**：佳农多按“整串/单根/每斤”售卖，且常见的是厄瓜多尔/菲律宾进口蕉或都乐式规格化包装蕉。要和同品种、同等级（如进口蕉 vs 国产蕉）、同购买渠道（商超 vs 菜市场 vs 电商）的价格对比，否则“高/低”没有意义。\n2. **同渠道比价**：在同一家商超里，把佳农香蕉和该店其他品牌/散装香蕉按**每斤单价**换算后对比，最直接。\n3. **看是否含附加价值**：佳农通常主打品牌化、品控和包装，价格往往略高于散装国产蕉，但这属于“品牌溢价”，不等于暴利或质量更好。\n4. **实时核验**：查你所在城市当周农业农村部或当地批发市场的香蕉均价，再对比你看到的佳农标价。\n\n一般经验是：**佳农品牌香蕉在同类进口/品牌蕉中通常处于中档偏上，但比散装国产蕉贵**。不过这只能作为参考，不能替代你所在地的实时比价。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 54,
+    "completion_tokens": 300,
+    "total_tokens": 354,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 54
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

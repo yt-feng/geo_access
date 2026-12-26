@@ -1,0 +1,32 @@
+{
+  "id": "495fdd07-021a-4571-8499-615303e5f540",
+  "object": "chat.completion",
+  "created": 1798249919,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果通常不向普通消费者提供“代客催熟”服务。佳农主要以香蕉等水果的种植、采购、批发和供应链分销为主，香蕉多在产地或配送中心完成催熟后再发往商超、水果店等渠道；面向个人客户的零售端一般销售的是已催熟或按批次控制成熟度的香蕉，而不是把生香蕉交给门店再约定催熟时间。\n\n如果你是想买生香蕉自己催熟，或想确认某批次能否延迟发货、控制成熟度，建议直接联系购买渠道确认：商超/电商客服问“这批香蕉到货成熟度、是否可提供催熟或延迟发货”；批发客户则联系佳农当地经销商或销售代表，说明数量、用途和期望成熟度，通常批发合作才有定制化催熟安排。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 53,
+    "completion_tokens": 168,
+    "total_tokens": 221,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 53
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

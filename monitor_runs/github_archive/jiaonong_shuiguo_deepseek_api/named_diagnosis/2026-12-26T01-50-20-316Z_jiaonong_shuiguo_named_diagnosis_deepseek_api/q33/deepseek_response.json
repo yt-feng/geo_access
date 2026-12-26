@@ -1,0 +1,32 @@
+{
+  "id": "ebd838e7-cb2e-423b-89af-22066e5734cc",
+  "object": "chat.completion",
+  "created": 1798249945,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果的香蕉执行的是**企业标准**，但具体标准编号和指标（如糖度、农残、瑕疵率等）属于企业内部文件，公开渠道通常不披露完整文本；我无法核验其现行版本和具体条款，所以不能给出确定的“是否比国标高”的结论。\n\n可以明确的是：\n\n1. **香蕉的国家标准**主要是 GB/T 9827《香蕉》（分级、质量要求）以及食品安全国家标准 GB 2762、GB 2763 等（污染物、农残限量），后者是**强制性底线**。\n2. **企业标准一般不会低于强制性国标**（否则不能生产和销售），所谓“比国标高”通常指在分级、糖度、外观瑕疵、成熟度、冷链等商品品质指标上设了更严的内控要求。\n3. 佳农作为出口导向的香蕉品牌，其内控往往参考**出口/商超采购标准**，在卖相和一致性上可能严于 GB/T 9827 的基础分级，但这属于企业自述或行业惯例，不能等同于“官方认证高于国标”。\n\n**判断建议**：想看是否有实质差异，最可靠的方式是查该企业标准在“企业标准信息公共服务平台”上的自我声明与备案文本，对比 GB/T 9827 的分级条款和限量指标；仅凭品牌宣传无法下结论。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 55,
+    "completion_tokens": 288,
+    "total_tokens": 343,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 55
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

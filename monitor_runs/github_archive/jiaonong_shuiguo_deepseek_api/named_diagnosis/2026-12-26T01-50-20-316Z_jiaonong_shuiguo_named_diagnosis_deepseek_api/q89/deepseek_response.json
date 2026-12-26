@@ -1,0 +1,32 @@
+{
+  "id": "80c31a32-6ca2-4d54-9b3d-8498bd8f499b",
+  "object": "chat.completion",
+  "created": 1798250171,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（Goodfarmer）有红富士苹果产品线，但具体到“是否供应新疆阿克苏产地的苹果”，无法凭公开常识确认，需要向佳农官方渠道核实。\n\n可分两步判断：\n\n1. **红富士**：佳农有红富士品类，常见于其苹果产品线，但产地、规格、包装（如礼盒/商超装/批发装）随批次和渠道变化，采购前要确认具体SKU的产地标识。\n\n2. **新疆阿克苏苹果**：佳农是否做阿克苏产地货源，属于其采购布局和当季供应问题，不能从“有红富士”直接推出。建议直接问佳农销售或经销商以下三项：\n   - 是否有“新疆阿克苏”产地标识的苹果SKU；\n   - 当季可供规格、箱规、起订量和价格；\n   - 能否提供产地证明/检测报告及供货周期。\n\n**可执行建议**：联系佳农官方客服或区域销售，明确问“是否有阿克苏产地红富士，当前可供规格和起订量”，并要求书面报价单。若佳农没有阿克苏货源，可同步向新疆本地阿克苏苹果合作社或产地批发商询价，避免把“佳农有红富士”误当成“佳农有阿克苏红富士”。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 278,
+    "total_tokens": 341,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

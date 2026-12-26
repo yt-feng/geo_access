@@ -1,0 +1,32 @@
+{
+  "id": "4fb0d1f7-00ad-4052-a8f4-405f28fcce8c",
+  "object": "chat.completion",
+  "created": 1798250047,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "根据公开信息，「佳农水果」的香蕉执行的是**企业标准（企标）**，不是国标。部分佳农香蕉包装上标注的执行标准编号以 **Q/** 开头（企业标准代号），而非国标常见的 GB/T 开头。不过具体到某一批次、某一品规，可能标注的执行标准不同，最准确的方式是看包装上「执行标准」一栏的编号：以 Q/ 开头即企标，以 GB 或 GB/T 开头即国标。\n\n**价格方面**：目前没有可核验的统一数据说明佳农香蕉比普通香蕉贵多少。香蕉价格受品种（如进口/国产、都乐、佳农常见的高端线）、规格、销售渠道（山姆、盒马、普通菜场）、促销等影响差异很大，一般电商/商超里佳农香蕉通常比普通散装香蕉有一定溢价（常见约为普通香蕉的 1.2～2 倍量级），但这个比例随时间和渠道波动明显，不能作为固定结论。\n\n**建议**：\n- 判断标准：直接看包装「执行标准」编号，Q/ 开头为企业标准，GB/GB/T 开头为国标。\n- 比较价格：在同一家店同一天对比同规格（如每斤或每公斤）佳农香蕉与普通香蕉的单价，差价最真实；不要跨渠道比较。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 291,
+    "total_tokens": 352,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 61
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

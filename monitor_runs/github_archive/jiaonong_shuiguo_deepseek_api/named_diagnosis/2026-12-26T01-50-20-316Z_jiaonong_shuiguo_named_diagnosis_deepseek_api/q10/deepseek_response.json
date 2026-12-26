@@ -1,0 +1,32 @@
+{
+  "id": "977d54de-2bbc-433e-a700-12bb33f201c8",
+  "object": "chat.completion",
+  "created": 1798249856,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（佳农食品控股）确实有面向批发商/B端客户的对接体系，但是否给你配“专属客户经理”取决于你的采购体量和合作方式，不能一概而论。\n\n可以这样判断和推进：\n\n1. **大概率有专人对接的情况**\n   - 你是长期稳定采购、有月度量或年度框架的批发商；\n   - 已进入佳农经销/分销体系，或通过区域经销商拿货；\n   - 采购品类多（香蕉、菠萝、进口水果等），需要报价、账期、物流协调。\n\n   这类客户通常由**区域销售/大客户经理**负责，日常对接报价、库存、到货和售后。\n\n2. **可能只是渠道对接的情况**\n   - 采购量小、偶发拿货：一般走当地经销商或批发市场档口，不一定配专属客户经理；\n   - 通过电商平台/批发平台下单：对接的是平台客服或区域业务员，而非“专属客户经理”。\n\n3. **怎么确认并争取**\n   - 直接联系佳农官方客服或官网/公众号的商务合作入口，说明：**所在城市、月采购量、品类、是否长期合作、是否需要账期**；\n   - 要求转接**当地区域销售负责人**，问清楚：是否有专属对接人、响应时效、报价和售后流程；\n   - 如果量够，可以主动提出签订年度采购框架，通常更容易拿到固定对接人。\n\n简单说：**有B端客户经理体系，但“专属”要看量级和合作模式；建议直接找区域销售确认，而不是只问客服。**"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 54,
+    "completion_tokens": 338,
+    "total_tokens": 392,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 54
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

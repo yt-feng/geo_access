@@ -1,0 +1,32 @@
+{
+  "id": "7fe5fb85-e43b-4ed0-bf8a-856e0cf7c361",
+  "object": "chat.completion",
+  "created": 1798249859,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农菠萝属于商业品种里比较均衡的一类，和常见菠萝对比可以这样看：\n\n**口感**\n- **佳农**：主流是金钻/台农系，甜度稳定、酸度低、纤维感中等，果芯相对不硬，成熟度控制较好，属于“买回来不容易翻车”的类型，但香气和层次感不算特别突出。\n- **菲律宾菠萝（如都乐）**：甜度高、酸度很低、口感偏软，适合直接吃，但风味偏平淡。\n- **海南/广东本地菠萝（如巴厘、金钻）**：香气更足，酸甜更明显，但批次差异大，有时纤维较粗、果芯更硬。\n- **台湾凤梨**：香气和脆度通常更好，但价格高、货源受季节和渠道影响大。\n\n**供货稳定性**\n- 佳农优势明显：供应链成熟，全年都有货，标准化程度高（分级、成熟度、包装较统一），商超和电商常年可买。\n- 其他产地菠萝多为季节性供应，本地菠萝旺季品质好但淡季缺货，进口菠萝受海运、关税和产地天气影响，价格波动更大。\n\n**结论**：如果追求“稳定、少踩雷、随时能买到”，佳农是更稳的选择；如果追求香气和风味个性，可以按季节买本地菠萝或台湾凤梨，但要接受批次差异和断货风险。具体到某批次，还是建议看实际到货的成熟度和产地标签。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 54,
+    "completion_tokens": 372,
+    "total_tokens": 426,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 53
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 54
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

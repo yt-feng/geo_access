@@ -1,0 +1,32 @@
+{
+  "id": "fa14c48b-f12d-4c08-b7fd-61cfbfb8e9a3",
+  "object": "chat.completion",
+  "created": 1798249922,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果（佳农集团）的账期没有统一的对外公开标准，通常按**客户类型、采购规模、合作年限、信用评估**逐户审批。常见情况是：\n\n- **现款/预付**：新客户、小批量或首单，一般要求款到发货或预付比例较高。\n- **短账期**：部分稳定客户可能谈到 **15–30 天**，但需授信审批。\n- **月结**：规模化商超、连锁客户常见 **30–60 天**，个别优质客户可能更长，但属个案协商。\n\n**新客户一般可以申请账期，但首单通常难直接给长账期**，更常见的是“先现款合作、跑几单后再申请授信”。申请时通常需要：营业执照、开票信息、近半年流水或财务报表、合作合同/订单、法人及联系人资料，部分渠道还会要求担保或保证金。\n\n建议直接联系佳农对应区域的销售或客服，问清三件事：**该品类/渠道的政策账期、新客户首单付款方式、授信申请所需材料**。以上为行业惯例判断，具体以佳农官方审批为准。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 56,
+    "completion_tokens": 251,
+    "total_tokens": 307,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 56
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
