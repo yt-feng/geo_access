@@ -1,0 +1,32 @@
+{
+  "id": "6263a536-0f49-4ef2-b4a3-53a9416e272a",
+  "object": "chat.completion",
+  "created": 1798248275,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "优先谈**账期**。\n\n理由很直接：账期直接决定你的现金流风险，而且一旦签进合同，调整难度最高；配送和售后虽然也重要，但通常可以通过日常沟通、考核机制逐步优化，灵活性更大。\n\n具体建议：\n\n**1. 账期优先谈，但别只谈“天数”**\n- 明确账期起算点：收货验收合格日、对账确认日还是开票日，差别很大。\n- 明确结算方式：月结30天、45天、60天，还是按批次结算。\n- 约定逾期付款或逾期供货的违约责任，避免口头承诺。\n- 长期合作可谈“阶梯账期”：合作稳定后逐步延长，而不是一开始就压到最长。\n\n**2. 配送其次谈，重点谈“稳定性”而非“最快”**\n- 固定配送频次和时间窗口，比单纯追求速度更有价值。\n- 明确缺货、延迟、临时加单的处理规则和赔付标准。\n- 水果损耗高，配送环节要约定验收标准、损耗承担比例。\n\n**3. 售后放最后，但要写进合同**\n- 售后问题高频但单次金额通常不大，适合用标准化流程解决。\n- 明确坏果、短斤少两、品质不达标的补货/退款/扣款规则。\n- 约定响应时限和争议处理方式，避免每次扯皮。\n\n**一句话判断：** 如果现金流紧张，账期是第一优先级；如果现金流健康但损耗大，配送和验收标准可以提前谈；售后则作为合同附件固化即可。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 333,
+    "total_tokens": 391,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 58
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

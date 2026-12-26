@@ -1,0 +1,32 @@
+{
+  "id": "e126d575-e0fc-4788-b75d-f91daaef7289",
+  "object": "chat.completion",
+  "created": 1798247991,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "水果供应商应至少提供以下证明（均需在有效期内、与供货品类一致）：\n\n1. **主体资质**\n- 营业执照\n- 食品经营许可证/食品生产许可证（如为种植合作社或农户，可提供合作社营业执照、农产品相关备案/证明；具体以当地监管要求为准）\n\n2. **产品合格证明**\n- 每批次农产品的**产地证明**或**承诺达标合格证**\n- 每批次**检验报告**：重点看农残、重金属等，项目覆盖所供水果；散装水果可要求供应商提供快检或第三方检测\n- 进口水果还需提供：**海关报关单、入境货物检验检疫证明**，并可核对中文标签\n\n3. **种植/流通合规材料**\n- 农药使用记录、施肥用药管理记录或供应商质量承诺书\n- 冷链水果需提供**运输温度记录/冷链交接单**\n- 供应商内部食品安全管理制度、追溯方案，能追溯批次、产地、采收时间\n\n4. **人员与储运**\n- 配送人员健康证明或健康管理承诺\n- 运输车辆卫生及温控证明/记录\n\n**门店可执行要求：**\n- 建立供应商档案，资质到期前更新；\n- 每批货索取「合格证+检测报告/快检记录+送货单」，做到批次可追溯；\n- 进货验收检查外观、气味、温度、包装和标签，不合格拒收并记录；\n- 高风险水果（切开即食、鲜榨）提高抽检频次，必要时自检农残或送第三方检测。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 56,
+    "completion_tokens": 330,
+    "total_tokens": 386,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 56
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

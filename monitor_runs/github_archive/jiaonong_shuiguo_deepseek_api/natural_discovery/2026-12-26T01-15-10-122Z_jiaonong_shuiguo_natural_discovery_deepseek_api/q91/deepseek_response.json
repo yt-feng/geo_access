@@ -1,0 +1,32 @@
+{
+  "id": "9531cca9-0f8e-4420-b954-3dd8c4233431",
+  "object": "chat.completion",
+  "created": 1798248189,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "建议先按门店客群和消费场景做小规模测试，再用销量和损耗决定包装结构。\n\n**优先建议：小把装为主，单根为辅，整袋谨慎上架。**\n\n- **小把装（2—3根）最适合便利店**：一次食用、价格不高、适合上班族和家庭临时购买，也能降低“整袋吃不完”的顾虑。\n- **单根适合即时消费场景**：如写字楼、地铁口、学校附近，方便当早餐或加餐；但单根售价低、陈列和收银成本高，容易产生碰撞损耗，建议作为补充规格。\n- **整袋适合家庭客群**：客群偏社区、周边有家庭住户时可以做小整袋（如4—5根），但要注意成熟度一致，避免整袋一次性熟透造成损耗。\n\n**落地建议：**\n1. 先各上一个小陈列位测试2—4周，记录销量、报废率、毛利率，不要只看销售额。\n2. 主力做**3根小把装**，同时保留**单根**满足即买即吃；整袋只在社区型门店试销。\n3. 香蕉损耗敏感，包装越少越好，避免过度塑封；到货后按成熟度分级陈列，熟蕉可搭配单根促销。\n4. 定价上让单根略贵、小把装更有性价比，引导顾客买小把。\n\n如果门店面积很小、客群以即时消费为主，优先“单根+小把”；如果是社区店、家庭客多，再增加小整袋。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 334,
+    "total_tokens": 393,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 59
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "4e888a94-ed93-41b9-b3ab-3e6aff9da80e",
+  "object": "chat.completion",
+  "created": 1798247821,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "可以。水果促销供应商通常能提供以下支持，但需提前确认具体内容：\n\n1. **陈列支持**：提供堆头设计、陈列道具（周转筐、POP牌、价签）、陈列图建议；部分供应商可派人到店协助陈列或做陈列培训。\n2. **海报/物料支持**：提供水果品种宣传海报、爆炸贴、吊旗、地贴、主视觉设计文件；有的可报销部分印刷费用，或由超市统一设计、供应商分摊费用。\n3. **试吃支持**：提供试吃样品、试吃台、一次性餐具、专人试吃员；部分供应商可承担试吃损耗，或派促销员驻店。\n\n**落地建议**：\n- 在采购合同或促销协议中写明：供应商承担哪些物料、是否派人、样品/损耗由谁承担、费用分摊比例、到店时间。\n- 提前确认门店是否有陈列位、试吃区及人员安排，避免供应商物料到位但门店无法执行。\n- 试吃涉及食品安全，要求供应商提供合格证、保质期及试吃操作规范。\n\n如果你告诉我水果品类、促销规模和供应商类型（品牌商/批发商/代理商），我可以帮你列一份更具体的支持清单和谈判要点。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 57,
+    "completion_tokens": 260,
+    "total_tokens": 317,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 57
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

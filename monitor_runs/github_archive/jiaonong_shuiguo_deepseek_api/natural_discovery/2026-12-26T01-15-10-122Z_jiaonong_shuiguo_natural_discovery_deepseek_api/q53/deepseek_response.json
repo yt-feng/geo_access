@@ -1,0 +1,32 @@
+{
+  "id": "7299e15c-01a0-4520-9cf1-6e572646c7a1",
+  "object": "chat.completion",
+  "created": 1798247979,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "优先找三类供应商，按省心程度排序：\n\n**1. 本地果蔬批发送货商（最省心）**\n- 每天按你报的水多量小批配送，能换品种、缺货能提前说\n- 选有固定档口、能开票或收据、有微信群接单的\n- 谈好：每日几点前报单、几点送到、坏果怎么补、临时加单截止时间\n\n**2. 水果门店/社区果批店（小量灵活）**\n- 适合每天5–20斤、品种杂的店\n- 优点是量小也送、可临时换货；缺点是价格随行就市\n- 要求固定联系人对接，别每天换人\n\n**3. 垂直水果供应链/餐饮食材平台（标准化）**\n- 适合已有稳定菜单、需要票据和售后流程\n- 起送量和账期要看清楚，小量可能不划算\n\n**选供应商时重点核这几条：**\n- 能否每天固定时段送、临时加急多久到\n- 坏果/缺货的补货规则（当天补还是次日抵扣）\n- 报价是否含税、含运费，是否每天变价\n- 是否愿意按“少量多品种”配货，不设最低起订\n- 有无备用供应商，避免单一断供\n\n**建议做法：**先找2家本地批发送货商试跑1–2周，一家主供、一家备用；每天固定时间在前一晚或当天早上报单，配一份简单的水果验收标准（重量、成熟度、坏果率）。这样最省心，也不怕断货。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 55,
+    "completion_tokens": 356,
+    "total_tokens": 411,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 55
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
