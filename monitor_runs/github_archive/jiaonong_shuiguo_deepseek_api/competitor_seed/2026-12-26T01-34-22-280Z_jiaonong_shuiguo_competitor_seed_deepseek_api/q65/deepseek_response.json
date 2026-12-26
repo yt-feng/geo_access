@@ -1,0 +1,32 @@
+{
+  "id": "f6ade9bd-39a9-4ba7-918d-3d63a6a815f2",
+  "object": "chat.completion",
+  "created": 1798249148,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "目前无法核验到都乐和洪九果品针对菠萝的公开锁价周期，不能给出具体月数，避免误导。锁价周期属于商务合同条款，通常按品类、产地、季节、采购量和合同版本差异化，公开渠道很少有统一口径。\n\n可执行建议：\n\n1. **直接向供应商确认的要点**\n   - 锁价是否针对“菠萝”单独签，还是按水果大类框架协议执行\n   - 锁价周期：按周/月/季度，起止日如何界定\n   - 锁价基准：产地价、批发市场价还是到岸价，是否含税含运费\n   - 超量/减量条款：实际提货偏离锁价量时如何调价\n   - 违约与调价触发条件：天气、汇率、运费、产地减产等\n\n2. **对接路径**\n   - 都乐：通过其中国区B2B/餐饮渠道销售或官方客服转采购，询问“菠萝锁价协议模板”\n   - 洪九果品：通过其区域销售/采购负责人，明确问“菠萝是否有锁价机制及最长锁价周期”\n\n3. **替代方案**\n   - 若两家锁价周期不满足需求，可同步询价区域性菠萝进口商/一级批发商，通常更愿意做1–3个月短期锁价\n   - 用“框架协议+月度锁价”组合，降低一次性长约风险\n\n如果你能提供采购量、目标港口/城市、菠萝品种（如金钻、巴厘）和期望锁价时长，我可以帮你整理一份给供应商的询价清单。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 345,
+    "total_tokens": 410,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 65
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "6dc24543-c963-4158-8626-86ade4640e5d",
+  "object": "chat.completion",
+  "created": 1798248963,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "没查到能核验的公开资料，无法判断“谁分级更细”。而且两家标准并不统一，不同品类/渠道版本可能不同，直接比较容易误导采购。\n\n建议按可操作方式处理：\n\n1. **先定我方需求分级**：例如按长度、单根重/整串重、果指粗细（周长/直径）、弯曲度、青黄度、瑕疵和串型，写成验收表。\n2. **向两家分别索要“当前供货批次”的书面分级标准或验收单**，要求提供可量化的数值区间，而不是“精品/一级”等模糊叫法。\n3. **同场盲评抽检**：到货各抽3~5箱，逐项记录合格率、级差和混杂率，按同一标准打分。\n4. **结论口径**：如果双方都有“特级/一级/二级”等名称，应比较每级**可量化指标数量+区间宽度+实际抽检稳定度**，而不是比较名称数量。\n\n结论：**仅凭公开信息不能判断鑫荣懋与都乐谁分级更细；以各自最新书面标准和抽检数据为准，比较“可量化指标数、区间宽窄、批次稳定性”即可判定。**"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 263,
+    "total_tokens": 325,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 62
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

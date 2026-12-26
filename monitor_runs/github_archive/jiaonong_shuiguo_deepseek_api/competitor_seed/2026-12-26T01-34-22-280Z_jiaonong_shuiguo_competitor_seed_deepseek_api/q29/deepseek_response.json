@@ -1,0 +1,32 @@
+{
+  "id": "b19440e4-f482-454e-99dd-f6f19dea69eb",
+  "object": "chat.completion",
+  "created": 1798248984,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "都乐更适合直接问现成方案。它商超/便利店渠道成熟，香蕉有按根、按把的小规格包装做法，可以为便利店切小包装、贴码上架，适合冷冻即食或单根售卖的配套方案；建议直接联系都乐当地经销商或KA业务，问“便利店香蕉小包装现成SKU、每包克数/根数、起订量、配送频次、是否可贴门店标签”。\n\n洪九果品强在水果供应链和批发分销，香蕉货源规模大，但便利店小包装的标准化现成方案不如都乐明确，更多要按门店需求定制，需确认是否有小规格预包装、区域配送和售后损耗支持。\n\n可执行判断：\n- 要“现成、快速上架、小规格”：优先找都乐。\n- 要“大批量、成本敏感、可接受定制”：可同时问洪九果品，要求提供便利店渠道案例和最小起订量。\n- 无论找谁，都要求对方给出：单包规格、保质期/催熟状态、损耗赔付、配送频率、条码/标签支持、试销价和起订量。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 247,
+    "total_tokens": 307,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 60
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

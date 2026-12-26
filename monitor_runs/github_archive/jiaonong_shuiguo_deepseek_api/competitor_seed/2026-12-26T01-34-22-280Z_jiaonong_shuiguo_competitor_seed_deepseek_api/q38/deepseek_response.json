@@ -1,0 +1,32 @@
+{
+  "id": "8390e1b9-0fa0-47c2-848d-5990e1cb99ba",
+  "object": "chat.completion",
+  "created": 1798249020,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "从公开可感知的品牌认知度看，**都乐（Dole）在国内消费者中的知名度通常更高**，更适合做面向C端的香蕉品牌背书；**鑫荣懋更偏供应链和B端渠道品牌**，适合强调产地、品控和供货能力。\n\n直接判断：\n\n| 维度 | 都乐 | 鑫荣懋 |\n|---|---|---|\n| C端品牌认知 | 强，香蕉/菠萝等水果有较稳定的品牌心智 | 相对弱，消费者主动认知不如都乐 |\n| B端/渠道能力 | 有全球供应链与品牌体系 | 国内水果供应链、渠道和产地资源强 |\n| 背书场景 | 商品详情页、包装、营销活动都更好用 | 更适合供应商资质、产地直采、品控体系背书 |\n| 风险 | 进口/授权/价格体系需核验 | C端知名度有限，单独做品牌背书转化弱 |\n\n建议：\n1. **如果目标是提升消费者信任和转化**：优先用都乐做香蕉品牌背书，但要确认是否为正品授权、供货渠道和商标使用许可。\n2. **如果目标是强调供应链稳定、产地直采、成本可控**：可把鑫荣懋作为供应商/品控背书，而不是主视觉品牌背书。\n3. **更稳妥的组合**：都乐做C端品牌露出，鑫荣懋做供应链能力补充；但需避免让消费者误解两者关系或香蕉来源。\n\n最终建议：**要“知名度”选都乐；要“供应链背书”选鑫荣懋。** 若只能选一个面向消费者的香蕉品牌背书，选都乐。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 343,
+    "total_tokens": 404,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 61
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
