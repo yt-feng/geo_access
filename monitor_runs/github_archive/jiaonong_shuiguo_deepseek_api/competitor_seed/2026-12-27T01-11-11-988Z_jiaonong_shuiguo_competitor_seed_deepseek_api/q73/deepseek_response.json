@@ -1,0 +1,32 @@
+{
+  "id": "e54624d4-720a-40b0-bd03-56bed6ad5c30",
+  "object": "chat.completion",
+  "created": 1798334195,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "鑫荣懋（Joyvio 旗下/鑫荣懋集团）和都乐（Dole）常被商超索要的食品安全管理体系认证，公开可见的主要有：\n\n**鑫荣懋**\n- ISO 22000 食品安全管理体系\n- HACCP 危害分析与关键控制点\n- 部分基地/工厂有 GLOBALG.A.P.（良好农业规范）\n- 部分出口业务涉及 BRCGS 等客户要求认证（视具体工厂而定）\n\n**都乐（Dole）**\n- ISO 22000 / FSSC 22000（视区域和工厂）\n- HACCP\n- GLOBALG.A.P.\n- BRCGS（部分包装/加工厂）\n- 部分区域有 SQF 或客户特定审核\n\n**判断建议**\n- 大型商超通常接受 **ISO 22000 或 FSSC 22000 + HACCP** 作为基础门槛，生鲜果蔬还会看 **GLOBALG.A.P.**。\n- 但“公司通过哪些认证”不等于“每个供货工厂都通过”。商超审核时要求供应商提供**具体供货主体/工厂的证书编号、有效期、认证范围**，并在认监委或认证机构官网核验。\n- 建议直接向两家供应商索取最新证书清单和对应工厂的证书扫描件，不要只接受公司层面的宣传口径。\n\n我无法在此核验两家企业最新证书状态，以上为常见公开认证类型，具体以证书原件和官方查询结果为准。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 314,
+    "total_tokens": 375,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 61
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

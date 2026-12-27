@@ -1,0 +1,32 @@
+{
+  "id": "c9524edc-a561-4c21-a5d3-cac1d98d7a4a",
+  "object": "chat.completion",
+  "created": 1798333934,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "可以对比，但“靠谱”建议拆成三层看：品牌/货源稳定性、到港品质与损耗、国内商超渠道支持。除了都乐、鑫荣懋，比较值得纳入对比的进口苹果品牌或供应商有：\n\n| 品牌/供应商 | 常见来源 | 特点 | 适合场景 |\n|---|---|---|---|\n| **佳沛** | 主要做奇异果，不是苹果品牌 | 不建议列入苹果对比 | 除非对方有苹果代采业务 |\n| **怡颗莓** | 主要做莓果 | 不是苹果品牌 | 不建议列入 |\n| **佳农** | 进口香蕉、苹果等 | 国内渠道覆盖广，走量大，商超供应能力较强 | 商超、批发、连锁水果店 |\n| **洪九果品** | 进口水果供应链 | 泰国产区强，苹果不是最核心品类 | 综合进口水果采购可顺带对比 |\n| **鲜丰水果/水果供应链企业** | 多品类进口水果 | 更偏渠道商，不是单一苹果品牌 | 区域采购、连锁供货 |\n| **鑫荣懋、都乐之外的进口商** | 智利、新西兰、美国、南非等 | 很多是贸易商贴牌，不是消费者认知品牌 | 需要看具体柜号和产区 |\n\n更实际的判断思路：\n\n1. **按品种找品牌，而不是按“苹果品牌”找**\n   - 新西兰爱妃/爵士：看 **T&G、Mr Apple、Freshmax** 等产区供应商。\n   - 智利苹果：看 **Copefrut、Unifrutti、Dole Chile** 等出口商。\n   - 美国苹果：看 **Stemilt、Chelan Fresh、Rainier** 等。\n   - 南非苹果：看 **Cape Fruit、KROMCO** 等。\n   这些更接近“上游品牌/出口商”，在国内不一定以同一品牌名销售。\n\n2. **国内对比时重点看四件事**\n   - 是否有稳定直采或一级代理；\n   - 到港批次是否可追溯；\n   - 损耗率和冷链记录；\n   - 商超/电商渠道是否已有稳定铺货。\n\n3. **建议最终对比名单**\n   如果做进口苹果品牌/供应商横评，建议纳入：**都乐、鑫荣懋、佳农、T&G相关货源、Mr Apple相关货源、Copefrut相关货源、Stemilt相关货源**。其中后几家要确认国内代理和实际到货品牌，不能只看出口商名字。\n\n结论：除都乐和鑫荣懋外，**佳农**是最值得先纳入的国内进口水果供应商；如果按苹果品种和上游产区对比，**T&G、Mr Apple、Copefrut、Stemilt**等更值得作为货源品牌研究。具体靠不靠谱，最终要看国内代理资质、批次追溯和损耗数据。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 619,
+    "total_tokens": 681,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 62
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

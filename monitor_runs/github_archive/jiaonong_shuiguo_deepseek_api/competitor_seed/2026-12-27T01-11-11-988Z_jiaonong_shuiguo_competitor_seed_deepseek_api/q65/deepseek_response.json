@@ -1,0 +1,32 @@
+{
+  "id": "bbd64ae9-16c7-4861-933e-98bb901b169b",
+  "object": "chat.completion",
+  "created": 1798334158,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "目前我无法核验都乐（Dole）和洪九果品菠萝锁价的具体周期，也不能确认它们是否向采购方提供面向菠萝品类的锁价机制。这类商务条款通常按客户规模、采购量、产区、季节和合同类型差异化约定，公开渠道很少披露统一标准，建议直接向两家企业的销售或大客户渠道书面询证。\n\n给你可执行的核实和谈判建议：\n\n1. **询证时明确要问的条款**\n   - 锁价对象：整果/鲜切/加工果，是否分产地和规格\n   - 锁价周期：按周、按月、按产季，起止时间\n   - 价格基准：是否挂钩产地价、到岸价或批发市场价\n   - 调价触发条件：运费、汇率、品质等级变化是否可调\n   - 锁量要求：最低采购量、违约与保证金条款\n\n2. **不要只听“有锁价”，要落到合同**\n   要求对方提供锁价合同模板或报价单，确认锁价期内是否保证供货、价格是否含税含运、质量不达标如何处理。\n\n3. **备选供应商方向**\n   如果两家锁价条件不理想，可同步接触菠萝主产区的产地贸易商、大型批发商和加工厂，很多产地供应商更愿意做短期锁价；也可考虑“部分锁价+浮动价”组合，降低单边风险。\n\n4. **一句话结论**\n   都乐和洪九果品的菠萝锁价周期没有可核验的公开标准，不能给出确定天数；应以书面报价和合同条款为准，重点谈判锁价周期、锁量、调价触发和违约条款。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 358,
+    "total_tokens": 423,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 65
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

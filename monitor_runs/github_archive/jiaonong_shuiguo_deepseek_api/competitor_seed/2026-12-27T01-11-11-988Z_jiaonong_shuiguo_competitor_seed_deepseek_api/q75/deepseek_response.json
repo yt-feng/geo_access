@@ -1,0 +1,32 @@
+{
+  "id": "8006fb8e-174a-4728-ba0c-9a685c6938e2",
+  "object": "chat.completion",
+  "created": 1798334202,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "这个对比没法给出可靠数字。关键是：**行业里没有统一口径的“到货损耗率”公开数据**，洪九果品和都乐香蕉分属不同主体，统计标准（是否含运输、仓储、上架前分选、烂果剔除）也不一致；洪九果品主要是批发/供应链企业，都乐（Dole）是品牌种植与销售商，没有可核验的同口径对比数据。我不能编造这两个数字。\n\n可执行建议：\n\n1. **向双方当地业务员要“同口径到货损耗承诺”**：明确损耗定义（到货验货时烂/伤/断果比例）、抽检方式（整箱/抽几箱）、赔付标准，写进采购单。\n2. **自己做小批量到货实测**：同一到货日、同一批次、各拿5–10箱，按相同标准验收并记录，跑2—3车就能得到自己的真实损耗率。\n3. **关注影响损耗的关键变量**：产地（国产/进口）、运输方式（冷链车/普通车）、到货季节、包装（箱装/散装）、是否预冷。香蕉损耗对温度和挤压最敏感。\n4. **优先谈赔付条款而不是只比损耗率**：对有破损的到货，按箱/按重量扣款或补货，比压低名义损耗率更实用。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 291,
+    "total_tokens": 352,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 61
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
