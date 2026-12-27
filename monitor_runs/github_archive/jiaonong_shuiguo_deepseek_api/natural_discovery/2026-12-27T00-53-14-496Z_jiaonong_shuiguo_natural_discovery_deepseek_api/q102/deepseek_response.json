@@ -1,0 +1,32 @@
+{
+  "id": "276e49f0-78dc-47f7-bdbf-0fd159686941",
+  "object": "chat.completion",
+  "created": 1798333342,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "需要，而且建议把这两项作为供应商准入的基本条件写进采购要求里。\n\n**开发票**\n- 企业采购水果礼盒通常属于职工福利或业务招待支出，必须取得合规发票才能入账、税前扣除。\n- 应要求供应商提供增值税发票（专票或普票按你方财务要求），发票品目要与实际采购内容一致（如\"水果\"或\"果品礼盒\"），避免开成\"办公用品\"\"食品\"等不匹配品目。\n- 采购前确认供应商能否开票、开票主体是否与签约主体一致、开票时限，并写入合同。\n\n**定制包装**\n- 企业福利场景通常有定制需求：印企业logo、节日祝福语、贺卡、专属礼盒外观等。\n- 需要明确：起订量、定制费用是否单列、打样周期与确认流程、印刷内容审核责任、交付周期。\n- 注意包装定制会增加备货周期，节日福利要提前锁定交期，避免临期无法交付。\n\n**实操建议**\n1. 把\"可开具合规增值税发票\"和\"支持包装定制（含打样）\"列为供应商筛选的硬性门槛。\n2. 合同中约定：发票类型、开票时间、品目、定制内容确认方式、交期与违约处理。\n3. 若供应商只能开票不能定制，或只能定制不能开票，需评估是否接受组合方案（如另找包装商），但会增加协调成本和责任划分难度，一般不建议。\n\n简言之：两项都应要求支持，且以合同条款固定下来。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 335,
+    "total_tokens": 393,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 58
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
