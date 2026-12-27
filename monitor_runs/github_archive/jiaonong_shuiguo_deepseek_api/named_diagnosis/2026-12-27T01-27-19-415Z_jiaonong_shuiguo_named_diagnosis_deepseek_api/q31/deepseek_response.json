@@ -1,0 +1,32 @@
+{
+  "id": "03ff9d86-b685-4b4e-9a5a-74ab2e4a141c",
+  "object": "chat.completion",
+  "created": 1798334966,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果有面向礼品团购的水果礼盒，但具体款式、规格和供货政策需以当地经销商或官方渠道实时信息为准。\n\n可参考的判断和建议：\n- **产品形态**：佳农以香蕉、菠萝、奇异果、车厘子等单品及组合礼盒为主，常见有整箱装和礼盒装，适合企业福利、节日送礼和团购场景。\n- **确认渠道**：直接联系佳农官方客服或当地授权经销商，询问“礼品团购礼盒”的当期目录、起订量、价格、包装定制和配送范围。\n- **重点问清**：是否支持企业LOGO/贺卡定制、最小起订量、发票与配送方式、节假日备货周期、破损或品质问题的售后处理。\n- **注意事项**：水果礼盒受季节和产地影响较大，同一名称的礼盒在不同批次可能内容不同，下单前应确认实物清单和到货时间。\n\n如果你告诉我所在城市和预计采购数量，我可以帮你梳理更具体的询价要点。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 53,
+    "completion_tokens": 219,
+    "total_tokens": 272,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 53
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

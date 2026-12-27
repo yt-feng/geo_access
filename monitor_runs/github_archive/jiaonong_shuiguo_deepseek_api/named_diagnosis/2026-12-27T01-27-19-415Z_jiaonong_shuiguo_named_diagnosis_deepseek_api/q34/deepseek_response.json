@@ -1,0 +1,32 @@
+{
+  "id": "afc3cbf5-e4a9-4577-865b-4383f72a3b4c",
+  "object": "chat.completion",
+  "created": 1798334976,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "关于佳农水果配送中心的具体数量，我无法给出可核验的准确数字——这类信息通常来自企业官网、招商资料或新闻报道，且会随业务调整变化，不建议凭印象作答。\n\n**能覆盖三线城市吗？**\n可以明确的是：佳农（Goodfarmer）以香蕉、菠萝等进口水果供应链为主，渠道主要是商超（如永辉、盒马、大润发等）、批发市场和电商平台，配送体系多为**区域仓/经销商网络分销**，并非像快递那样按城市设点直配。所以：\n- 三线城市通常**能买到佳农产品**，但往往是通过当地商超、水果批发商或经销商供货，而非佳农直接配送到你手上。\n- 如果你是想做**本地经销/进货**，需要联系佳农在对应省区的销售或招商负责人，确认你所在城市是否已有授权经销商、最小起订量和冷链条件要求。\n\n**建议核实路径（可执行）：**\n1. 查佳农官网/官方公众号的“联系我们/招商合作”，直接问省区负责人你所在城市的覆盖方式。\n2. 查其公开年报或招股书（如有）看“仓储配送网络/区域布局”章节，比新闻稿更可靠。\n3. 向当地大型商超水果采购或批发市场档口打听货源，能反推实际覆盖情况。\n\n告诉我你所在的具体城市和用途（自购/开店进货/区域代理），我可以帮你把要问的问题和判断标准列得更具体。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 57,
+    "completion_tokens": 320,
+    "total_tokens": 377,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 57
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

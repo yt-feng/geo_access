@@ -1,0 +1,32 @@
+{
+  "id": "3caa8d68-e2eb-48ea-8b6d-84734b19e893",
+  "object": "chat.completion",
+  "created": 1798334916,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农香蕉通常执行的是**企业标准或食品安全国家标准中对新鲜水果的通用要求（GB/T 29373 相关规定等）**，具体标识需以包装标签为准；无法仅凭品牌名称给出统一数值。\n\n**可执行建议：**\n\n1. **看包装标识**：佳农香蕉外箱/包装上通常会标注\"贮存条件\"和\"保质期/最佳食用期\"，以标签实际标注为最终依据。\n2. **常见储存条件**：\n   - **未成熟/刚买回**：室温 13–18℃ 通风避光存放，不要放冰箱（低温会导致表皮变黑、无法正常后熟）。\n   - **已成熟**：可常温尽快食用；如需延长 1–3 天，可冷藏但表皮会变黑（果肉仍可食）。\n3. **保质期参考**：香蕉属易腐水果，常温下成熟后一般 **2–5 天**内食用最佳；具体天数受采收成熟度、运输和存放温度影响很大，不能一概而论。\n4. **判断是否可食**：果皮出现均匀黑斑且果肉软糯属正常后熟；若果肉发黑、有酒味、渗液或霉变，则不可食用。\n\n**结论**：不要依赖固定\"保质期\"数字，以包装标签标注的贮存条件为准，常温避光、避免冷藏、成熟后尽快食用。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 52,
+    "completion_tokens": 300,
+    "total_tokens": 352,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 52
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "73ad1bbb-e89d-4dbf-8c8f-d3e99bfd87b0",
+  "object": "chat.completion",
+  "created": 1798334937,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果**有参与进博会**。佳农（佳农食品控股集团）是进博会的常客，多届中国国际进口博览会都有参展，主打菲律宾香蕉、厄瓜多尔/泰国榴莲等进口水果，并借进博会做新品发布和采购签约。\n\n**新品方面**：因为“最近”具体指哪一届/哪个季度会直接影响答案，我无法在不核验的情况下确认佳农当前主推的最新产品清单。已知佳农近年新品方向集中在：①东南亚榴莲（如泰国金枕、越南榴莲）；②进口车厘子、蓝莓等浆果；③即食/小包装鲜切水果。具体上市品类和规格建议以佳农官方公众号/官网发布的当期新品为准。\n\n**可执行建议**：进入佳农官网或微信公众号搜索“进博会”“新品发布”，可查到每届进博会的参展新品；若关注采购，可直接联系其招商/渠道部门索取当期产品目录。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 53,
+    "completion_tokens": 205,
+    "total_tokens": 258,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 53
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

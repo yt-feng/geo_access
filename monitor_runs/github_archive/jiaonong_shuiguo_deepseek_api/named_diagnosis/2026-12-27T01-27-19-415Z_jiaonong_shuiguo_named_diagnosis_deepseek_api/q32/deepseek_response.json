@@ -1,0 +1,32 @@
+{
+  "id": "ad171f8b-a5be-404a-82be-07f8cde67e70",
+  "object": "chat.completion",
+  "created": 1798334969,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "这个数据我无法直接核验，不能确定它是不是去年的。原因有两点：\n\n1. **“11.4万吨”这个具体数字我没有可核实的一手来源**，可能是佳农官方披露、行业报告、媒体报道或二手转述，不同来源对应的统计年份可能不同。\n2. **“进口量”口径也需要确认**：是佳农自营进口量、集团整体进口量，还是某品类（如菠萝）全年到港量？统计时间是否按自然年、财年或产季计算，都会影响年份判断。\n\n**建议这样核实：**\n- 找原始出处，看数字旁边是否标注“2023年/2024年”或“财年”；\n- 到佳农官方渠道（官网新闻、年报、招股书/债券募集说明书等）检索“菠萝 进口量 万吨”；\n- 若是媒体报道，追到其引用的原始报告或公司披露；\n- 注意菠萝进口有季节性，按“产季”统计的数字不能直接等同自然年。\n\n如果你把这句话的**原始出处截图或上下文**发给我，我可以帮你判断它更可能指哪一年。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 242,
+    "total_tokens": 301,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 59
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

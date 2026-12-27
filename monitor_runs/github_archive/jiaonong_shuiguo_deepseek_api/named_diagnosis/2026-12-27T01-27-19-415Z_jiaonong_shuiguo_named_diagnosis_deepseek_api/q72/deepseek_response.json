@@ -1,0 +1,32 @@
+{
+  "id": "df3cd0cb-03cc-4180-803c-4719ebb08207",
+  "object": "chat.completion",
+  "created": 1798335132,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（佳农食品控股）主打的是菠萝等水果的**种植、分级包装和鲜果贸易**，对外公开的业务里没有“按客户要求去皮切块”的定制加工服务；能提供的一般是整果、按规格分级的鲜果或标准包装果。所以直接让佳农帮你去皮切块，大概率不行。\n\n建议按这三步确认：\n\n1. **先问你的佳农经销商/业务对接人**：明确问是否有“鲜切/净果（去皮切块）规格”、最小起订量、是否冷链配送、执行什么保质期和包装标准。不同区域经销商能提供的规格可能不一样。\n2. **如果对方只有整果**：找本地有资质的鲜切加工厂或中央厨房代加工，要求有食品生产/经营许可、冷链配送，并约定切块规格、出品率、到货温度和保质期。\n3. **注意保质期和成本**：鲜切菠萝冷藏一般只有几天货架期，茶饮店要按日用量小批量订货，避免损耗；同时把去皮损耗、加工费和冷链费折算进单杯成本，和整果自切做对比。\n\n如果你告诉我门店日用量和所在城市，我可以帮你算一下“整果自切”和“鲜切代工”哪个更划算。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 276,
+    "total_tokens": 343,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 67
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

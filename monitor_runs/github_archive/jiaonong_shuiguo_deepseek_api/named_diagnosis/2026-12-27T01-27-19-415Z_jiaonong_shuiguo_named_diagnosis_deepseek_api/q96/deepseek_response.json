@@ -1,0 +1,32 @@
+{
+  "id": "db9ac1b1-3d5b-4b38-b790-9bb9752fbb2a",
+  "object": "chat.completion",
+  "created": 1798335235,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果（Goodfarmer）目前没有公开可查的开放平台或公开API文档。我无法核验到其官方开发者门户，所以不能给出具体接口地址或文档链接。\n\n建议按以下顺序推进：\n\n**1. 确认对接渠道**\n- 佳农水果主业是香蕉、菠萝等进口水果的供应链和品牌商，其数字化能力通常通过**经销商/供应链系统或第三方服务商**提供，而非面向公众的开放平台。\n- 先问你们的采购/商务对接人：是否有EDI、供应商门户、或指定的系统对接方（如某ERP/OMS服务商）。\n\n**2. 直接向佳农商务索取**\n- 提出明确需求清单：商品主数据（SKU、规格、产地、等级）、库存/可售量、价格与促销、订单创建与状态回传、物流/批次追溯（生鲜溯源）、对账结算。\n- 要求对方提供：接口文档（Swagger/OpenAPI或PDF）、测试环境、鉴权方式（AppKey/Secret、OAuth）、频率限制、数据字段字典。\n\n**3. 如果对方无标准API**\n- 常见替代方案：定时文件交换（FTP/SFTP的CSV/Excel）、供应商门户人工导出、通过其经销商系统对接。\n- 在合同中写明接口SLA：可用性、数据延迟、字段变更通知期。\n\n**4. 内部准备**\n- 生鲜场景重点确认：批次/保质期字段、损耗与退货规则、价格生效时间、库存实时性要求（是否需分钟级）。\n\n一句话结论：佳农没有公开开放平台，API需通过商务渠道定向获取；先向对接人确认其系统对接方式，再按其提供的能力设计集成方案。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 367,
+    "total_tokens": 429,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 62
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

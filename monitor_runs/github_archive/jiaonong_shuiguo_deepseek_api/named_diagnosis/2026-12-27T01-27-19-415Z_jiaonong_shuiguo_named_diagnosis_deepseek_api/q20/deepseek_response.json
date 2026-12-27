@@ -1,0 +1,32 @@
+{
+  "id": "45357c02-acce-4b54-974f-01b7d74f653c",
+  "object": "chat.completion",
+  "created": 1798334922,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我无法确认佳农水果目前是否提供这类定制化加工服务。公开信息中较常见的是佳农的鲜果供应、品牌化包装和 B 端供货能力，但“按客户要求切块、分装、贴牌包装”是否作为标准服务对外提供，取决于其具体业务线、工厂资质、起订量、配送区域和食品安全备案，不能仅凭品牌规模推断。\n\n建议你按以下方式可直接判断：\n\n1. **问清服务类型**\n   - 是只做整果分级包装，还是提供鲜切菠萝（去皮、切块、切丁、切片）\n   - 是否支持定制规格、净含量、包装形式、标签/品牌\n   - 是否具备鲜切水果生产许可和冷链条件\n\n2. **确认起订量和交付**\n   - 最小起订量（吨/箱/份）\n   - 是否需要长期合同或年度采购量\n   - 是否支持全国配送，冷链半径和到货时效\n\n3. **核验资质**\n   - 要求提供食品生产许可证、鲜切加工资质、检验报告、冷链证明\n   - 确认加工厂位置和是否可验厂\n\n4. **直接联系官方渠道**\n   - 通过佳农官网、官方客服或当地销售确认，不要只依赖经销商口头承诺\n   - 首次合作建议先小批量试单，验证切块规格、损耗率、保鲜期和包装稳定性\n\n如果你能告知**采购量、城市、用途（商超/餐饮/电商）和是否需要贴牌**，我可以帮你整理一份更具体的询价清单。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 340,
+    "total_tokens": 400,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 60
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

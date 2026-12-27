@@ -1,0 +1,32 @@
+{
+  "id": "18a7596c-03ef-490a-9951-12b5e931b823",
+  "object": "chat.completion",
+  "created": 1798335209,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农有菠萝深加工产品线，通常能提供**冷冻菠萝丁**，但具体供应要看渠道和区域。给你可落地的核实与选型建议：\n\n1. **先确认产品形态**\n   - 明确要的是“冷冻菠萝丁”还是“速冻菠萝丁/糖渍菠萝丁”，两者用途和成本差别大。\n   - 茶饮店常用的是速冻果肉丁，解冻后出汁少、颗粒完整度好。\n\n2. **常见规格参考**\n   - 菠萝丁常见切割规格：**5×5mm、8×8mm、10×10mm**左右，部分厂家有6mm、12mm等定制规格。\n   - 包装常见：**1kg/袋、2kg/袋、5kg/袋、10kg/箱**等，餐饮渠道多为1kg或2kg小包装。\n   - 以上是行业常见范围，佳农具体在售规格需以其当前报价单为准。\n\n3. **建议这样核实**\n   - 联系佳农官方客服或当地经销商，直接问：是否有“速冻菠萝丁”、可提供的切割尺寸、包装规格、起订量、是否含糖、固形物含量、保质期和冷链要求。\n   - 索取**产品规格书和检测报告**，重点看糖度、水分、微生物指标。\n   - 先拿样品做饮品测试：解冻后颗粒完整度、出汁率、酸甜稳定性、是否发绵。\n\n4. **采购判断**\n   - 如果佳农当地渠道没有合适冷冻丁，可同步对比菠萝罐头丁或其它B端冷冻果丁供应商；茶饮店按门店用量选择小包装更利于控损。\n\n**结论：佳农大概率能供冷冻菠萝丁，常见丁型在5–10mm、1–2kg袋装为主，但必须以经销商当前规格表为准，先索样测试再定。**"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 408,
+    "total_tokens": 470,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 62
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

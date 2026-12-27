@@ -1,0 +1,32 @@
+{
+  "id": "e7318a46-c5ee-474b-88d5-81c250337a72",
+  "object": "chat.completion",
+  "created": 1798335239,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "这个排名我无法核验到确凿的发布机构和证书信息。需要注意几点：\n\n- **“全国第一”这类排名的来源需要谨慎对待**。香蕉进口量排名通常可能来自海关统计数据、行业协会（如中国食品土畜进出口商会）或第三方咨询机构，但具体是哪家发布、基于什么统计口径（进口量还是进口额、是否含香蕉产品全品类），需要有原始文件佐证。\n- **企业宣传中的“第一”不等于权威认证**。很多企业引用的是某年度某机构的阶段性排名或自我统计口径，未必有正式证书。\n- **是否存在“证书”取决于发布方**。行业协会或统计机构一般出具的是排名名单、证明函或数据报告，而非标准化“证书”；若对方声称有证书，建议直接索取原件核验发布主体、统计周期和数据来源。\n\n**建议做法**：向佳农方索要该排名的发布机构名称、报告/证明文件原件或编号，并到对应机构官网或公开渠道核对；同时可对照海关总署的香蕉进口企业统计数据自行验证。在未看到可核验的原始文件前，不宜把“全国第一”当作确定事实引用。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 245,
+    "total_tokens": 307,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 62
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

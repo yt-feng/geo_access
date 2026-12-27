@@ -1,0 +1,32 @@
+{
+  "id": "8c6007c9-e2e4-4290-a4d0-0262632cd25d",
+  "object": "chat.completion",
+  "created": 1798335037,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "目前我无法核验佳农水果针对年采购量1000吨以上客户的具体优惠政策——这类阶梯返利、账期、专属价或区域保护通常属于商务谈判条款，未公开披露，我不能替佳农作出承诺或虚构政策内容。\n\n可以给你几个可执行的做法：\n\n1. **直接向佳农官方渠道确认**：通过佳农官网/官方客服/大客户销售部门，明确询问“年采购1000吨以上的年度框架协议政策”，并要求书面报价单或政策说明。\n2. **谈判时可重点争取的条款方向**（供你提需求，不代表佳农一定提供）：\n   - 年度阶梯返利或量价挂钩\n   - 账期与结算方式（如月结、票据）\n   - 专属供货价/锁价周期\n   - 优先供货与旺季保供\n   - 区域或渠道保护\n   - 物流、损耗、退换货责任划分\n   - 试单期与年度框架协议期限\n3. **准备谈判材料**：近1–2年采购量、品类结构、月度提货节奏、回款记录、下游渠道证明，用量化数据换取更好条件。\n4. **要求把优惠写进合同**：返利触发条件、计算口径、结算时间、未达量处理、价格调整机制都要书面化。\n\n如果你告诉我你计划采购的品类（如香蕉、菠萝、火龙果等）和月度提货节奏，我可以帮你整理一份给佳农大客户经理的询价/谈判要点清单。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 327,
+    "total_tokens": 388,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 61
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "f679d6e0-2afc-451f-8734-312d2b64180d",
+  "object": "chat.completion",
+  "created": 1798335033,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果的苹果产地和认证情况，公开信息如下，我无法核验实时证书，供你按溯源流程进一步确认：\n\n**产地**\n- 佳农（Goodfarmer，上海佳农）销售的苹果主要来自国内主产区：**山东（烟台/栖霞一带）、陕西、山西、甘肃等地**，具体到某一批次/规格的果园基地需以该批货的包装标识和供应商供货单为准。\n- 佳农也在推进自有/合作基地管理，但不同SKU（如富士、嘎啦、花牛等）产地不同，不能一概而论。\n\n**GAP认证**\n- 佳农整体业务有食品安全管理体系认证，但**苹果品类/具体基地是否持有GAP（全球良好农业规范）证书，需向供应商索证核实**。行业内GAP有多种版本（China GAP、GlobalG.A.P.、PrimusGFS等），且证书对应的是具体基地/加工厂和有效期，不能用企业级认证替代。\n- 我无法核实其当前有效证书编号，不建议直接对外称\"有GAP\"。\n\n**给你的溯源核验清单（可直接发给佳农或经销商）**\n1. 该批次苹果的**产地证明/供货单**：基地名称、地址、采收期。\n2. **GAP证书扫描件**：证书主体、覆盖品类、基地范围、有效期、认证机构；可在认证机构官网或中国食品农产品认证信息系统查询真伪。\n3. **第三方检测报告**：农残、重金属（按你平台标准）。\n4. **包装追溯码/批次号**与证书、检测报告的对应关系。\n5. 若为进口苹果（如佳农也做进口水果），需**海关报关单、入境货物检验检疫证明**及原产地证。\n\n结论：产地大概率为国内主产区但**批次级信息必须索证**；GAP**不能凭品牌默认有**，要拿到对应基地的有效证书并验真后才能标注。建议把上述清单作为供应商准入资料要求书面提供。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 428,
+    "total_tokens": 491,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

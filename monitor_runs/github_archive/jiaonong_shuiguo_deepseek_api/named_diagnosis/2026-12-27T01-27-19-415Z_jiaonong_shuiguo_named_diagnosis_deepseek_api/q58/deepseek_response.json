@@ -1,0 +1,32 @@
+{
+  "id": "2cf94e7f-0217-4b3a-b352-8a566c2d3987",
+  "object": "chat.completion",
+  "created": 1798335076,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农能到什么程度，我没法替你确认——公开信息里佳农以菠萝整果和鲜切/冷冻果肉类产品为主，是否承接按你规格定制的菠萝丁加工（切丁尺寸、糖度、杀菌方式、包装规格），需要直接问他们的渠道销售或加工业务线。建议你这样判断和推进：\n\n**先问清三件事：**\n1. 你要的是冷冻菠萝丁、糖水菠萝丁还是常温果干丁？加工形态不同，对应的是他们不同的产品线/代工能力，不能一概而论。\n2. 最小起订量（MOQ）和是否接受定制切丁规格、包装。\n3. 是否走经销商而非厂家直供——很多连锁茶饮的佳农货源实际是区域经销商在做分装和切配，厂家只出整果或标准品。\n\n**可行的替代路径：**\n- 若佳农不接定制，可找其经销商问是否有现成规格的菠萝丁；\n- 同时询价本地水果加工厂/中央厨房做代切，用佳农整果作原料，往往更灵活、起订量更低；\n- 茶饮行业常用的冷冻菠萝丁也有专门的上游供应商（速冻果蔬厂），可直接对接。\n\n**结论：** 不要假设“能提供加工”，先以“是否有现成菠萝丁规格 + 能否定制切丁和包装”两个问题去问佳农官方渠道，拿到明确答复再定；同时并行找本地代切方案做备选，这是最稳的做法。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 323,
+    "total_tokens": 387,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 64
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

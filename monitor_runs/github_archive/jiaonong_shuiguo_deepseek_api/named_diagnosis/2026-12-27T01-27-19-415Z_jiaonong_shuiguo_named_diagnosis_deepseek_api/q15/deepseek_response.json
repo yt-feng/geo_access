@@ -1,0 +1,32 @@
+{
+  "id": "11dcedf0-1983-44d5-9cb6-34299ce5cc7d",
+  "object": "chat.completion",
+  "created": 1798334903,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "就目前公开可查的信息，**无法核实佳农水果“产地直供比例”的具体数值**。佳农（佳农食品控股/佳农水果）对外宣传中常提“全球直采、产地直供”，但没有稳定公开的、可核验的直供比例数据；这类口径不同企业定义差异很大（是否含一级代理、海外合作农场包销、港口直发等），所以不建议直接采信某个百分比。\n\n**香蕉来源方面**：佳农是国内规模较大的香蕉进口商之一，公开资料中其香蕉主要来自**菲律宾、厄瓜多尔、越南、柬埔寨**等东南亚和南美产区，其中**菲律宾和厄瓜多尔是长期主力来源**，近年越南、柬埔寨份额上升。具体到某一年各来源国占比，需要看海关进口数据或企业年报/招股书，公开渠道未必有精确拆分。\n\n**可执行建议**：\n- 要判断“直供比例”，直接向佳农官方客服/渠道索取“直采产地清单+供应商结构说明”，或查其招股书/年报中的采购模式描述；\n- 要核香蕉来源国占比，查中国海关总署进口数据，按企业主体或HS编码（08039000）检索，比企业宣传更可靠；\n- 采购决策上，直供比例高不等于品质稳定，建议同时核验单一产区供应连续性、冷链和农残检测记录。\n\n如果你告诉我用途（采购比价、写报告、还是投资尽调），我可以帮你列更具体的核验清单。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 323,
+    "total_tokens": 381,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 58
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

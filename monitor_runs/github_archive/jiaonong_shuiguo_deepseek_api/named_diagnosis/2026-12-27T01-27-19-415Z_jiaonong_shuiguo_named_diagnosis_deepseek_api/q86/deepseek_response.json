@@ -1,0 +1,32 @@
+{
+  "id": "18192704-795b-4d8b-b0a1-29e85d518971",
+  "object": "chat.completion",
+  "created": 1798335193,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "目前我无法核验“佳农水果菠萝进口量11.4万吨”这一数据的年份和官方出处，因此不能确认它是否为2025年数据，也不能给出可靠来源。\n\n可参考的核验路径：\n\n1. **查佳农官方渠道**：佳农集团官网、官方公众号、年报/ESG报告或新闻稿，看是否披露“菠萝进口量11.4万吨”及对应年份。\n2. **查海关统计**：中国海关总署“海关统计数据在线查询平台”可按商品编码（鲜或干菠萝，通常为0804类）和进口来源国查询全国进口量；但海关公开数据通常不会直接按企业拆分。\n3. **查行业协会/展会资料**：中国食品土畜进出口商会、水果行业协会或佳农参展/发布会材料，可能有企业级进口量口径。\n4. **注意口径差异**：企业宣传中的“进口量”可能是采购量、到港量、销售量或某产季累计量，不等同于海关“进口报关量”。\n\n因此，**在没有看到佳农官方或权威行业来源原文前，不建议把“11.4万吨”直接当作2025年官方数据引用**。如果你能提供该数据出现的文章截图或链接，我可以帮你判断其表述和可能口径。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 270,
+    "total_tokens": 335,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 65
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

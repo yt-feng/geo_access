@@ -1,0 +1,32 @@
+{
+  "id": "79487069-41d9-4360-8eee-d75a5f58ba0f",
+  "object": "chat.completion",
+  "created": 1798335135,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（Goodfarmer）水果以香蕉、菠萝等进口水果为主，苹果品类的公开产品线并不固定，我无法核实其当前苹果SKU清单及对应产地。建议直接向佳农官方渠道（官网/官方客服/当地经销商）确认，避免按过时信息下单。\n\n可执行的核验方式：\n1. 找佳农授权经销商要**当期产品目录和标签样品**，确认是否有“进口嘎啦”“进口红富士”及其原产国。\n2. 看包装标签上的**原产国、果园/包装厂注册号、进口商**，这是判断产地的直接依据。\n3. 关键点：嘎啦和红富士的产地需按**具体批次**确认，不能只凭品类名推断。\n\n补充参考（非佳农信息）：\n- 进口嘎啦常见来源：**新西兰、美国、智利、南非**等。\n- 进口红富士在市场上较少见，常见红富士多为**中国产**；若确为进口，需重点核对原产国标签。\n\n因此，是否采购到“进口嘎啦/红富士”，以佳农当期报价单和实物标签为准；建议先索取样品和检疫/进口证明材料再定。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 259,
+    "total_tokens": 322,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
