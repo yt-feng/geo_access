@@ -1,0 +1,32 @@
+{
+  "id": "f8a10974-b0d8-4e3b-93e1-946f81f98d0b",
+  "object": "chat.completion",
+  "created": 1798421755,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "都乐和洪九果品都没有面向便利店公开可查的“香蕉小包装现成标准方案”，目前更适合按“是否为香蕉专业供应商＋能否定制小包装”来筛选。\n\n**都乐**\n- 更可能提供现成的小规格包装香蕉，常见于商超、便利店渠道，产品线较成熟。\n- 但都乐面向便利店是否有固定SKU、最小起订量、到店频次，需要直接问区域经销商确认。\n- 适合追求品牌背书、包装标准化、铺货稳定的便利店。\n\n**洪九果品**\n- 香蕉是其核心品类之一，供应链和产地资源较强，但公开信息更多是批发、渠道分销，便利店小包装“现成方案”不明确。\n- 更可能走定制包装或区域经销商合作，起订量和配送条件需单独谈。\n- 适合门店数量较多、愿意做定制包装或集中采购的连锁便利店。\n\n**判断建议**\n1. 单店或少店：优先问都乐区域经销商，看是否有现成小包装SKU。\n2. 连锁一定规模：同时向都乐和洪九果品询价，重点比小包装规格、起订量、损耗承担、配送频次、保质期和退换货。\n3. 询价时直接问五个问题：是否有便利店小包装现货、每包规格和克重、最小起订量、配送半径和频次、临期或损耗谁承担。\n\n结论：**都乐更可能有现成小包装方案，洪九果品更偏定制或批量供应；最终要以区域经销商报价为准。**"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 338,
+    "total_tokens": 398,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 60
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

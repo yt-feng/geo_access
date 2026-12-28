@@ -1,0 +1,32 @@
+{
+  "id": "474aeef6-d137-4fb8-9515-2b91f42269f2",
+  "object": "chat.completion",
+  "created": 1798421665,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "除了都乐、佳沛，进口品牌水果礼盒还可重点看以下品牌。按品类和团购适配度给你一个可执行清单：\n\n**一、进口水果品牌（按品类）**\n1. **新奇士 Sunkist**（美国）：橙、柠檬、柑橘礼盒，品牌认知度高，适合商务/节日团购。\n2. **爱妃 T&G Envy / Jazz**（新西兰）：苹果礼盒，高端定位，礼盒规格多，适合中高端福利。\n3. **Rockit 乐淇**（新西兰）：小苹果筒装，便携、包装辨识度高，适合轻量礼品。\n4. **智利车厘子品牌**：如 **Copefrut、San Francisco Lo Garces、Garces Fruit、Prize** 等，车厘子礼盒是团购爆款；注意按产区、规格（J/2J/3J）、包装箱规格核对。\n5. **美国/智利蓝莓品牌**：如 **Driscoll's 怡颗莓**（莓类礼盒，品牌强、适合女性员工福利）。\n6. **菲律宾香蕉/菠萝**：**都乐之外**可看 **Sumifru** 等，但礼盒感较弱，更适合组合装。\n7. **南非/埃及柑橘**：如 **ClemenGold**（南非柑橘品牌），适合冬季礼盒组合。\n8. **厄瓜多尔/菲律宾香蕉、泰国椰青**：多为产地品牌，礼盒品牌溢价有限，建议作为组合搭配而非主打。\n\n**二、更推荐的做法**\n- 团购礼盒不建议只押“进口品牌”，更稳的是：**1个强品牌主果 + 2-3个高颜值搭配果**，如“佳沛奇异果+怡颗莓+Driscoll's蓝莓/车厘子”。\n- 优先确认：**是否有正规进口报关/检疫证明、礼盒是否支持定制腰封/贺卡、起订量、破损赔付、冷链时效**。\n- 高端商务选 **爱妃苹果、佳沛、车厘子**；员工福利选 **新奇士橙、怡颗莓、Rockit** 性价比更高。\n\n**三、注意**\n- 上述品牌在中国市场的礼盒供应和授权渠道会随季节变化，采购前需让供应商提供**品牌授权/进口单据和当季现货规格**，不要只看品牌名。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 509,
+    "total_tokens": 572,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
