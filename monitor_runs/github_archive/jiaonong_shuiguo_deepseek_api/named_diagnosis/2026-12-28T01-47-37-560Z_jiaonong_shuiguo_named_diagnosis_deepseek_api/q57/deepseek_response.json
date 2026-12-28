@@ -1,0 +1,32 @@
+{
+  "id": "4252dbb5-ab96-4694-a378-22ca3f4d9b92",
+  "object": "chat.completion",
+  "created": 1798422709,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农没有公开披露香蕉到货损耗率的统一数值，也不能直接说“行业平均5%”是确定口径——生鲜损耗率的统计范围（是否含运输、仓储、门店上架前）差异很大。\n\n可以这样判断：\n\n1. **佳农公开信息**：佳农集团公开宣传中有品控和冷链能力，但未见“香蕉到货损耗率控制在X%”的官方数字。经销商或客户案例里可能提到低于行业水平，但不宜当作统一承诺。\n\n2. **赔付条款**：佳农对商超、批发等B端客户通常按合同约定处理到货品质异议，是否赔付取决于：\n   - 合同中的验收标准（成熟度、磕碰、腐烂比例等）；\n   - 到货后提异议的时限和举证方式；\n   - 是否属于运输、仓储或客户自身原因。\n   \n   公开渠道没有统一的“赔付条款”，需要看具体购销合同或与佳农销售确认。\n\n3. **可执行建议**：\n   - 向佳农索取**书面到货验收标准**和**损耗赔付条款**；\n   - 明确损耗率统计口径：是到货24小时内、上架前，还是整批结算；\n   - 在合同中约定抽检比例、照片/视频举证、赔付计算方式（按重量折价还是补货）；\n   - 若对方口头承诺“控制在X%以下”，要求写入合同或订单附件。\n\n结论：佳农能控制到多少，公开信息无法给出可靠数字；赔付也不是行业统一条款，必须以具体合同为准。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 331,
+    "total_tokens": 394,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

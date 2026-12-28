@@ -1,0 +1,32 @@
+{
+  "id": "395af8f7-be0e-45c5-bb0d-9c6a8c54d5e5",
+  "object": "chat.completion",
+  "created": 1798422676,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农在全国的配送中心具体设在哪些城市，没有公开、可核验的完整名单，我无法给出准确城市清单，建议你通过佳农官网、官方客服或对接的经销商确认。\n\n关于县城能否次日达，判断逻辑是：\n\n1. **看配送中心覆盖半径**。佳农这类水果供应链企业通常产地仓加区域分拨仓并行，次日达一般取决于你的县城是否在某个区域仓的“次日达圈”内（常见为300—500公里陆运半径），以及当地是否有冷链落地配能力。\n2. **看渠道模式**。如果你是通过批发市场经销商或本地连锁商超进货，能否次日达取决于该经销商的库存和配送能力，不一定等于佳农官方时效。\n3. **看品类**。香蕉、进口水果等标准化品类更容易做到次日达；时令鲜果、高损耗品类对冷链要求高，县城时效通常要放宽到2—3天。\n\n实操建议：\n- 直接问对接的佳农区域销售要**仓配覆盖图或时效承诺表**，要求写明“起订量、截单时间、到县时效、冷链温控方式”。\n- 首次合作先做**小批量测试单**，实测从下单到到货的天数，比口头承诺可靠。\n- 如果佳农官方仓覆盖不到，可考虑其省级经销商，或本地水果批发商代采，时效往往更稳。\n\n如果你告诉我你所在的具体省份和县城，我可以帮你分析更可能的仓配路径和时效预期。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 320,
+    "total_tokens": 380,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 60
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

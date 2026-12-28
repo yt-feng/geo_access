@@ -1,0 +1,32 @@
+{
+  "id": "86eed628-a656-4cdd-be9c-33d072df95a7",
+  "object": "chat.completion",
+  "created": 1798422607,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果的配送中心数量没有公开、可信的权威口径，我无法给你准确数字；网上流传的“多少个仓/配送中心”差异很大，容易把产地仓、区域仓、冷链合作仓混在一起算。\n\n**能不能覆盖三线城市，关键不是“中心有几个”，而是你所在城市是否有其经销/配送网络。**建议这样判断：\n\n1. **直接问佳农官方渠道**：让销售或客服按你的城市查“是否直配、由哪个区域仓/经销商供货、起订量、配送频次”。\n2. **要求提供可验证信息**：比如负责你所在区域的经销商名称、仓库地址或配送范围说明；只有口头“能覆盖”不算数。\n3. **看你的业务形态**：\n   - 如果是**商超/批发/餐饮连锁**，三线城市通常可通过区域经销商覆盖，但可能是“经销商配送”而非佳农直配。\n   - 如果是**小批量零售或单店**，更可能走当地批发市场或二级经销商，时效和冷链要单独确认。\n4. **确认成本与时效**：三线城市常见问题是配送频次低、起送量高、冷链附加费高；要拿到报价单和到货时效再判断。\n\n结论：**数量别作为决策依据；直接按你所在城市向佳农核实“区域仓+经销商+起订量+冷链时效”更可靠。**如果你告诉我具体城市和采购量级，我可以帮你列一份向对方核实的清单。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 57,
+    "completion_tokens": 317,
+    "total_tokens": 374,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 57
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

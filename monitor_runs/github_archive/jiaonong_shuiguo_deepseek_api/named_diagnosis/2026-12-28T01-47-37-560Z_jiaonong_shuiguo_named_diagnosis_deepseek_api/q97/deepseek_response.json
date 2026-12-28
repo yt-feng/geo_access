@@ -1,0 +1,32 @@
+{
+  "id": "d150b6e6-9f37-4611-842d-390e1d31cf37",
+  "object": "chat.completion",
+  "created": 1798422904,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "这个说法需要谨慎核验，目前**没有可靠公开信息能确认“佳农水果香蕉进口量全国第一”由哪个权威机构发布，也无法确认存在对应证书**。\n\n可判断的点：\n- 企业宣传中常见“进口量全国第一”“销量第一”等表述，可能来自海关统计数据、行业协会证明、第三方市场研究，也可能是企业自行统计或广告用语，口径差异很大。\n- 若真有机构发布，通常应能查到：发布机构名称、统计年度、统计口径（按重量/金额/报关单/品牌归属）、数据来源和证书编号。\n- “有证书吗”不能仅凭宣传判断。即便有证书，也要看发证机构是否具备统计或行业认证资质，以及证书是否限定年度、品类和范围。\n\n建议你直接向佳农或发布方索要以下材料核验：\n1. 发布机构全称及资质说明；\n2. 排名对应的年度和统计口径；\n3. 数据来源（如海关统计、行业协会数据）；\n4. 证书原件或编号，并核实发证机构官网/公开渠道。\n\n在没有看到上述材料前，不宜把“全国第一”当作已证实事实。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 247,
+    "total_tokens": 309,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 62
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

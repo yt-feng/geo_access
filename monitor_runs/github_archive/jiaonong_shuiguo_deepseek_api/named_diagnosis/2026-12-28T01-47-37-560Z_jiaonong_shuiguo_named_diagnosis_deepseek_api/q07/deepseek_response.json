@@ -1,0 +1,32 @@
+{
+  "id": "bfddc90c-a27d-4e96-a55c-e078d9d2a671",
+  "object": "chat.completion",
+  "created": 1798422487,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果的配送范围以其官方小程序/App或你下单的平台（如美团、京东到家、盒马等）显示的可配送地址为准，我无法核验其最新的城市清单，所以不能给你一个准确的城市名单。\n\n**判断你们县城能不能送，可以这样做：**\n\n1. **打开佳农官方小程序/App**，定位到你所在县城，输入详细收货地址，看是否提示“可配送”或能否进入结算页。能进入结算并显示运费，就说明能送。\n2. **如果是通过第三方平台购买**（美团、京东到家、饿了么、盒马等），在平台搜索“佳农”，看门店/前置仓是否覆盖你的地址；这类通常是本地仓配，覆盖范围比品牌官方直发更受限。\n3. **看商品页的配送说明**：佳农部分水果走产地直发/快递，可能覆盖全国大部分地区；部分走本地仓配，只覆盖特定城市。两种模式要分开看。\n4. **直接问客服**：在官方小程序或电商旗舰店问“XX省XX县XX镇能否配送”，让对方给明确答复，比查城市列表更可靠。\n\n**经验判断**：县城城区一般有机会送到（尤其是快递直发类），偏远乡镇、村组大概率不送或需自提。如果你把所在省份和县城名称告诉我，我可以帮你分析更可能的配送方式和替代购买渠道（比如京东自营生鲜、本地水果店），但最终仍以平台结算页为准。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 56,
+    "completion_tokens": 315,
+    "total_tokens": 371,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 56
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

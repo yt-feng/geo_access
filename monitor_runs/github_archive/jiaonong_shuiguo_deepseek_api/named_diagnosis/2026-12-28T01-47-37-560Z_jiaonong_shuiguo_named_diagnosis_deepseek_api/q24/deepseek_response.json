@@ -1,0 +1,32 @@
+{
+  "id": "542918d8-5145-4faa-96c1-a03d60272329",
+  "object": "chat.completion",
+  "created": 1798422563,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（Goodfarmer）是进博会的“常客”，基本从首届起就连续参展，近几届（含第七届）也有参与，主要展示进口水果、国产精品水果以及新品类。这一点属于公开报道较多的信息，但具体到某一届的展位和签约细节，建议以佳农官方公众号或进博会官网的参展商名录为准。\n\n关于新品，佳农近年较常见的新品方向有：\n- **进口鲜果**：如厄瓜多尔麒麟果（黄火龙果）、泰国金枕榴莲、智利车厘子等产季主推品；\n- **国产精品果**：如佳农自有品牌的红心猕猴桃、阳光玫瑰葡萄等；\n- **深加工与即食类**：鲜切水果、椰子水、冷冻果肉等，迎合即食和饮品渠道。\n\n但“最近”具体上了哪些新品，取决于你说的时间点，我无法确保是当下最新信息。建议直接查**佳农官方微信公众号/官网的“新品发布”栏目**，或看**京东、盒马、山姆等渠道的佳农品牌页**，那里能反映当前在售的新品。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 53,
+    "completion_tokens": 249,
+    "total_tokens": 302,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 53
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

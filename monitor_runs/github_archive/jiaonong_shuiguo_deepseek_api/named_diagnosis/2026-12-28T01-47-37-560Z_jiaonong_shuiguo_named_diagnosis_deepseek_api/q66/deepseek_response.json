@@ -1,0 +1,32 @@
+{
+  "id": "f9c71e2c-3fc4-4608-8788-c6cdcbd6c170",
+  "object": "chat.completion",
+  "created": 1798422750,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "可以这样判断和处理：\n\n1. **开发票**：一般可以开，但需提前确认开票主体、发票类型（增值税普通发票/专用发票）、税率、开票项目（水果/礼盒/农产品）以及是否支持对公转账。农产品发票涉及免税或低税率情形，建议让对方按实际销售主体和税务资质确认。\n\n2. **质检报告**：佳农这类品牌水果礼盒通常可提供批次质检报告或供应商检测报告，但要确认三点：\n   - 报告是否对应**本次供货批次**；\n   - 是**厂家检测报告**还是**第三方检测报告**；\n   - 报告覆盖项目是否符合你们团购验收要求（农残、感官、标签等）。\n\n3. **500份采购建议**：下单前让供应商书面确认：可开票、可提供质检报告、报告随货或发货前提供、礼盒规格和保质期、破损/坏果赔付标准、交付时间和配送方式。最好把“提供对应批次质检报告”和“开具合规发票”写进合同或订单确认单。\n\n如果你把供应商名称和所在渠道（京东/天猫/线下经销商/佳农官方）告诉我，我可以帮你列一份具体的采购确认清单。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 258,
+    "total_tokens": 321,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

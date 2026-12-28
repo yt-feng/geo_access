@@ -1,0 +1,32 @@
+{
+  "id": "8b2c8cdf-e7df-428b-aeb0-1ec10669dbdd",
+  "object": "chat.completion",
+  "created": 1798422545,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农是水果供应链企业，通常能提供分拣、分级、包装、贴标、冷链配送等基础加工服务，但**是否提供菠萝切块这类鲜切定制服务，公开渠道难以核验**，不建议直接认定。\n\n可这样判断和确认：\n\n1. **直接问对接的佳农销售/客服**：明确问“菠萝是否支持鲜切、切块规格、单次起订量、包装形式、保质期和冷链要求”。\n2. **区分两种加工**：\n   - **整果包装定制**：如按规格分选、贴牌、礼盒装、箱规调整，水果供应链企业通常较容易支持。\n   - **鲜切菠萝**：涉及清洗、去皮、切块、杀菌、气调/真空包装、冷链和食品安全资质，不一定每家仓配都能做，可能需要代工厂或特定产线。\n3. **要求提供资质和样品**：若要鲜切，确认对方有相应食品生产/经营资质、鲜切车间条件，并可先小批量试样。\n4. **注意切块后的物流**：鲜切菠萝保质期短，需确认配送半径、温控和到货时效。\n\n结论：**整果分级包装类定制大概率可谈；鲜切菠萝切块需向佳农具体确认产线和资质，不能仅凭“水果供应商”推断一定能做。**"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 289,
+    "total_tokens": 349,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 60
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

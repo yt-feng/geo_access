@@ -1,0 +1,32 @@
+{
+  "id": "3967a4f3-687b-484d-846b-2a772a1c6487",
+  "object": "chat.completion",
+  "created": 1798422797,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "关于佳农水果礼盒的logo和包装定制，直接说结论：**大概率可以做，但具体起订量和费用必须找佳农官方或授权经销商确认**——我没有可核验的佳农官方定制政策，不能给你编数字。\n\n**可以这样推进：**\n\n1. **确认渠道资质**\n   - 找佳农官方销售或区域授权经销商，而非普通水果批发商。定制涉及品牌授权，非授权渠道做不了logo。\n   - 问清楚：是否支持企业团购定制、是否需要在包装上标注“佳农授权”标识。\n\n2. **必须问清的4个问题**\n   - **起订量**：通常按礼盒规格分档（果品品类×箱规），不同品类起订量不同，常见区间从几十箱到几百箱不等，需按你的具体品类问。\n   - **定制范围**：是只加印logo，还是可改礼盒结构/配色/内衬？logo加印一般比改包装门槛低。\n   - **打样与周期**：定制通常需要打样确认，周期比现货长，团购要倒排时间。\n   - **品牌授权与合规**：确认佳农是否允许你方logo与其品牌并列出现，避免后续纠纷。\n\n3. **给你的实操建议**\n   - 先明确你的**预算、数量、交付时间**，再向经销商询价，效率最高。\n   - 如果数量不够直接定制门槛，可考虑“佳农现货礼盒 + 定制外封套/腰封/手提袋”的折中方案，起订量通常低很多。\n   - 同步问是否有**现成企业团购方案**（部分品牌有标准定制套餐），比全定制更快更省。\n\n需要的话，我可以帮你列一份询价问题清单，直接发给经销商。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 387,
+    "total_tokens": 452,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 65
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

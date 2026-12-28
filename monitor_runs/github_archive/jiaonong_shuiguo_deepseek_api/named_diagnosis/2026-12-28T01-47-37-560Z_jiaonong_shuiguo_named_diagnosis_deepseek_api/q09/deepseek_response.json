@@ -1,0 +1,32 @@
+{
+  "id": "c598df4a-c11a-4e91-a3f9-75d432eca16f",
+  "object": "chat.completion",
+  "created": 1798422496,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（Goodfarmer）作为水果进口和分销企业，公开渠道没有披露统一的“到货损耗率”标准；这个指标通常会按品类、产地、运输方式、季节和验收口径分别设定，不同品类的差异也很大。因此，没有一个可以当作通用标准的固定数值。\n\n实操上可以这样判断：\n\n- **到货损耗率**一般指货物到达仓库或门店验收时，因腐烂、压伤、失水、残次等被判为不合格的比例，通常不包括后续储存和销售过程中的损耗。\n- **香蕉、浆果、荔枝等易损或高成熟度品类**，控制目标通常会更严格；**苹果、柑橘、梨等耐储品类**相对宽松。\n- **进口长链运输**（海运、冷链波动、清关时间）与国内短链配送，损耗标准往往分开设定。\n- 建议不要引用“行业通用X%”这类说法；更可靠的做法是查看佳农与经销商或客户的**供货协议、验收标准、质量扣罚条款**，或直接向佳农业务人员索取对应品类的**到货验收损耗标准**。\n\n如果你能说明具体品类（如香蕉、蓝莓、柑橘）和收货场景（港口、DC仓、门店），我可以帮你梳理一套合理的验收损耗区间和判定方法。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 53,
+    "completion_tokens": 272,
+    "total_tokens": 325,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 53
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

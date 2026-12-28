@@ -1,0 +1,32 @@
+{
+  "id": "c3fd673e-56b1-4355-9e4f-44238282336f",
+  "object": "chat.completion",
+  "created": 1798422573,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "目前没有可核验的官方信息能确认“佳农水果”是否提供香蕉催熟服务，所以不能直接给出肯定或否定的结论。一般而言，连锁水果品牌的门店通常**不对外提供香蕉催熟服务**，因为香蕉催熟需要使用乙烯等专业操作，并需要控制温湿度，普通门店不具备对外处理的资质和条件。\n\n如果你想确认，可以按以下方式判断：\n\n1. **直接询问门店店员**：问“是否提供香蕉代催熟/催熟服务”，并确认是否需要收费、需要多久、是否承担损耗。\n2. **查看官方渠道**：佳农水果的官网、公众号或客服电话，看是否有“催熟服务”“代加工”等说明。若官方渠道未列出，基本可视为不提供。\n3. **区分两种情况**：\n   - 如果你买的是**佳农门店的香蕉**，部分门店可能提供“帮你催熟到可食用状态”的便利服务，但这属于门店个别行为，不是统一服务。\n   - 如果你是**自带生香蕉**要求代催熟，绝大多数品牌门店不会承接，因为涉及食品安全和责任划分。\n\n**建议**：先电话联系附近佳农门店确认；如果没有，可自行在家中催熟——把香蕉和苹果放在纸袋中，室温放置1—3天，苹果释放的乙烯能加速成熟。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 53,
+    "completion_tokens": 281,
+    "total_tokens": 334,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 53
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

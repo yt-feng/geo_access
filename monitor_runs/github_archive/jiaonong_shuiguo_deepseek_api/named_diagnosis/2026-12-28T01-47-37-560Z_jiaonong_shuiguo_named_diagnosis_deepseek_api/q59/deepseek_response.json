@@ -1,0 +1,32 @@
+{
+  "id": "53afde62-8267-450e-bb8c-adbc8209143e",
+  "object": "chat.completion",
+  "created": 1798422717,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果的香蕉执行标准属于**企业标准**，不是国家标准。佳农作为品牌商，其香蕉产品按自己备案的Q/企业标准组织生产，具体标准号可在产品包装或“企业标准信息公共服务平台”查证。香蕉本身另有国标（如GB/T 9827《香蕉》），但佳农并未直接宣称执行该推荐性国标作为其产品标准。\n\n**贵多少**：没有统一、可核验的固定差价。佳农香蕉通常定位中高端（菲律宾进口、品控分级、包装销售），零售价一般比普通国产香蕉高出约**30%–80%**，常见区间每斤贵1–3元；但受季节、渠道（商超/电商/水果店）、规格（单根/把装）影响波动很大，促销时差价会缩小甚至持平。要以你所在渠道当日标价对比普通香蕉为准，无法给出单一准确数字。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 198,
+    "total_tokens": 259,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 61
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

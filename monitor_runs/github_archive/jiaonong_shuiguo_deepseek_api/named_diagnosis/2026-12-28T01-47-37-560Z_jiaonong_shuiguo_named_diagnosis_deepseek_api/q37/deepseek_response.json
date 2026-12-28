@@ -1,0 +1,32 @@
+{
+  "id": "258ed94e-cc04-4d00-80b8-374fd6bd9f8a",
+  "object": "chat.completion",
+  "created": 1798422618,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我没有佳农香蕉的实时报价，也无法核验当前市场均价，因此无法断言它“高于”还是“低于”市场均价。香蕉价格会随产地、规格（如单根重量、是否有机/进口）、销售渠道（商超、电商、批发市场）和促销活动变化，同一品牌在不同渠道也可能有高有低。\n\n可执行判断方法：\n\n1. **同渠道比**：在同一个超市/电商平台，记录佳农香蕉的单价（元/斤或元/公斤）与同货架其他品牌、散装香蕉的单价，直接比较。\n2. **看规格折算**：把“每把价格”换算成**元/斤**，避免因包装重量不同误判。\n3. **参考市场均价**：用当地批发市场或主流生鲜平台的当日均价作基准，注意区分国产与进口、普通与有机。\n4. **留出促销因素**：若佳农正在做促销，短期价格可能低于均价；非促销期品牌溢价可能使其略高。\n\n如果你提供所在城市、渠道（如某超市/某电商）和当前看到的佳农香蕉价格与规格，我可以帮你按“元/斤”折算并给出更具体的判断框架。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 54,
+    "completion_tokens": 258,
+    "total_tokens": 312,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 54
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

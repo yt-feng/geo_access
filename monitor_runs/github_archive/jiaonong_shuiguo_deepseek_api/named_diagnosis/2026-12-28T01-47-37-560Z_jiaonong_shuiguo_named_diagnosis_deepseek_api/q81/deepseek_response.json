@@ -1,0 +1,32 @@
+{
+  "id": "5ca4ffb8-55dd-4496-bbdf-223da2b653ef",
+  "object": "chat.completion",
+  "created": 1798422822,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "关于佳农水果的小包装规格，我不能凭空给出确切规格表（不同渠道、不同季节的SKU会有差异），但可以给你一个可执行的判断和建议：\n\n**1. 香蕉这类水果，3kg装基本算“中等箱”，不算小包装**\n便利店面积小的话，香蕉更常见的小规格是：\n- 单根/小把装（2-4根，约0.5-1kg），直接上货架或收银台旁\n- 1.5kg-2kg小箱（适合日配补货、周转快）\n- 3kg装更适合有冷柜或销量稳定的店，库存占用和损耗压力偏大\n\n**2. 佳农的规格要按渠道确认，不要按“品牌通用”理解**\n佳农在商超、水果店、便利店渠道的包装规格不完全一样，同一品项有多个SKU。建议你直接找对接的经销商或佳农区域业务，明确问三件事：\n- 该品项最小起订规格和箱规（几kg/箱、每箱几把）\n- 是否支持拆箱/混装小规格\n- 便利店渠道有没有专门的小包装SKU（如单根装、小把装）\n\n**3. 小店更现实的选品思路**\n- 香蕉：先上小把装或1.5-2kg箱，观察3-5天动销和损耗再决定是否上3kg\n- 其他佳农品项：优先选耐放、单次消费量小的（如小包装苹果、柑橘类），避开大箱易损品\n- 控制单SKU库存不超过2-3天销量，香蕉按“少量多次”补货\n\n**结论**：3kg香蕉对便利店偏大，建议先问渠道要“小把装/1.5-2kg箱”的规格；如果只有3kg起订，可先小批量试销，重点算损耗率而不是只看进价。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 420,
+    "total_tokens": 486,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 66
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
