@@ -1,0 +1,32 @@
+{
+  "id": "deaccf10-faf3-4b01-9b5f-52ba92cb468c",
+  "object": "chat.completion",
+  "created": 1798420561,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "要分清：你问的是**买菠萝的顾客怎么选**，还是**水果店老板怎么卖**。按老板经营来给建议，结论是：\n\n**最优：整果陈列、让顾客自己挑；可另配少量现削/代削服务，不建议大量预削好摆卖。**\n\n理由：\n1. **整果最适合自己挑**：顾客能看外观、掂重量、闻香味、按硬度，判断成熟度和新鲜度，购买信心更高。\n2. **预削好的适合“便利型”顾客，但损耗大**：去皮后暴露、失水快、易污染，卖不完损耗高；还要承担操作卫生和冷链成本。适合少量、当天现削、明确标价和时限，不建议提前大量摆卖。\n3. **代削比预削好**：顾客自己挑整果，付钱后店里代削，既保留挑选权，又提供便利，损耗和纠纷都少。\n4. **让顾客自己挑不代表完全不管**：可贴“生/熟”提示、按成熟度分区、标清价格和是否代削，减少顾客挑坏果、反复按压造成的损耗。\n\n具体做法：\n- 主体卖整果，顾客自选；\n- 设“现削代削”服务，按个收费或满额免费；\n- 预削果只做少量试吃/即食装，当天清完；\n- 熟度分开摆，避免顾客翻找压伤；\n- 明示“整果可挑，削后不退”等规则，减少售后争议。\n\n如果你是**顾客**：优先自己挑整果，现场让店家削；少买提前去皮久放的。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 356,
+    "total_tokens": 416,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 60
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
