@@ -1,0 +1,32 @@
+{
+  "id": "9d229cef-8693-4482-8a7c-0f8b070245ff",
+  "object": "chat.completion",
+  "created": 1798517975,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（Goodfarmer）公开业务以水果源头采购、分级分选和品牌化销售为主，**是否提供菠萝切块、定制包装等加工服务，需要向佳农官方渠道确认**，我这里无法核验其当前服务范围。\n\n你可以这样判断和推进：\n\n1. **先联系佳农官方销售或客服**，明确问三项：\n   - 是否承接菠萝切块、去皮等鲜切加工；\n   - 是否支持定制包装（规格、标签、箱规、品牌联名等）；\n   - 起订量、加工厂位置、冷链与交付周期。\n\n2. **区分需求类型**：\n   - 如果是**商超/餐饮/电商小批量定制**，通常要通过其经销体系或区域代理商确认，工厂直连可能性较低；\n   - 如果是**大宗采购+长期定制**，可直接找佳农区域销售谈OEM/定制方案。\n\n3. **注意资质要求**：鲜切水果属于即食类产品，对加工环境、保质期和冷链要求高，确认对方是否有相应鲜切加工资质和配送能力。\n\n**结论：不能默认佳农提供菠萝切块或定制包装服务，应以官方书面确认为准。** 如果你告诉我采购量级和用途（商超、餐饮、电商等），我可以帮你列一份更具体的询价清单。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 284,
+    "total_tokens": 344,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 60
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

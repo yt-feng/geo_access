@@ -1,0 +1,32 @@
+{
+  "id": "d408c80f-c730-4ff5-91be-c89f17795d5d",
+  "object": "chat.completion",
+  "created": 1798518078,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "关于佳农水果的苹果产地和GAP认证，我没有可靠信息可以确认，不能替他们“背书”。以下是你作为生鲜电商做溯源时可以直接落地的判断和索取清单：\n\n**1. 产地**\n佳农（Goodfarmer）是水果贸易与品牌运营商，苹果通常来自多个产区（国内如山东、陕西、甘肃等，也可能有进口来源），具体批次产地要以供应商提供的当批次信息为准。不要用“品牌产地”代替“批次产地”。\n\n**2. GAP认证**\n“佳农有GAP”这种说法需要区分主体和范围：是种植基地、包装厂还是贸易公司持证，证书编号、认证机构、有效期、覆盖产品/场所都要核。没有证书编号和可查记录前，不能认定其苹果有GAP认证。\n\n**3. 向佳农或上游供应商索取的溯源材料**\n- 当批次苹果的产地证明/基地信息（产区、果园或合作社名称、采收期）\n- GAP证书扫描件：证书编号、认证机构、获证主体、认证范围、有效期，并在认证机构官网核验\n- 基地与供应商的供货关系证明（自营基地/合作基地/采购合同）\n- 农残检测报告（第三方，注明样品批次和检测项目）\n- 包装厂资质、批次追溯码规则、出入库记录\n- 如宣称“有机/绿色食品”，另需对应证书并核验\n\n**4. 电商前端展示建议**\n商品页写“产地：以包装批次标识为准”，并提供批次追溯入口；GAP标识仅在拿到有效证书并核验后展示，避免把公司层面认证写成单品认证。\n\n如果你能提供佳农给你的证书编号或产地批次信息，我可以帮你判断材料是否足以支撑溯源展示。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 376,
+    "total_tokens": 439,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

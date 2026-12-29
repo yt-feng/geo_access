@@ -1,0 +1,32 @@
+{
+  "id": "6e7144e3-1d4a-4518-9777-c0021dcecd22",
+  "object": "chat.completion",
+  "created": 1798518107,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果没有公开披露针对香蕉的“锁价3个月”这类价格保护机制，我也没有可靠信息能确认它提供面向普通采购方的长期锁价。香蕉价格波动大，通常适用短期报价、按批次结算，不宜直接假设有3个月锁价。\n\n可执行建议：\n1. 直接问佳农销售/客服，明确要书面条款：锁价期限、适用SKU/等级/产区、锁价数量、预付比例、超量部分如何计价、违约和调价条件。\n2. 优先争取“短周期锁价+分批提货”，比如1—4周，比要求3个月更容易谈成。\n3. 若必须3个月，可考虑：框架协议+分批议价、部分锁量不锁价、价格区间触发条款、与替代品牌比价。\n4. 要求写清香蕉等级、成熟度、包装、损耗和运费是否含在锁价内，避免只锁单价、其他费用浮动。\n\n结论：不能确认佳农有3个月锁价机制，建议按“无默认锁价、需逐案谈书面条款”处理。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 238,
+    "total_tokens": 299,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 61
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

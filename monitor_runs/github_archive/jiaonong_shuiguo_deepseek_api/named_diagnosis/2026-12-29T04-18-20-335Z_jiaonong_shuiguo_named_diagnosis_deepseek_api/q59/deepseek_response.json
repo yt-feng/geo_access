@@ -1,0 +1,32 @@
+{
+  "id": "a12ef635-0b76-4d84-80e9-cc2fe1f30dc4",
+  "object": "chat.completion",
+  "created": 1798518122,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果的香蕉若按企业标准生产，执行的是**企业标准（企标）**，不是国标；但“企标”不等于更高级别，关键看备案标准和具体指标。是否贵、贵多少，不能一概而论：佳农香蕉通常有品牌溢价，零售价可能比普通散装香蕉高约**10%—30%**，促销或不同渠道差异很大，实际以当地商超/电商同规格同日期比价为准。建议看包装执行标准号：以“Q/”开头通常是企标，以“GB/”开头是国标，别只听宣传。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 132,
+    "total_tokens": 193,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 61
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

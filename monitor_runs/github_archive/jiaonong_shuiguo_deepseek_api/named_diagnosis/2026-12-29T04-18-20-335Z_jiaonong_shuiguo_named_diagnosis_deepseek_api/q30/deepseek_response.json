@@ -1,0 +1,32 @@
+{
+  "id": "dda20759-f72b-410c-afdc-cf1f5bd22aae",
+  "object": "chat.completion",
+  "created": 1798518014,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我无法核实“佳农水果香蕉”的官方抽检合格率数据，不能给出具体百分比。原因是：各地市场监管部门的食品抽检通报通常按批次、被抽样单位、生产企业公示结果，需要逐条检索汇总，而我没有实时数据库或可核验的统计来源。\n\n可以给你几个可执行判断办法：\n\n1. **查官方抽检平台**：到“国家市场监督管理总局”及你所在省/市市场监管局官网的“食品安全抽检信息”栏目，用关键词“佳农”“香蕉”检索，看具体批次是否被判定不合格。注意区分“佳农品牌”与“被抽样单位”，以及是香蕉本身不合格还是其他品类。\n2. **看通报内容而非只看品牌**：重点看不合格项目（如农残、噻虫嗪等）、抽检日期、生产/进货渠道。单批次不合格不等于整体合格率低。\n3. **向销售端索证**：超市或电商购买时可要求查看该批次香蕉的进货查验记录和合格证明。\n4. **谨慎对待“合格率XX%”说法**：若来源是自媒体或企业宣传，且未注明抽检地区、时间范围和样本量，参考价值有限。\n\n如果你能提供具体地区或时间段，我可以帮你梳理该去哪类官方通报里查、以及如何解读结果。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 54,
+    "completion_tokens": 277,
+    "total_tokens": 331,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 54
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

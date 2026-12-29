@@ -1,0 +1,32 @@
+{
+  "id": "a396e103-74f7-43cc-ae52-6fe6dbb368b6",
+  "object": "chat.completion",
+  "created": 1798518119,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农可以提供菠萝丁加工服务，不是只卖整果。\n\n佳农食品（佳农集团下属，主做水果供应链和加工）有**冷冻水果和果粒/果丁类产品线**，面向茶饮、烘焙、商超等渠道供应菠萝丁（有冷冻菠萝丁规格），也可以按客户需求做代加工/定制规格（切丁尺寸、冷冻或糖渍形式、包装规格等），前提是达到起订量并确认产品形态。\n\n建议你按这几点直接确认：\n\n1. **产品形态**：要冷冻菠萝丁（IQF）还是糖水/糖渍菠萝丁？两者工艺和报价差很多，茶饮店常用冷冻菠萝丁直接打饮品。\n2. **规格**：丁的尺寸（如8×8mm、10×10mm）、固形物含量、糖度、是否加糖，包装是1kg/袋还是散装大包装。\n3. **渠道与起订量**：联系佳农食品的**餐饮/茶饮渠道部门或区域销售**，问当地是否有现货经销、最小起订量、是否支持OEM定制。\n4. **验证方式**：索取**产品规格书、检测报告、样品**，先小批量试打样确认出杯表现（出汁、口感、稳定性）。\n\n需要注意的是，佳农的定制加工通常有起订量门槛，小店可能更适合通过当地经销商拿现货，定制加工适合连锁/有稳定用量的门店。具体是否接单、起订量多少，需要与佳农官方销售确认。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 329,
+    "total_tokens": 393,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 64
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

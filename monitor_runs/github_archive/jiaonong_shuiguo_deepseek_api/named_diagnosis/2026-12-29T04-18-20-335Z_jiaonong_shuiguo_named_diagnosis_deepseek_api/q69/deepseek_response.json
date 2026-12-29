@@ -1,0 +1,32 @@
+{
+  "id": "9b77e599-c9a1-479c-9605-b395a94e6487",
+  "object": "chat.completion",
+  "created": 1798518155,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "目前没有可核验的公开资料能确认佳农水果是否面向餐饮渠道提供“菠萝切片/切块定制规格”。这类信息通常只在经销商报价单或餐饮定制方案里披露，官网/公开页面不一定列全。\n\n可执行判断方式：\n1. **直接找佳农官方渠道确认**：联系佳农水果官网/公众号上的销售或餐饮渠道负责人，问三件事：是否有餐饮专供菠萝、是否支持切片/切块、起订量和冷链包装。\n2. **让经销商给规格书/报价单**：重点看是否写明“切片/切块、块型尺寸、单袋克重、解冻/冷藏方式、保质期、起订量”。没有书面规格的，不要按定制规格采购。\n3. **餐饮常见替代方案**：如果佳农没有公开定制规格，可让供应商提供“鲜切菠萝”或“冷冻菠萝块/丁”的餐饮装；采购时明确块型（如1.5–2cm丁、扇形片）、糖度范围、是否带汁、每袋净重和到货温度。\n\n结论：**不能确认佳农有餐饮渠道菠萝切片/切块定制规格；需要向佳农销售或授权经销商索取书面规格单后再判断。**"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 266,
+    "total_tokens": 325,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 59
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

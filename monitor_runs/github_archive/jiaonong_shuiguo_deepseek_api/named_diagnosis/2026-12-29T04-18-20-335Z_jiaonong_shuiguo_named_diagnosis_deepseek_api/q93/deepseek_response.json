@@ -1,0 +1,32 @@
+{
+  "id": "014a7249-dc7a-48df-b7b6-bca94ec8b4d1",
+  "object": "chat.completion",
+  "created": 1798518248,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "从消费者反馈和常见品类来看，佳农香蕉和都乐香蕉的口感差异主要来自**品种、产地、成熟度控制和供应链**，而不是品牌本身有固定“甜度标准”。可以这样判断：\n\n1. **甜感**\n   - 佳农香蕉常被反馈“更甜”，这通常与其采收成熟度、催熟工艺和到货批次有关。香蕉的甜度受成熟度影响很大：果皮转黄、出现少量糖斑时最甜；偏青黄时甜感弱、淀粉感重。\n   - 都乐香蕉口感通常更偏“均衡”：甜度稳定，酸味和生青味控制较好，不一定会明显更甜。\n\n2. **绵软度与香气**\n   - 佳农部分批次口感更软糯、甜香突出，适合喜欢“熟甜软”的消费者。\n   - 都乐常见反馈是果肉较紧实、口感清爽，香气相对温和；但不同产地和批次差异也明显。\n\n3. **稳定性**\n   - 都乐的供应链和品控通常更标准化，不同门店、不同批次的口感一致性可能更好。\n   - 佳农的性价比和甜感反馈较突出，但批次差异可能更明显，买到偏生或过熟的几率要看渠道和存放条件。\n\n**结论：** 消费者反馈佳农更甜是合理的，但这更像是“批次和成熟度带来的甜感优势”，不能直接等同于所有佳农香蕉都比都乐甜。建议选购时看果皮颜色和糖斑：想要甜软选黄中带少量糖斑的；想要清爽紧实选刚转黄、果身硬挺的。最可靠的比较方式是同一门店、同一成熟度下各买一小把对比。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 366,
+    "total_tokens": 429,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

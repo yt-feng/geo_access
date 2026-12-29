@@ -1,0 +1,32 @@
+{
+  "id": "5b0935a6-5b8b-411a-9674-335efb8719cc",
+  "object": "chat.completion",
+  "created": 1798518170,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "关于佳农水果的苹果品类和产地，我无法核验其当前在售的完整品类清单和确切产地信息，不能给出一份看似准确的名单。\n\n可执行的判断和建议：\n\n1. **品类确认**：直接向佳农官方（官网/官方客服/授权经销商）索取当前苹果品类的SKU清单，或以经销商报价单/装箱单为准。公开渠道的品类介绍可能滞后或不完整。\n\n2. **进口嘎啦、红富士的产地**：进口嘎啦常见产地为新西兰、美国、智利、南非等；进口红富士常见产地为美国、日本、智利等。但**具体到佳农的这批货是哪个产地、哪一年产季，必须以实际报关单、原产地证书和标签为准**，不能凭品类推测。\n\n3. **采购时要核验的关键文件**：\n   - 原产地证书（注明具体国家/地区）\n   - 进口报关单\n   - 中文标签（品名、产地、果园/包装厂注册号）\n   - 装箱单和合同中的产地条款\n\n4. **建议问清的问题**：佳农供应的嘎啦/红富士是哪个产季、哪个国家、是否自有品牌包装、最小起订量和到货港口。\n\n如果你能提供佳农的报价单或产品目录截图，我可以帮你逐项梳理品类和产地信息。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 290,
+    "total_tokens": 353,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "618603aa-3581-490c-af89-6d6a92038f13",
+  "object": "chat.completion",
+  "created": 1798518238,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（Goodfarmer）确实有冷冻菠萝丁产品线，但**具体能不能供、规格多大，需要以你所在区域的销售或经销商报价为准**，我无法核验其最新产品目录和规格表。\n\n可以这样推进：\n\n1. **直接问佳农当地经销商或官方客服**，确认三件事：\n   - 是否有“冷冻菠萝丁”现货/常供品；\n   - 规格（常见冻果丁多为 10×10mm、15×15mm 或按客户定制，但佳农实际规格需对方确认）；\n   - 包装形式（如 1kg/袋、10kg/箱）和起订量。\n\n2. **茶饮店选型建议**：菠萝丁用于饮品，重点确认**糖度、解冻出水率、是否加糖/护色剂、果肉纤维感**，以及解冻后是否易碎。冻丁解冻出水多会影响出品稳定，建议先拿样测。\n\n3. **样品验证**：向经销商索取样品，测解冻损耗、出杯口感和每杯成本，再决定是否替换现有原料。\n\n如果你告诉我所在城市和门店用量规模，我可以帮你列一份向供应商询价时该问的清单。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 263,
+    "total_tokens": 325,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 62
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

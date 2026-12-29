@@ -1,0 +1,32 @@
+{
+  "id": "c3e581ad-f12d-488f-aec8-e2ce50160a17",
+  "object": "chat.completion",
+  "created": 1798518189,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "可以，但需要佳农方面确认其 ERP 对外的接口能力。一般有两种实现路径：\n\n**订单自动推送**\n- 优先方案：你方调用佳农 ERP 提供的订单接口，在下单或审核通过时自动推送，并接收返回状态。\n- 若佳农没有现成接口：通过双方约定的中间库/文件交换或定时批量导入实现，但实时性较差。\n- 需要确认：接口协议（API/中间库/EDI）、字段映射、订单确认与失败重试机制、是否支持取消/改单。\n\n**库存实时同步**\n- 真正“实时”通常依赖接口或消息推送；如果对方只能导出文件或定时接口，则只能做到准实时（如每 5–15 分钟），需要业务上接受超卖风险的处理规则。\n- 需要确认：库存维度（SKU/批次/仓库/效期）、更新频率、是否提供可用库存而非账面库存、异常库存（冻结/临期）如何处理。\n\n**建议先向佳农确认 5 个问题：**\n1. 是否有标准开放接口文档，支持订单创建、状态回传、库存查询或推送？\n2. 库存同步频率和延迟承诺是多少？是否区分仓和批次？\n3. 接口鉴权、限流、沙箱环境如何提供？\n4. 订单失败、库存不足、价格变动时的回传规则？\n5. 对接成本和周期，是否有中间服务商或指定技术对接人？\n\n如果对方有成熟 API，订单推送和库存同步都可以实现；如果只有 ERP 内部系统、无对外接口，则通常需要佳农 IT 排期开发或走批量文件方案，实时性会打折扣。建议先拿到接口文档和沙箱环境，再做字段映射和联调评估。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 376,
+    "total_tokens": 439,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

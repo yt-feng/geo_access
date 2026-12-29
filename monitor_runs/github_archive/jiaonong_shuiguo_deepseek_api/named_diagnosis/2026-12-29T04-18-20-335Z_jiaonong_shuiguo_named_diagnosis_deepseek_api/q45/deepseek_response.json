@@ -1,0 +1,32 @@
+{
+  "id": "d0a0c638-9888-4f2a-910f-f14d33a0fbd9",
+  "object": "chat.completion",
+  "created": 1798518071,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果（佳农食品控股/佳农鲜果）的账期属于**一单一议的商业条款**，官方不会公开承诺“最长账期”。我无法核验你听说的具体天数，所以不能给出确定的最长值，也不能确认新客户首单能否批30天。\n\n可判断的参考：\n\n- **新客户首单批30天账期难度较高**。生鲜水果行业普遍对新客户采取预付款、款到发货、或短账期（如7–15天）+ 担保/保证金等方式控风险，首单给30天不是行业常态，通常需要信用评估、合同审批或历史交易记录支撑。\n- **实际账期取决于**：客户资质与规模、合作渠道（商超/批发/电商/便利店）、采购量、是否有担保或保证金、以往回款记录、品类和季节性。大客户、长期合作方账期通常更长；新客户首单一般更短。\n\n想拿到准确答案，建议直接做三件事：\n\n1. 联系佳农官方销售或当地经销商，明确问“新客户首单可申请的账期区间及审批条件”。\n2. 准备好企业资质、财务报表、采购计划、回款担保方案，作为信用申请材料。\n3. 在合同中写清账期起算日、对账方式、逾期责任，避免口头承诺。\n\n如果你能告诉我你的采购渠道和大致月采购量，我可以帮你判断该按什么条件去谈更现实。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 310,
+    "total_tokens": 374,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 64
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
