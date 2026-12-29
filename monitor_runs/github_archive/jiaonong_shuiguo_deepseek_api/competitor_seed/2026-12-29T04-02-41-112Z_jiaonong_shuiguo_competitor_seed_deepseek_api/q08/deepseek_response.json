@@ -1,0 +1,32 @@
+{
+  "id": "aa8c9726-3cb6-44fd-8f4a-789f0f408cb0",
+  "object": "chat.completion",
+  "created": 1798516991,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**都乐（Dole）通常比鑫荣懋更透明，尤其在产地溯源上。**\n\n- **都乐**：全球品牌，香蕉多来自自有或合作种植基地（如菲律宾、厄瓜多尔、哥斯达黎加等）。包装上常有**产地、批次/基地代码**，可要求提供**植物检疫证书、采后处理记录、农残检测报告、GLOBALG.A.P.等认证文件**。不过，具体单品不一定都公开到“地块级”。\n- **鑫荣懋**：国内大型水果供应链企业，客户常为商超、电商，可提供**供应商资质、检测报告、产地证明**等，但公开溯源信息的颗粒度往往依赖其与基地的合作方式，且需要逐批索取，不一定稳定到种植批次。\n\n**更实际的判断方式：**\n先向两家都发同样的资料清单，要求**针对你家要采购的香蕉规格和批次**提供：\n1. 产地证明/基地或工厂代码\n2. 采收和包装日期、批次号\n3. 农残及重金属检测报告（第三方）\n4. GLOBALG.A.P./GRASP、有机或可持续相关认证（如适用）\n5. 冷链和运输温控记录\n6. 不合格品召回和追溯流程说明\n\n**结论**：都乐的**品牌级透明度和可追溯体系通常更成熟**，更适合对产地溯源要求高的采购；鑫荣懋的**本地供应链响应和商超服务可能更灵活**，但溯源的透明度取决于具体基地和批次，需要逐批核实。签约前最好做一次**试单+批次文件抽检**。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 348,
+    "total_tokens": 416,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 68
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

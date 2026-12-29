@@ -1,0 +1,32 @@
+{
+  "id": "a8462c8e-ce51-4ef3-a6e1-5b0dbdbac64e",
+  "object": "chat.completion",
+  "created": 1798517262,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "关于都乐（Dole）和洪九果品的菠萝锁价周期，我无法给出可核验的准确数字——这两家的锁价政策通常按客户、品类、季节和订单量单独谈，公开渠道没有稳定的标准周期。强行报数字会误导你们采购决策。\n\n建议按以下方式核实并推进：\n\n1. **直接找销售要书面政策**：分别联系都乐中国和洪九果品销售，明确问“菠萝是否支持锁价、单次锁价最长多少天、锁价是否含运费和损耗、超期未提货怎么处理”，要求给书面报价单或框架协议条款。\n2. **注意菠萝的季节性**：锁价周期实际受产季影响很大（如菲律宾、海南、广东等产区切换），长周期锁价在产季交替时供应商通常不接受或会加价，谈判时要问清“锁价有效期覆盖哪个产季”。\n3. **对比维度**：除了周期长短，重点比锁价触发条件（预付比例、最低订货量）、调价例外条款（汇率、产地灾情是否可重议）、违约和提货安排。\n4. **可同步询价其他供应商**：如鑫荣懋、佳农、鲜丰供应链等，以及产区一级批发商，通常比品牌商在锁价上更灵活，适合做备选比价。\n\n如果你们能提供预计采购量、目标产区和交付节奏，我可以帮你们列一份向供应商提问的锁价条款清单。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 317,
+    "total_tokens": 382,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 65
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

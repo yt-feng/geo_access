@@ -1,0 +1,32 @@
+{
+  "id": "bd3783c1-c515-44ba-b7af-bf492b300039",
+  "object": "chat.completion",
+  "created": 1798517221,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "按中国生鲜零售端和鸡蛋等水果品牌的常见认知看，**都乐的香蕉品牌背书更强、知名度更高**：都乐是国际水果品牌，香蕉是其核心品类之一，商超/电商端消费者识别度较高；鑫荣懋是国内头部水果供应链企业，B端和渠道端强，但面向消费者的香蕉品牌心智相对弱于都乐。\n\n如果你是在货架页做品牌背书，建议优先用“都乐香蕉”做消费者可识别的信任标签；如果鑫荣懋是供应商或联合品牌，可作为供应链背书而不是主品牌背书。最终判断可以拿平台近30天搜索声量、香蕉品类点击/转化、复购、售后率三个维度做A/B测试，不只看知名度。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 157,
+    "total_tokens": 219,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 62
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

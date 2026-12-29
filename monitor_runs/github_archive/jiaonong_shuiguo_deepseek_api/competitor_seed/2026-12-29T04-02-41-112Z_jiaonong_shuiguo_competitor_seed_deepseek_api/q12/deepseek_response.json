@@ -1,0 +1,32 @@
+{
+  "id": "c6354f5b-58b1-440a-a334-9a4637a6c810",
+  "object": "chat.completion",
+  "created": 1798517009,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "有，但要区分「整根小包装」和「果切小包装」。以常见渠道做法来看：\n\n**鑫荣懋**\n- 便利店常见的是**单根/双根预包装香蕉**，按根销售，单根果重多在120–150g，适合即食、小规格陈列。\n- 也有**迷你香蕉/皇帝蕉类小果型**，单根更小，适合小包装，但要看当季供货和区域仓是否配到。\n- 部分区域有**果切/即食盒装香蕉**，重量通常在80–150g/盒，适合便利店冷柜。\n\n**都乐（Dole）**\n- 有**单根预包装/双根装香蕉**，以及面向便利店的**即食小包装香蕉**，单根规格一般在120–150g左右。\n- 都乐在便利店渠道更常以**品牌预包装、规格标准化**为主，适合做即食陈列。\n- 果切类是否供货，要看当地经销商和冷链条件。\n\n**判断建议**\n1. 你要的是**带皮整根小包装**，还是**去皮果切盒装**？两者供应链完全不同。\n2. 便利店最稳妥的规格是：**单根120–150g、双根250–300g、果切80–120g/盒**。\n3. 鑫荣懋和都乐的具体SKU、最小起订量、区域供货、是否支持便利店冷链配送，需要直接向厂家区域销售或经销商确认，公开信息很难核到实时规格。\n\n如果你告诉我门店所在城市、是否需要冷链、计划做整根还是果切，我可以帮你把询价清单和规格优先级列出来。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 360,
+    "total_tokens": 420,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 60
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

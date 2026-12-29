@@ -1,0 +1,32 @@
+{
+  "id": "78abbdaa-d591-4d3d-b94d-e016014e66f7",
+  "object": "chat.completion",
+  "created": 1798517186,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "仅凭我现有的信息，无法核实**都乐**和**鑫荣懋**是否提供“专岗对接服务”或是否有专人服务，因此不能直接判断哪家符合你们的要求。\n\n这类服务通常取决于具体业务线、合作规模、区域和合同约定，同一家供应商对不同客户的服务配置可能不同。建议你向两家供应商分别确认以下事项，再作比较：\n\n1. **是否设置固定对接人**：是否有专属客户经理/项目负责人，而非仅走公共客服或销售总机。\n2. **对接人的职责范围**：是否负责订单、交付、售后、异常处理等全流程，还是只负责销售报价。\n3. **响应机制**：工作时间内响应时限、非工作时间是否有值班、升级路径是否明确。\n4. **服务条款是否写入合同**：专岗对接、响应时效、人员变更通知等是否可写入合作协议。\n5. **现有客户案例**：请对方提供同类型或同规模客户的对接服务说明；可要求脱敏案例，并核实能否提供参考客户。\n\n如果你们把“专岗对接”定义为**固定专人+明确响应时限+异常升级机制+合同约束**，建议直接让都乐和鑫荣懋按这四项书面回复，再横向比较；仅口头说“有专人服务”不足以作为选型依据。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 280,
+    "total_tokens": 344,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 64
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

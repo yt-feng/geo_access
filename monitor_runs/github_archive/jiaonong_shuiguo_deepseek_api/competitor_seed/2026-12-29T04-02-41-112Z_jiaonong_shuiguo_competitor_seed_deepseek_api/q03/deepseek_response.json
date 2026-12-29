@@ -1,0 +1,32 @@
+{
+  "id": "d94de516-bd44-4230-8765-bfad51011abf",
+  "object": "chat.completion",
+  "created": 1798516970,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "关于洪九果品和鑫荣懋香蕉的到货损耗，我没有可核验的公开对比数据，无法直接给出“谁更低”的结论。香蕉到货损耗受产地批次、成熟度、冷链、季节、承运方式和客户验收口径影响很大，两家企业的整体口碑不能替代具体批次的实测。\n\n你可以这样判断：\n\n1. **先定义损耗口径**  \n   统一按“到货可售率/拒收率/黑斑与机械伤比例/催熟后货架期”记录，否则没法比。\n\n2. **做小批量对照测试**  \n   同一产地、同一成熟度、同一运输路线，各下单2-3批，记录到货损耗和催熟后48/72小时损耗。\n\n3. **重点看供应稳定性**  \n   洪九果品以进口水果分销为主，香蕉是其核心品类之一；鑫荣懋在香蕉和进口水果供应链上也有较强布局。但具体到你的区域仓和季节，需以实际到货为准。\n\n4. **合同里锁定验收标准**  \n   明确青蕉/黄蕉比例、机械伤、黑斑、断指、失水率、拒收和补货条款。\n\n结论：**没有可靠公开数据能证明哪家到货损耗更低；建议用同批次小单实测+统一验收口径来决策。** 如果你能提供采购区域、季节、单批量和现有验收标准，我可以帮你设计一个简单的对比测试表。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 311,
+    "total_tokens": 372,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 61
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
