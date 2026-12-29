@@ -1,0 +1,32 @@
+{
+  "id": "b31ecd73-cb43-4ec6-bfc6-c14ffd0d9f8f",
+  "object": "chat.completion",
+  "created": 1798516019,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "建议以**整果为主、切果为辅**，是否重点做切果取决于门店客流和损耗控制能力。\n\n**更稳妥的组合：**\n- **整果做主力**：周转快、损耗低、价格带灵活，适合大多数商超。\n- **切果做补充**：满足即食、小份量、年轻客群和下班场景，但必须限量、冷链、当日清。\n\n**判断标准：**\n1. **客流以家庭采购为主**：整果优先，切果只做小陈列。\n2. **周边办公、社区年轻客群多**：可增加切果，但控制在总菠萝销量的20%—30%试销。\n3. **门店冷链弱、晚间客流少**：不建议多做切果，损耗会吃掉毛利。\n4. **菠萝到货成熟度高、需要尽快消化**：可临时转切果促销，不宜长期依赖。\n\n**采购和运营要点：**\n- 整果按成熟度分级，先卖熟果，避免集中催熟后只能切卖。\n- 切果必须标注加工时间、保质期，冷藏陈列，建议当日售完。\n- 切果定价要覆盖加工损耗、包装和人工，不能只按整果斤价换算。\n- 先做7—14天试销，跟踪切果损耗率、动销率和整果周转，再决定是否扩大。\n\n**结论：**多数商超应以整果为主；切果适合作为增量品类小规模测试，不宜一开始就主推。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 321,
+    "total_tokens": 380,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 59
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

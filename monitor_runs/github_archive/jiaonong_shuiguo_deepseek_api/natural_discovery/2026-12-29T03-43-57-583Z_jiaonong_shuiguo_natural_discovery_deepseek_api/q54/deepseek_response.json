@@ -1,0 +1,32 @@
+{
+  "id": "c6cc7df7-8719-4fe3-a2e2-a959a07ad416",
+  "object": "chat.completion",
+  "created": 1798516127,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "应该**优先关注成熟度，但以可接受的价格区间为前提**，不要单纯比价格。\n\n对烘焙店来说，香蕉不仅是原料，还直接决定蛋糕的风味、甜度、质地和损耗：\n\n- **成熟度优先**：做香蕉蛋糕通常用**表皮明显变黑、果肉软糯香甜的成熟香蕉**，风味最足、甜度稳定；太生的香蕉香气弱、口感硬，可能需要放几天，增加库存和损耗；过熟到发酸、渗水、果肉腐烂的则不能用。采购时应明确要“适合烘焙的成熟度”，而不是只看便宜。\n- **价格要看综合成本**：便宜但偏生的香蕉，要算上催熟时间、占用空间、损耗和出品不稳定；便宜但过熟的，要算上挑拣、去皮损耗和报废率。真正划算的是**成熟度合适、到货稳定、损耗低**的香蕉。\n- **按用途分等级采购**：如果门店每天用量大，可以采购略生到刚熟的香蕉，分批催熟使用；同时少量采购即用型熟香蕉。不要把全部库存压在同一成熟度。\n- **实操标准**：采购时约定成熟度标准、到货时间、允许黑斑比例、拒收条件；到货后按成熟度分批管理，先进先出。价格谈判应在满足成熟度标准的前提下进行。\n\n一句话：**先定成熟度标准，再在合格供应商里比价；成熟度不合格的便宜货，对烘焙店往往更贵。**"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 57,
+    "completion_tokens": 320,
+    "total_tokens": 377,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 57
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

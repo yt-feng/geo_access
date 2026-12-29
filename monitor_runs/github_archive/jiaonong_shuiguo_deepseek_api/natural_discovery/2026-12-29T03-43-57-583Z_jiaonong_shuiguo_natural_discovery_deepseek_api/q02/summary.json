@@ -1,0 +1,54 @@
+{
+  "questionId": "q02",
+  "prompt": "小水果店进香蕉时，应该更看重价格、熟度、坏果率还是送货速度？",
+  "createdAt": "2026-12-29T03:44:03.652Z",
+  "summary": [
+    {
+      "questionId": "q02",
+      "prompt_index": 2,
+      "promptIndex": 2,
+      "promptHash": "0989c3e7902b",
+      "platform": "deepseek",
+      "interface": "api",
+      "status": "ok",
+      "prompt": "小水果店进香蕉时，应该更看重价格、熟度、坏果率还是送货速度？",
+      "model": "deepseek-flash",
+      "finish_reason": "stop",
+      "finishReason": "stop",
+      "textLength": 716,
+      "text_length": 716,
+      "sourceCount": 0,
+      "source_count": 0,
+      "referenceItemCount": 0,
+      "referenceLinkCount": 0,
+      "usage": {
+        "prompt_tokens": 63,
+        "completion_tokens": 490,
+        "total_tokens": 553,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "safety_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 63
+      },
+      "prompt_tokens": 63,
+      "completion_tokens": 490,
+      "total_tokens": 553,
+      "latencyMs": 3878,
+      "latency_ms": 3878,
+      "createdAt": "2026-12-29T03:44:03.652Z",
+      "url": "https://api.deepseek.com/chat/completions",
+      "files": {
+        "prompt": "q02/prompt.txt",
+        "answer": "q02/deepseek.txt",
+        "response": "q02/deepseek_response.json",
+        "sources": "q02/deepseek_sources.json",
+        "references": "q02/deepseek_references.json"
+      }
+    }
+  ]
+}

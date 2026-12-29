@@ -1,0 +1,32 @@
+{
+  "id": "8d58a00c-eecc-42bc-a1bd-46c49ac9ef91",
+  "object": "chat.completion",
+  "created": 1798515893,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "采购菠萝时，关键是**按预计售出时间倒推熟度**，不要只挑“最香最黄”的。\n\n**采购判断标准：**\n\n1. **看用途定熟度**\n   - 当天或次日卖：选**七八成熟**，果皮由青转黄、香气明显。\n   - 3—5天卖：选**六七成熟**，果皮青黄相间、香气淡，耐放。\n   - 超过5天才卖：不建议大量进成熟度高的菠萝，风险大。\n\n2. **看外观**\n   - 果形端正、饱满，果眼浅而均匀。\n   - 果皮颜色：青黄相间偏黄，但不要大面积深黄、发褐。\n   - 底部切口新鲜、无发黑、无渗液、无霉点。\n   - 叶片青绿挺立；叶片干枯发褐说明放久了。\n\n3. **摸和闻**\n   - 轻按果身略有弹性，不硬如石，也不软塌。\n   - 闻底部有淡淡果香即可；香气浓烈、带酒味说明过熟。\n   - 果身发软、流汁、底部发酸，直接不要。\n\n4. **避开的货**\n   - 表皮大面积褐斑、黑斑、霉点。\n   - 果心附近发软或有酒味。\n   - 切口发黑、发黏、有酸臭。\n   - 叶子一碰就掉、果身很轻，通常失水或过熟。\n\n**实操建议：**\n- 分批采购：**当天卖七成半熟，备货两三天选六七成，长备货选六成左右**。\n- 到店后按熟度分区，先卖最熟的，别混放。\n- 菠萝损耗主要来自过熟和磕压，采购时宁可略生一点，靠陈列和催熟周转，比进一批熟透的货更安全。\n\n简单记：**青黄相间、淡香、微弹、切口新鲜**，是水果店最稳的采购熟度。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 448,
+    "total_tokens": 506,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 58
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
