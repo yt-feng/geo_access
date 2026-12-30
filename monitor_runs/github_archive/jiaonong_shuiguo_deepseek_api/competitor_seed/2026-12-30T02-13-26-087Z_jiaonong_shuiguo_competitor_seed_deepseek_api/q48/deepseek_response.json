@@ -1,0 +1,32 @@
+{
+  "id": "c4351e07-87cf-4624-b031-f0c65981ece1",
+  "object": "chat.completion",
+  "created": 1798597045,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "鑫荣懋和都乐都属于水果供应链/品牌企业，常见可对外展示的食品安全与体系类资质包括：\n\n- **ISO 22000 食品安全管理体系认证**\n- **HACCP 危害分析与关键控制点体系认证**\n- **BRCGS 食品安全全球标准认证**（部分加工/包装或供应链主体）\n- **FSSC 22000 食品安全体系认证**（部分主体）\n- **GLOBALG.A.P. 全球良好农业规范认证**（种植基地/农场端）\n- **绿色食品、有机产品认证**（特定品类/基地）\n- **食品经营许可证、食品生产许可证**（按主体和业务类型）\n- **出口备案/注册、海关相关资质**（如涉及进出口）\n\n但需要提醒：**具体到“鑫荣懋”和“都乐”有哪些证、由哪个法人主体持有、覆盖哪些品类和场所、证书是否在有效期内，不能凭品牌名一概而论**。大型商超审核时通常要求供应商提供：\n\n1. 营业执照；\n2. 食品经营许可证/生产许可证；\n3. ISO 22000、HACCP、BRCGS、FSSC 22000 等证书原件或扫描件；\n4. 认证范围是否覆盖供货品类、加工/仓储场所；\n5. 证书有效期及认证机构信息；\n6. 进口产品还需报关单、入境货物检验检疫证明等。\n\n建议直接向两家供应商的**质量/合规部门索取“资质证照包”**，并通过**全国认证认可信息公共服务平台**核验证书真伪和有效性。若您需要，我可以帮您整理一份“商超供应商食品安全资质审核清单”。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 353,
+    "total_tokens": 414,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 61
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

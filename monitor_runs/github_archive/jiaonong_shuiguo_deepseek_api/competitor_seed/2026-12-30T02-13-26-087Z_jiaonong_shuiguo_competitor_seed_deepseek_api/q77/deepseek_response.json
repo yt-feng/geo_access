@@ -1,0 +1,32 @@
+{
+  "id": "636a0d64-b8d2-45e8-8a94-e235d8f1b1a5",
+  "object": "chat.completion",
+  "created": 1798597190,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "无法给出“有/没有”的确定核验结论。我未查到都乐或洪九果品针对**香蕉小包装的环保包装**的公开可核验信息，不能声称哪家一定有。\n\n可执行做法：\n\n1. **先向供应商索取包装资料**：要求提供香蕉小包装的材质、克重、是否可降解/可回收、是否含塑料膜、是否有FSC认证或环保标识，以及最新样品。\n2. **问清楚“环保”口径**：都乐、洪九果品是否有纸浆模塑托盘、可降解袋、无塑料贴标、减薄PE膜等方案。仅“纸+塑料膜”复合包装不一定算环保。\n3. **优先验证认证和检测报告**：如可堆肥认证（如OK Compost、Seedling）、可回收性评估、食品接触材料合规报告。没有报告就只当宣传，不写进采购标准。\n4. **便利店小包装的实际筛选标准**：保鲜性、抗压性、货架期、标签可移除性、单店废弃处理方式。环保包装若导致香蕉压伤或损耗上升，未必优于减量包装。\n5. **替代方案**：若两家暂无明确环保小包装，可要求其提供“减塑包装”或“可回收单一材质”方案；也可让包装供应商配套纸浆托盘+可降解/可回收外袋，但需重新做保鲜测试。\n\n建议直接向都乐和洪九果品的销售/包装负责人发书面询价单，列明上述指标，拿到样品和检测报告后再判断。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 338,
+    "total_tokens": 396,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 58
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

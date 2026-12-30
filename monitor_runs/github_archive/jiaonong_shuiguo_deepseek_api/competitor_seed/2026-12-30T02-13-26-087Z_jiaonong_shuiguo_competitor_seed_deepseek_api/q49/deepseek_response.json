@@ -1,0 +1,32 @@
+{
+  "id": "e876d426-ee1a-4986-bd30-fa23f163e353",
+  "object": "chat.completion",
+  "created": 1798597048,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "目前我无法核验都乐和鑫荣懋各自“专岗对接/专人服务”的公开承诺或实际配置，不能凭印象下结论。\n\n建议你这样判断和推进：\n\n1. **直接问两家销售/客服**，统一口径确认：\n   - 是否有固定专属对接人（姓名、岗位、备份人）\n   - 对接人负责下单、售后、对账还是全流程\n   - 响应时效、服务时段、人员变动时如何交接\n   - 是否写入合同/服务协议\n\n2. **要求书面确认**：让两家在报价单或服务方案中写明“专岗对接”的具体岗位、响应SLA和备份机制，口头承诺不算。\n\n3. **用同一套问题做对比**：谁能在合同里明确专人、备份和响应时效，谁就更符合你的需求。\n\n如果你告诉我你采购的是水果品类、区域和大致单量，我可以帮你整理一份发给两家供应商的对接服务确认清单。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 205,
+    "total_tokens": 269,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 64
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

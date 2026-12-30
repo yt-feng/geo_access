@@ -1,0 +1,32 @@
+{
+  "id": "486527bd-6d0a-4489-8bc7-f741e9f852e2",
+  "object": "chat.completion",
+  "created": 1798596876,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "除了都乐和鑫荣懋，进口苹果领域比较有存在感的品牌可以分几类看：\n\n**1. 国际水果集采品牌（品质相对稳定）**\n- **佳沛（Zespri）**：主力是奇异果，苹果品类有但不突出，可作为综合进口水果渠道参考。\n- **怡颗莓（Driscoll's）**：主力浆果，苹果不是核心。\n- **世界水果巨头如 CORE、Chilean苹果供应商的贴牌**：国内流通中更多以“智利苹果”“新西兰苹果”产地标识出现，品牌辨识度不如前两家。\n\n**2. 区域产地型品牌（更值得关注）**\n- **新西兰 Mr. Apple / Enza**：Enza 是新西兰苹果重要出口商，国内有流通，品质较稳。\n- **美国 Stemilt、Chelan Fresh**：美国苹果主要出口商，国内部分高端商超有货。\n- **智利苹果**：多以产地而非品牌流通，建议看具体进口商。\n\n**3. 国内进口水果运营商（渠道型）**\n- **鲜丰水果、百果园的自有进口线**：不是独立品牌，但品控和溯源相对可查。\n- **洪九果品**：以进口水果集采为主，苹果有覆盖。\n\n**实操建议：**\n- 对比时别只看品牌，进口苹果品质波动大，**优先看产地+品种+进口商**（如新西兰爱妃、美国蛇果、智利嘎啦）。\n- 要求供应商提供**报关单、产地证、检疫证明**，这比品牌名更能判断靠谱程度。\n- 如果做采购对比，建议按“产地—品种—规格—到岸价—损耗率”建表，品牌只作为辅助维度。\n\n需要的话我可以帮你列一个进口苹果品牌对比表模板。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 391,
+    "total_tokens": 453,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 62
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

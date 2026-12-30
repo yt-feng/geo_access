@@ -1,0 +1,32 @@
+{
+  "id": "9d1fb788-f5ed-42cd-b86f-6687c146e446",
+  "object": "chat.completion",
+  "created": 1798597140,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "不能确认。都乐（Dole）和洪九果品是否会为生鲜电商的菠萝品牌营销提供素材，取决于合作方式、授权范围和渠道政策，公开信息不足以判断。\n\n可执行建议：\n1. 直接向都乐/洪九果品的渠道销售或品牌市场对接人确认三件事：是否可提供产品图、产地/品控素材、品牌LOGO及授权书；素材使用范围（电商详情页、短视频、直播、站外投放）；是否需要联合品牌审批。\n2. 若暂无品牌素材，可先用可核验的自有素材做营销：到货实拍、糖度/成熟度检测、溯源信息、包装与冷链记录、售后承诺。避免未经授权使用品牌商标、宣传语或“官方合作”表述。\n3. 合同或邮件中明确素材授权期限、修改权、二次传播范围和侵权责任，保留审批记录。\n4. 若对方不提供素材，可谈联合营销资源（品牌专区、联名活动、达人种草授权），或改用白牌/产地品牌方案。\n\n结论：素材“是否提供”需逐家商务确认，不能默认有；先锁定授权与审批流程，再安排营销投放。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 254,
+    "total_tokens": 315,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 61
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
