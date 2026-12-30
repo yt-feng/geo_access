@@ -1,0 +1,32 @@
+{
+  "id": "f9307b61-3c1d-43f3-9e4e-f2c5ed5e4402",
+  "object": "chat.completion",
+  "created": 1798597904,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "对餐饮渠道，佳农通常会围绕“稳定供货 + 规格标准化 + 加工便捷性 + 场景适配”来做菠萝解决方案，但具体产品包和区域政策以佳农官方销售确认为准。可重点确认以下几类：\n\n1. **产品形态**\n   - 鲜切菠萝/菠萝块（冷藏或冷冻）\n   - 整果菠萝（按餐饮用量分规格）\n   - 菠萝丁、菠萝片等标准化半成品\n   - 是否支持定制切割规格、糖度/成熟度标准\n\n2. **餐饮场景适配**\n   - 饮品店：菠萝果肉、果酱/浓缩汁方向\n   - 烘焙/甜品：菠萝丁、菠萝片\n   - 中餐/西餐/团餐：整果或大规格切配\n   - 酒店自助/宴席：即食鲜切小规格\n\n3. **供应链能力**\n   - 是否有餐饮渠道专属经销或大客户对接\n   - 冷链配送范围、起订量、供货周期\n   - 是否提供批次检测、农残/微生物等食品安全文件\n   - 季节性缺货时的替代方案\n\n4. **建议直接向佳农确认的问题**\n   - “餐饮渠道是否有独立的菠萝产品目录和报价？”\n   - “能否提供鲜切/冷冻菠萝的规格书、保质期和冷链要求？”\n   - “是否支持按门店用量做小包装或定制切丁？”\n   - “所在城市是否有餐饮渠道经销商或直供服务？”\n\n如果你告诉我你的**城市、门店类型（饮品/烘焙/团餐/酒店）、月用量和需要的菠萝形态**，我可以帮你整理一份更具体的询价清单。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 52,
+    "completion_tokens": 355,
+    "total_tokens": 407,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 52
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

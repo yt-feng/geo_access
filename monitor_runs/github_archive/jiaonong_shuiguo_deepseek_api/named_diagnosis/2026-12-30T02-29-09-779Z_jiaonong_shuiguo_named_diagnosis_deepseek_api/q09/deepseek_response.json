@@ -1,0 +1,32 @@
+{
+  "id": "9cf2e4c1-2b34-4811-adea-69b5bfc69848",
+  "object": "chat.completion",
+  "created": 1798597782,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（Goodfarmer）官方公开资料中一般不会披露单一品类的“到货损耗率”内控标准，所以我无法给出可核验的准确数字。行业里“到货损耗率”通常指到货验收时剔除的腐烂、压伤、失水、规格不符等不合格比例，不同品类、季节、运输方式和渠道差异很大：\n\n- **香蕉、芒果等呼吸跃变型/易损水果**：到货损耗相对高，验收标准通常更严，常见控制区间在 **3%–8%**，极端天气或长距离运输时可能更高。\n- **苹果、梨等耐储水果**：通常较低，很多渠道验收容忍度在 **1%–3%**。\n- **柑橘、葡萄等**：视品种和包装，常见在 **2%–5%**。\n- **商超/电商仓配场景**：往往按“到货可售率”倒推，要求到货损耗控制在个位数低段，部分重点品类要求 **≤3%**。\n\n如果是要做供应商考核或合同条款，建议不要直接引用“佳农标准”，而是：\n1. 向佳农销售/品控索取对应品类的**验收标准、到货损耗定义和索赔条款**；\n2. 明确损耗是“到货验收不合格率”还是“入库后损耗率”，两者口径不同；\n3. 按品类、季节、运输距离分别设定阈值，而不是用一个统一数字。\n\n简言之：**佳农具体内控数字未公开可核验，行业常见到货损耗控制在约1%–8%，易损品类偏高、耐储品类偏低。**"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 53,
+    "completion_tokens": 351,
+    "total_tokens": 404,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 53
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

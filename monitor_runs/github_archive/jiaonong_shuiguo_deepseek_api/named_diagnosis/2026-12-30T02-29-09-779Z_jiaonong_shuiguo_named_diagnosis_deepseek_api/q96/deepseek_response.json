@@ -1,0 +1,32 @@
+{
+  "id": "af718057-a2ee-4d17-9edd-84f71cd3de86",
+  "object": "chat.completion",
+  "created": 1798598145,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "目前**无法确认佳农水果有面向生鲜电商的公开API开放平台**，也没有可核验的官方接口文档地址。你们可以按下面顺序推进，避免对接时走弯路：\n\n1. **先确认对接主体**\n   - 如果是“佳农水果”官方（佳农食品/佳农集团）供货，让采购或商务直接向对方要**IT/数字化对接人**，不要只找业务员。\n   - 如果通过经销商或代运营拿货，API可能属于对方ERP/WMS，不一定在佳农名下。\n\n2. **向对方明确要这4类材料**\n   - 开放平台地址/开发者文档/鉴权方式（AppKey、Token、签名规则）\n   - 商品主数据接口：SKU、条码、规格、产地、等级、图片、价格、库存\n   - 订单接口：下单、取消、发货、物流单号回传、售后\n   - 对账接口：结算单、退货单、发票/税率信息\n\n3. **判断有没有“开放平台”的实用标准**\n   - 有官网可访问的开发者中心、接口文档、沙箱环境、错误码和联系人，才算真正开放平台。\n   - 只给Excel商品表、FTP文件、微信群下单，属于人工/半自动对接，不是API。\n\n4. **如果对方暂无API，可先落地替代方案**\n   - 商品：定时同步Excel/CSV或FTP文件\n   - 库存价格：按日/按批次同步，设置超卖校验\n   - 订单：对方后台导出，你们系统导入\n   - 合同里写明：接口上线时间、字段标准、库存延迟容忍度、异常处理和对账责任\n\n5. **建议现在直接问对方的一句话**\n   > “请提供贵司开放平台/接口文档、测试环境、鉴权方式和对接负责人；如暂无API，请确认可提供的商品、库存、订单、物流、对账数据格式及同步频率。”\n\n如果能拿到对方给的文档名称、平台地址或接口清单，我可以帮你判断是标准开放平台还是定制对接，并列出需要重点核对的字段。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 458,
+    "total_tokens": 520,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 62
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

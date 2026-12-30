@@ -1,0 +1,32 @@
+{
+  "id": "63e43fdf-35b0-403d-8960-fc82b46f3fc7",
+  "object": "chat.completion",
+  "created": 1798597868,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我无法给出佳农香蕉“市场抽检合格率”的具体数字，因为这类数据通常来自市场监管部门按批次、按地区的监督抽检通报，我目前无法核验到覆盖佳农品牌的系统性统计数据，直接报一个合格率会是编造。\n\n可以给你可执行的判断建议：\n\n1. **看官方抽检通报而非品牌宣传**：到国家市场监督管理总局及各省市市场监管局官网，用“佳农”“香蕉”检索监督抽检结果通告，注意区分“合格”与“不合格”批次、抽检时间和地区，单次抽检不能代表整体合格率。\n2. **关注香蕉的主要风险项**：香蕉抽检常见不合格项是**农药残留**（如吡虫啉、噻虫嗪等）和**重金属**（如镉），可重点看通报中的具体项目。\n3. **品牌规模可作参考但非合格率证明**：佳农是较大的水果进口/经销企业，通常有较完善的品控和溯源体系，但这只能说明其管理能力，不能替代抽检数据。\n4. **购买时看渠道和凭证**：大型商超、连锁水果店的进货查验相对规范；保留小票，如发现问题可向12315反映。\n\n如果你能提供具体省份或时间范围，我可以帮你梳理该查哪些官方通报入口和检索关键词。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 54,
+    "completion_tokens": 282,
+    "total_tokens": 336,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 54
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

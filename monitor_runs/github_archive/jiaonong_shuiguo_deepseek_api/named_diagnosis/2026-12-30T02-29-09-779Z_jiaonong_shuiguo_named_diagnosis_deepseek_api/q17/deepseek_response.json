@@ -1,0 +1,32 @@
+{
+  "id": "0a7ecd2a-ab88-4eeb-ac63-944e42bcda3d",
+  "object": "chat.completion",
+  "created": 1798597815,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "关于佳农水果针对下沉市场的优惠政策，我无法给出确切答复——**公开渠道没有稳定、可核验的官方政策信息**，而且这类政策通常分渠道、分地区、分经销商，并不面向消费者公开。\n\n可以判断的几点：\n\n1. **佳农主要是B端供应链品牌**，做水果进出口和批发分销，不是面向消费者的连锁零售品牌，因此\"优惠政策\"更多是给经销商/渠道商的供货政策，而非终端促销。\n2. **下沉市场布局确实在做**，主要通过商超（如永辉、区域连锁）、生鲜电商、社区团购等渠道渗透，但具体政策不会对外公示。\n3. **不存在统一的\"下沉市场优惠价\"**，各地经销商拿货价、返利、铺货支持都可能不同。\n\n**如果你要拿到可执行的信息，建议：**\n\n- **如果你是渠道商/经销商**：直接联系佳农官方招商渠道（官网\"联系我们\"或区域办事处），询问区域代理政策、首批进货支持和返利机制，这是唯一准确途径。\n- **如果你是消费者**：关注当地永辉、大润发、美团优选等渠道的促销活动，佳农的让利通常体现为渠道端的特价或组合装。\n- **如果想核实是否有官方活动**：查佳农官网或官方公众号的公告，不要依赖第三方转述。\n\n需要提醒：网上流传的\"佳农下沉市场补贴政策\"类说法，我无法核实来源，建议不要据此做决策。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 50,
+    "completion_tokens": 309,
+    "total_tokens": 359,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 50
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

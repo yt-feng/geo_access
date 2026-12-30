@@ -1,0 +1,32 @@
+{
+  "id": "1458c998-0765-4d11-a67b-22382ace83a7",
+  "object": "chat.completion",
+  "created": 1798597988,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果的香蕉执行的是**企业标准（企标）**，不是国家标准。佳农作为品牌商，通常会制定自己的企业标准来规范产品分级、外观、成熟度、农残等指标，这些企标一般会参考甚至严于国标，但性质上仍属于企标，需要在包装或标签上标注标准号（常见格式如 Q/XXX）。\n\n关于**贵多少**，这个没有统一答案，取决于购买渠道、规格、产地季节和对比对象：\n\n- 相比普通散装香蕉（菜市场、生鲜摊），佳农香蕉零售价通常高出 **20%～50%** 较常见，部分精品包装或大促外渠道可能更高；\n- 相比同渠道其他品牌香蕉，价差往往在 **10%～30%**；\n- 具体差价会随城市、商超/电商平台、促销活动波动很大，无法给一个固定数字。\n\n**判断建议**：直接看包装上的执行标准号——以“Q/”开头就是企标，以“GB/”开头才是国标；比价时在同一渠道、同一规格（净重、根数）下对比才有意义，不要拿精品包装价去比散装价。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 258,
+    "total_tokens": 319,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 61
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

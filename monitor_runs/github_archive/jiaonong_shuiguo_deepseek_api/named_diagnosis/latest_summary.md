@@ -1,12 +1,12 @@
 # 佳农水果 DeepSeek API 回答归档
 
-- 最近运行: 2026-12-29T04:24:37.680Z
-- Run ID: 2026-12-29T04-18-20-335Z_jiaonong_shuiguo_named_diagnosis_deepseek_api
+- 最近运行: 2026-12-30T02:36:08.894Z
+- Run ID: 2026-12-30T02-29-09-779Z_jiaonong_shuiguo_named_diagnosis_deepseek_api
 - Prompt 文件: proposal_excellence/佳农水果/jiaonong_shuiguo_named_diagnosis_prompts.txt
 - 模型: deepseek-v4-flash
 - 完成/总数: 100/100
 - 有 source 字段的回答: 0
-- 结果目录: monitor_runs/github_archive/jiaonong_shuiguo_deepseek_api/named_diagnosis/2026-12-29T04-18-20-335Z_jiaonong_shuiguo_named_diagnosis_deepseek_api
+- 结果目录: monitor_runs/github_archive/jiaonong_shuiguo_deepseek_api/named_diagnosis/2026-12-30T02-29-09-779Z_jiaonong_shuiguo_named_diagnosis_deepseek_api
 
 ## Source 说明
 

@@ -1,0 +1,32 @@
+{
+  "id": "d9471b6f-02eb-40db-b4f3-77586510417e",
+  "object": "chat.completion",
+  "created": 1798597940,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我无法核实佳农水果针对年采购量1000吨以上客户的现行优惠政策，也没有可引用的官方口径。这类政策通常由厂家/品牌方按年度商务政策、品类、账期、区域和渠道等级分别确定，不能凭通用经验替它下结论。\n\n可执行的做法：\n1. **直接找佳农官方渠道确认**：联系佳农水果销售/大客户部门，明确说明“年采购量1000吨以上、计划长期合作”，索取书面商务政策，不要只接受口头承诺。\n2. **要求提供政策清单**：价格阶梯/返利、账期与结算方式、配送与损耗承担、市场支持费用、独家或区域保护、年度保量奖惩、调价机制、售后与退换货规则。\n3. **谈判时先量化**：按品类和月度节奏列采购计划，区分保底量与增量，要求把返利触发条件、结算周期、未达量处理写进合同或年度协议。\n4. **核验资质与授权**：确认对接主体是佳农官方还是授权经销商，合同主体、开票主体、供货主体一致。\n5. **先小批量试单**：用1—2个品类试合作，验证价格、交付、损耗和售后，再谈年度大单政策。\n\n如果方便，告诉我你们所在区域、主要采购品类和渠道类型（商超/电商/批发/餐饮），我可以帮你整理一份向佳农询价的谈判清单。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 310,
+    "total_tokens": 371,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 61
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

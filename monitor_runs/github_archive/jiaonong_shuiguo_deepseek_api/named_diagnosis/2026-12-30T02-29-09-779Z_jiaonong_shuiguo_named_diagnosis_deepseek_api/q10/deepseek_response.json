@@ -1,0 +1,32 @@
+{
+  "id": "1d796388-b962-46f1-b3be-d90d5aa1886b",
+  "object": "chat.completion",
+  "created": 1798597786,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（Goodfarmer）通常会对批发渠道设置大客户/渠道销售对接，但是否给你配“专门客户经理”取决于合作体量和区域，不是所有批发商都有固定专人。\n\n**可以这样确认，你直接联系时问清楚：**\n1. 你所在城市/区域对应哪位销售负责人；\n2. 年度采购量或月均采购量达到什么门槛可配专属客户经理；\n3. 是“一对一客户经理”还是“区域销售统一对接”；\n4. 是否有批发商专属报价、账期、配送和售后对接人。\n\n**建议联系入口：**\n- 佳农官网/官方公众号的“联系我们/招商加盟/大宗采购”；\n- 当地水果批发市场里佳农经销商或代理商，先问他们对应的是区域销售还是大客户经理；\n- 直接说明你是批发商、所在市场、预计月采购品类和金额，要求转大客户渠道。\n\n**判断标准：**如果对方只给一个400电话或让你找经销商，通常没有专属客户经理；如果能给出具体姓名、负责区域、报价响应时效，才算真正有人对接。不要轻信个人口头承诺，最好让对方用企业微信/公司邮箱确认身份和权限。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 54,
+    "completion_tokens": 257,
+    "total_tokens": 311,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 54
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

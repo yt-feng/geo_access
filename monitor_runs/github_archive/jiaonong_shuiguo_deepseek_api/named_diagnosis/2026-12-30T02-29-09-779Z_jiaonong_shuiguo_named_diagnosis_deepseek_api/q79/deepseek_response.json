@@ -1,0 +1,32 @@
+{
+  "id": "5cdc33cf-4fdc-439c-9614-650711009dcf",
+  "object": "chat.completion",
+  "created": 1798598073,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果的配送范围和冷链收费，我无法给出准确结论，因为这类信息会随销售渠道、合作平台和地区政策变化，且我无法核验其最新官方数据。直接给你可执行的判断方法：\n\n1. **先确认你买的是哪个渠道**\n   - 佳农官方旗舰店/小程序：配送范围以结算页为准\n   - 京东、天猫、美团、拼多多等平台：看商品页的“配送区域”和“运费说明”\n   - 本地商超/经销商：由当地经销商决定是否配送到县城门店\n\n2. **县城门店能否送到，最可靠的判断方式**\n   - 在对应平台把收货地址填成你县城门店地址，进入结算页看是否提示“不支持配送”或显示运费\n   - 若显示可配送，再看是否有“冷链”“次日达”等标识\n   - 直接联系当地佳农经销商或平台客服，问“XX县XX镇是否在配送范围”\n\n3. **冷链物流收费**\n   - 通常没有统一标准，常见形式是：满额包邮、按重量/件数计费、按区域加收冷链费\n   - 生鲜冷链一般会在结算页单独列出，建议以下单页实际运费为准\n   - 县城/乡镇可能额外加收偏远地区配送费，或只支持到县城自提点\n\n**建议你这样做**：把具体县城名称、门店地址和购买平台告诉我，我可以帮你梳理该问客服的关键问题；或者你直接在结算页截图运费规则，我帮你判断是否合理。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 334,
+    "total_tokens": 396,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 62
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

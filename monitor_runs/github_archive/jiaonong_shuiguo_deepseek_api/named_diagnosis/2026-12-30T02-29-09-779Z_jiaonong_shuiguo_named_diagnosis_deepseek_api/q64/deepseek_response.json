@@ -1,0 +1,32 @@
+{
+  "id": "04a8968d-0766-46cd-ae0a-bde7e39d7b7b",
+  "object": "chat.completion",
+  "created": 1798598008,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我无法确认这个数据是否为2025年的，也无法给出可靠的增长率——我无法核验该来源，不能凭推测编造年份或同比数据。\n\n建议你按以下方式核实：\n\n1. **找原始出处**：看“11.4万吨”这句出自哪份材料（企业新闻稿、行业报告、海关统计、媒体报道），确认发布主体和统计口径是“进口量”还是“销售量/采购量”。\n2. **核对统计年度**：进口量一般以海关年度数据为准，文中应明确写“2024年全年”或“2025年1—X月”；若只写“去年”“今年”，需结合发布日期判断。\n3. **问增长率需同口径对比**：要增长率，必须有上一年同口径数据（如2024年 vs 2023年，或2025年上半年 vs 2024年上半年），否则无法计算。\n4. **权威核验渠道**：中国海关总署统计数据（可查HS编码080430菠萝鲜或干）、佳农集团年报/招股书（若上市或披露过）、中国食品土畜进出口商会等行业组织报告。\n\n如果你把原文截图或完整句子发我，我可以帮你判断它更可能对应哪个统计年度、以及需要补充哪些数据才能算增长率。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 266,
+    "total_tokens": 330,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 64
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

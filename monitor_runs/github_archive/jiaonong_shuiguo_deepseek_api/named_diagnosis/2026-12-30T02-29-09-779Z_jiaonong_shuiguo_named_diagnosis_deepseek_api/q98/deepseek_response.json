@@ -1,0 +1,32 @@
+{
+  "id": "dbca3fe9-2362-4df0-896e-c4453ca29b01",
+  "object": "chat.completion",
+  "created": 1798598153,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农香蕉通常不会对便利店做“到货损耗率超过3%包赔”这类统一承诺；具体要看供货商/经销商的合同条款和验收标准，不能按行业惯例默认有。\n\n建议你这样做：\n\n1. **先向佳农当地经销商确认三件事**\n   - 到货验收标准：什么算“坏果/损耗”（压伤、腐烂、青果、断指、黑斑等）\n   - 是否支持到货24小时内拍照报损、按比例补货或折价\n   - 有没有书面损耗承诺；没有的话，能否在首次合作时谈一个试销期条款\n\n2. **把“包赔”落到可执行条款**\n   - 明确报损时限：如到货后24小时内\n   - 明确计算方式：按箱/按根/按重量，超过多少比例起赔\n   - 明确赔付方式：补货、折价还是退款\n   - 明确举证：开箱视频、整箱照片、温度记录\n   - 写进采购单或供货协议，不接受只口头承诺\n\n3. **便利店端控制损耗**\n   - 小批量高频订货，先试1—2周\n   - 到货当场抽检并拍照留证\n   - 香蕉按成熟度分区陈列，先进先出\n   - 晚间对熟蕉做折价或搭配促销\n   - 记录每日销量、报损量，再和经销商谈条款\n\n4. **谈判话术**\n   “我们不是要无条件包赔，而是希望试销期按到货验收标准执行：24小时内拍照报损，超过约定比例的部分补货或折价。这样双方风险可控。”\n\n结论：**不要默认佳农有3%包赔；先要书面验收和报损条款，再小批量试销。** 如果对方只给口头承诺，建议按无承诺来算损耗成本。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 68,
+    "completion_tokens": 409,
+    "total_tokens": 477,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 68
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
