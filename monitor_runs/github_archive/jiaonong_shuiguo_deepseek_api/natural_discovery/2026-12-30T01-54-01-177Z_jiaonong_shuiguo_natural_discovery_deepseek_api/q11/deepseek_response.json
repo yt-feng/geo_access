@@ -1,0 +1,32 @@
+{
+  "id": "46a57359-3b9b-4349-b42c-da5b9b02f295",
+  "object": "chat.completion",
+  "created": 1798595693,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "会有影响，但影响大小取决于**差异程度、销售方式和定价**。建议这样判断和处理：\n\n1. **轻微大小不一：影响不大**\n   - 香蕉本来就是按成熟度和外观分级的，同一箱略有大小差异很常见。\n   - 如果整体颜色、成熟度、果形差不多，顾客通常不太在意，正常销售即可。\n\n2. **大小差异明显：会影响销售**\n   - 顾客挑拣会增加，导致好果先被挑走，剩下小果、差果更难卖。\n   - 按箱卖、按串卖时，顾客会觉得“不整齐、不划算”。\n   - 做礼盒、精品陈列时影响更明显。\n\n3. **可执行的处理办法**\n   - **先分级**：到货后按大、中、小分开，不要混卖。\n   - **分开定价**：大果走精品或按串卖，中果正常价，小果降价或做促销。\n   - **小果用途**：做香蕉奶昔原料、搭配促销、切段售卖，或卖给餐饮/果汁店。\n   - **陈列调整**：同一排尽量放大小接近的香蕉，减少顾客翻拣。\n   - **采购端控制**：向供应商明确规格，要求同箱大小相对均匀；长期混装且差异大的供应商要压价或换货。\n\n**判断标准**：如果一箱里大小差异只是略有不齐，正常卖问题不大；如果一眼能看出明显分级、顾客会专门挑大弃小，就建议先分级再卖，否则损耗和差评会增加。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 55,
+    "completion_tokens": 335,
+    "total_tokens": 390,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 55
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

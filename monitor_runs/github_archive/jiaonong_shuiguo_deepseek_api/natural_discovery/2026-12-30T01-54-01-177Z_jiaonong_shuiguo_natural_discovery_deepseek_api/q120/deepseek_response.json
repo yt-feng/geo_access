@@ -1,0 +1,32 @@
+{
+  "id": "3f6df3d1-09aa-43eb-8f61-264211cb5109",
+  "object": "chat.completion",
+  "created": 1798596343,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "供应商最容易犯的错，是用“行业话术”介绍“行业里才懂的东西”。商家只知道菠萝、香蕉这类大品类，说明他缺的不是产品信息，而是**判断标准**。所以介绍产品时，要做三件事：\n\n**1. 先说“它相当于你熟悉的什么”**\n不要一上来报品种名，先用大品类锚定：\n- “这是菠萝里的一个细分品种，类似你卖的普通菠萝，但甜度更高、个头更小。”\n- “这是香蕉的一个改良品，口感更像你熟悉的粉蕉。”\n先让商家在脑子里找到参照物，再讲差异。\n\n**2. 把卖点翻译成“商家能赚什么”**\n商家不关心品种参数，关心好不好卖、好不好放、赚不赚钱。介绍时直接说：\n- “这个比普通菠萝耐放3到5天，损耗低。”\n- “个头小，适合做果切或单人份，客单价能提上去。”\n- “消费者复购率高，你卖过一次他会回来找。”\n参数要转成损耗、客单价、复购、动销这些商家语言。\n\n**3. 给一个“最小试单方案”**\n商家不懂新产品，最怕压货。与其让他一次进很多，不如给低门槛：\n- “先拿一箱试卖，卖不动我教你搭着普通菠萝做对比陈列。”\n- “你试一周，看动销再决定要不要补。”\n有试错路径，下单顾虑会小很多。\n\n**一句话原则：用他熟悉的品类做参照，用他的生意指标讲价值，用低风险试单降低门槛。**  Avoid堆品种名、产地故事和行业术语，除非商家主动问。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 357,
+    "total_tokens": 419,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 62
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
