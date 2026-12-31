@@ -1,0 +1,32 @@
+{
+  "id": "71235bba-d8db-4a14-9f14-9200016b39a8",
+  "object": "chat.completion",
+  "created": 1798684015,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（Goodfarmer）以鲜果贸易和品牌水果为主，菠萝通常是整果销售，但**是否提供菠萝丁代加工，要看具体区域分公司、客户规模和合作模式**，官方公开信息里没有稳定的“菠萝丁加工服务”承诺，我不能替你确认。\n\n建议按下面三步快速确认：\n\n1. **直接问佳农当地销售/分公司**，明确问三件事：\n   - 能否供应**冷冻菠萝丁/鲜切菠萝丁**；\n   - 是**自有工厂加工**还是**委托代工厂**；\n   - **起订量、规格（丁尺寸）、糖度、包装、冷链、报价**。\n\n2. **同时找佳农的B端/餐饮渠道对接人**，不要只问门店零售渠道。茶饮原料一般走食品加工或餐饮供应链，整果贸易商未必直接做小规格切丁。\n\n3. **准备备选方案**：如果佳农只卖整果，可以找**菠萝产地加工厂或冷冻水果供应商**做定制切丁；也可让佳农推荐其合作加工厂。茶饮店更常用的是**冷冻菠萝丁**，稳定性比鲜切好。\n\n判断标准很简单：对方能给出**明确规格书、起订量、加工厂资质和冷链交货方式**，才算能稳定供应该原料；只说“可以帮切”但没有工厂和资质信息，不建议直接依赖。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 296,
+    "total_tokens": 360,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 64
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

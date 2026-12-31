@@ -1,0 +1,32 @@
+{
+  "id": "aef92834-e750-41c2-b76b-d7b7c9f61689",
+  "object": "chat.completion",
+  "created": 1798683852,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果的配送时效取决于**销售渠道、收货地区、商品类型和下单时间**，没有一个统一固定的“下单后多久到”。常见情况如下：\n\n1. **京东自营/京东到家等平台**\n   - 通常标示“次日达”“当日达”或“小时达”，具体以商品页和结算页显示的预计送达时间为准。\n   - 京东自营生鲜一般按配送区域承诺时效，偏远地区会延长。\n\n2. **佳农官方旗舰店/天猫、抖音等电商**\n   - 多数为产地仓或区域仓发货，常见承诺是**48小时内发货**，物流运输一般再需**2—5天**，偏远地区更久。\n   - 水果类商品有时会因成熟度、天气、节假日或预售而延迟发货。\n\n3. **商超、社区团购、美团/饿了么等即时零售**\n   - 通常按门店配送范围承诺**30分钟—数小时送达**，以实际门店和平台显示为准。\n\n4. **影响时效的关键因素**\n   - 是否预售/产地直发；\n   - 收货地址是否在配送范围内；\n   - 下单是否在截单时间前；\n   - 节假日、恶劣天气、疫情等不可控因素。\n\n**最准确的判断方法**：在你要下单的具体平台商品页查看“预计送达”“发货时间”或“配送说明”，结算页通常会显示预计到达时间；若页面未明确，直接咨询店铺客服并提供收货城市，让其确认发货仓和时效。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 55,
+    "completion_tokens": 322,
+    "total_tokens": 377,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 55
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

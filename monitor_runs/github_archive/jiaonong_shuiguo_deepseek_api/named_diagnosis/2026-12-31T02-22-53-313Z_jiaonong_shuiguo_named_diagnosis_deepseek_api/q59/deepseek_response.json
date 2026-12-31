@@ -1,0 +1,32 @@
+{
+  "id": "3841f3d0-a1c8-4cd6-9b6f-997a69b2808f",
+  "object": "chat.completion",
+  "created": 1798684019,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果的香蕉执行标准需要分情况看：\n\n1. **标准性质**：佳农作为企业，其自有产品标准通常是**企业标准（企标）**，但香蕉作为农产品/食品，必须同时符合**国家标准（国标）**的强制性要求（如农残、污染物限量等）。所以常见情况是“**国标兜底 + 企标/内控标准更严**”，而不是二选一。具体以包装标签上标注的“执行标准号”为准：标 `GB` 开头是国标，标 `Q/` 开头是企标。\n\n2. **贵多少**：没有统一固定差价。佳农香蕉通常比普通散装香蕉贵 **约20%–50%**，具体取决于渠道（商超/电商/批发）、规格（单根/整把/礼盒）、产地和季节。实际可比价建议按“每500克单价”对比同渠道同期普通香蕉。\n\n**可执行建议**：看包装背面“执行标准”一栏确认是 GB 还是 Q/；比价时统一折算成元/500g，避免被规格和包装溢价误导。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 246,
+    "total_tokens": 307,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 61
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "1aab2c0e-b5a3-4bdb-b95a-2a3bbaf98791",
+  "object": "chat.completion",
+  "created": 1798683900,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果有做礼品团购的水果礼盒，但具体款式和团购政策以当地经销商或官方渠道为准。\n\n可执行建议：\n1. **确认渠道**：优先联系佳农官方客服/当地经销商，询问“团购礼盒”是否有现货、起订量和配送范围。\n2. **常见方向**：佳农礼盒通常围绕香蕉、凤梨、奇异果、车厘子等单品或组合装；团购更常见的是按预算定制的组合礼盒。\n3. **询价要点**：报清数量、预算、收货城市、是否需要发票、是否要印企业logo/贺卡、配送是否分地址。\n4. **比价与验货**：要求提供礼盒实拍、规格净重、产地/等级、保质期和破损赔付规则，避免只看“礼盒”名称。\n\n如果你告诉我所在城市、采购数量和预算，我可以帮你整理一份向佳农询价的话术清单。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 53,
+    "completion_tokens": 203,
+    "total_tokens": 256,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 53
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

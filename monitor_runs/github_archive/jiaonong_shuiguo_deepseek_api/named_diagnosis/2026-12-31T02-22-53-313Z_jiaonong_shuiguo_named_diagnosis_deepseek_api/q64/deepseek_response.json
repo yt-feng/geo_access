@@ -1,0 +1,32 @@
+{
+  "id": "ea14b2d0-9639-470d-9a4a-cc3da640f283",
+  "object": "chat.completion",
+  "created": 1798684037,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "目前没有办法核验这条数据的年份和增长率，因此不能确认“11.4万吨”是否是2025年的数据，也不能给出增长率。\n\n可这样判断：\n- 如果来源只写“佳农水果菠萝进口量11.4万吨”，没有明确标注年份，不能默认为2025年。\n- 增长率必须知道**同一口径的上一年进口量**才能算；若没有基期数据，无法计算。\n- 建议查佳农官网/年报/新闻稿原文，或海关总署、行业白皮书等原始出处，确认三要素：**统计年份、统计口径（进口量/销量/采购量）、同比基期**。\n\n如果方便，把原文截图或前后句发我，我可以帮你判断这句话是否明确指向2025年，以及能否从中算出增长率。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 167,
+    "total_tokens": 231,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 64
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

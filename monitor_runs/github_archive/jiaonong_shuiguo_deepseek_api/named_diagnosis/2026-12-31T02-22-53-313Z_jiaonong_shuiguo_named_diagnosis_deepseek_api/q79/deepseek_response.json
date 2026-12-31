@@ -1,0 +1,32 @@
+{
+  "id": "50b0202a-9a52-491a-8690-c46dbd7c2335",
+  "object": "chat.completion",
+  "created": 1798684101,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "关于佳农水果的配送范围、县城门店是否可达以及冷链收费标准，我无法给出确切答案——这些信息需要以佳农官方渠道的实时政策为准，我不能凭推测代答。\n\n可以按以下方式快速确认：\n\n1. **查官方渠道**\n   - 佳农官网/官方微信公众号/小程序中的“配送范围”“服务城市”说明；\n   - 若你是门店采购或加盟商，直接联系佳农当地销售/客服，问“是否覆盖你所在县城、起送量、配送频次”。\n\n2. **确认县城能否送到，重点问三件事**\n   - 收货地址是否在冷链直配范围内（很多品牌只到地级市或部分县城）；\n   - 是否支持“到县城门店”而非仅到市区仓库；\n   - 最小起订量/整车或拼车要求（县城门店常因量小被要求自提或拼车）。\n\n3. **冷链收费通常按以下方式计价，需向佳农确认适用哪一种**\n   - 按重量/件数加收冷链费；\n   - 按里程或区域加价（县城可能属于偏远加价区）；\n   - 整车/拼车运费单独报价；\n   - 是否含卸货、上楼、温控记录等附加费；\n   - 是否有免运费门槛或月度结算政策。\n\n建议你直接向佳农客服提供“县城名称+门店地址+预计每次订货量”，让对方给出是否配送和运费报价，这样最准确。如果你告诉我所在省份和县城，我也可以帮你梳理向客服提问的清单。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 331,
+    "total_tokens": 393,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 62
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

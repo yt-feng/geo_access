@@ -1,0 +1,32 @@
+{
+  "id": "416663a2-9a3a-4af2-b5ac-e2914fbc42e1",
+  "object": "chat.completion",
+  "created": 1798684056,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（Goodfarmer）确实有面向餐饮/烘焙渠道的菠萝原料产品线，常见形态包括鲜切菠萝片、菠萝丁/块、菠萝果肉碎等，也支持按客户需求做规格定制。不过具体到某一规格（如片厚、块径、装箱量、是否冷冻、是否真空/充氮、糖度标准）是否在售，需要以官方最新产品目录或业务对接为准。\n\n给你几个可操作的判断步骤：\n\n1. **明确用途再定规格**：饮品/现制茶饮一般用菠萝丁或果肉碎（冷冻或常温无菌袋装）；披萨、烘焙常用菠萝片/丁；中式热菜或自助餐可能用大块或整果切半。不同用途对应的规格线不一样。\n\n2. **直接问佳农餐饮渠道业务**：佳农有餐饮/工业客户事业部，可通过官网“联系我们”或区域经销商询价，明确说明：月需求量、所需形态（片/丁/碎）、尺寸公差、包装形式（冷冻IQF、真空袋、马口铁/桶装）、糖度与固形物要求、是否要无添加/清洁标签。\n\n3. **确认“定制”的边界**：通常定制指规格尺寸、包装、糖度分级、加工方式可调；但起订量（MOQ）较高，小批量餐饮门店更适合走经销商现货规格，而非工厂直定。\n\n4. **可先要样品和规格书**：向业务索要产品规格书（Spec Sheet）和样品，重点核验：原料品种（如金钻/巴厘）、可溶性固形物、pH、微生物指标、解冻失水率、保质期与储运条件。\n\n如果你告诉我具体场景（比如茶饮店、连锁披萨、中央厨房）和预估月用量，我可以帮你把询价时该问的规格参数列成一份清单。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 402,
+    "total_tokens": 461,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 59
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

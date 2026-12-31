@@ -1,0 +1,32 @@
+{
+  "id": "38bb8088-c1f1-4b54-b05a-02b513bfb6a0",
+  "object": "chat.completion",
+  "created": 1798684070,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "目前没有可靠依据能确认佳农（Goodfarmer）是否提供“去皮切块”的定制加工服务。佳农主营鲜果贸易与分销，产品形态以整果、鲜切果盒等为主；是否接受餐饮客户按需定制去皮切块、起订量多少、能否稳定供货，需直接向佳农官方渠道核实。\n\n建议这样做：\n\n1. **直接联系佳农官方**：通过佳农官网/官方客服或当地经销商，明确问三件事：\n   - 是否提供菠萝去皮切块的代加工/定制切配服务；\n   - 最小起订量、加工规格（块型、大小）、包装形式；\n   - 冷链配送频次与到店价格。\n\n2. **确认食品安全与资质**：若对方提供切配服务，要求查看其加工场所的食品生产/经营许可、清洗消毒流程和保质期标注，鲜切果属于高风险品类，必须冷链运输。\n\n3. **备选方案**：若佳农不提供定制切配，可考虑：\n   - 采购佳农整果，在店内自行去皮切块（需办理相应食品经营许可并做好操作规范）；\n   - 找本地有资质的鲜切水果加工厂代加工，原料仍用佳农菠萝；\n   - 直接采购佳农或其它品牌的鲜切菠萝产品（规格可能固定，未必完全符合你的块型需求）。\n\n结论：**能否提供加工服务无法凭现有信息确定，应以佳农官方答复为准；同时提前评估自切或本地代加工的合规与成本。**"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 331,
+    "total_tokens": 398,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 67
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

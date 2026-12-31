@@ -1,0 +1,32 @@
+{
+  "id": "343d7ba5-705d-40eb-9443-9f98378cc789",
+  "object": "chat.completion",
+  "created": 1798684149,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（Goodfarmer）确实有冷冻菠萝产品线，但**冷冻菠萝丁的具体规格我不能替你核实**——佳农不同渠道、不同批次的产品规格会有差异，我不确定你所在的采购渠道当前供应的是哪一款。\n\n**能确认的：**\n- 佳农是菠萝进口和加工的主要品牌之一，产品包括鲜果、冷冻菠萝块/丁等，但没有公开的我可核验的统一规格表。\n- 加工用冷冻菠萝丁常见规格大致是 10×10mm、15×15mm、20×20mm 几档，包装多为 1kg/袋 或 10kg/箱，**但这是行业通用情况，不代表佳农的实际报价规格**。\n\n**建议你直接这样确认（可执行）：**\n1. 联系佳农官方渠道（官网/官方客服/区域经销商），明确问三件事：① 是否有冷冻菠萝丁（区别于冷冻菠萝块）；② 丁的尺寸和糖度/固形物指标；③ 最小起订量和包装规格。\n2. 索要**产品规格书 + 第三方检测报告**（重点看可溶性固形物、微生物、添加剂/糖水浸泡情况）。\n3. 要**样品试做**：茶饮店对菠萝丁的颗粒完整度、是否加糖、解冻出水率很敏感，先小样测试再定。\n4. 注意区分：冷冻菠萝丁分「原味速冻（IQF）」和「糖水浸泡」两类，前者更适合做茶饮配料，后者出水和甜度会影响配方。\n\n如果你告诉我你所在城市和月用量，我可以帮你判断该走佳农直供还是本地冷冻果经销商更合适。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 359,
+    "total_tokens": 421,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 62
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
