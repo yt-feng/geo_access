@@ -1,0 +1,32 @@
+{
+  "id": "31d9fd29-d4d0-48b5-9a32-9a1de9fd39d2",
+  "object": "chat.completion",
+  "created": 1798683151,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "都乐（Dole）和鑫荣懋（Joy Wing Mau）在香蕉品类上的品牌知名度，要分**消费者端**和**渠道/行业端**来看：\n\n- **消费者端：都乐明显更高**。都乐是全球性果蔬品牌，进入中国市场较早，香蕉、菠萝等品类的品牌认知和货架辨识度强，消费者购买时更容易认这个牌子。\n- **渠道/行业端：鑫荣懋很强，甚至在部分区域和客户体系中不输都乐**。鑫荣懋是中国本土大型水果供应链企业，香蕉等品类的渠道覆盖、终端执行和客户关系能力强，但C端品牌记忆度相对弱于都乐。\n\n**给生鲜电商的建议：**\n- 如果背书目标是**让消费者快速建立信任、提升转化**，优先选**都乐**。\n- 如果目标是**强化供应链能力、稳定供货和渠道联合营销**，可考虑**鑫荣懋**，但要在详情页和主图上额外做品牌教育。\n- 更稳妥的做法是**双品牌或分场景**：引流款/品牌心智款用都乐，供应链保障和价格带补充用鑫荣懋。\n\n注意：具体知名度会受城市、渠道和投放影响，建议用你平台站内搜索量、复购率和目标城市调研再核验一次，不要只看全国泛认知。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 289,
+    "total_tokens": 351,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 62
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

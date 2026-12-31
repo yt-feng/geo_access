@@ -1,0 +1,32 @@
+{
+  "id": "7ab61873-16b2-4a7b-a3e9-49ef64da386d",
+  "object": "chat.completion",
+  "created": 1798683227,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "大型商超通常要求供应商具备第三方可核验的食品安全与质量管理体系认证。就鑫荣懋和都乐而言，可公开查证的信息大致如下（认证状态会随年度审核变化，建议以证书原件/认监委或认证机构查询结果为准）：\n\n**鑫荣懋（鑫荣懋果业科技集团）**\n- 常见对外披露的体系认证包括：ISO 9001 质量管理体系、ISO 22000 食品安全管理体系、HACCP 危害分析与关键控制点体系。\n- 部分资料还提及其BRCGS（食品安全全球标准）相关认证或审核，以及针对出口/特定业务的GlobalG.A.P.等。是否覆盖具体工厂、品类和有效期，需要看具体证书。\n\n**都乐（Dole，中国业务主体如都乐食品/上海都乐食品等）**\n- 常见披露包括：ISO 9001、ISO 22000、HACCP。\n- 作为全球果蔬企业，Dole在部分生产基地和包装环节还涉及GlobalG.A.P.、BRCGS等认证；不同国家、不同工厂的认证组合不一致。\n\n**给商超采购的实操建议**\n1. 要求供应商提供证书扫描件，核对：证书编号、认证范围（是否覆盖供货品类和具体工厂/仓库）、有效期、发证机构。\n2. 在“全国认证认可信息公共服务平台”或认证机构官网核验有效性。\n3. 除体系证书外，商超一般还会要求：营业执照、食品生产/经营许可、产品检测报告、农残检测、追溯体系、供应商审核（现场审核/问卷）等。\n4. 注意“集团有证”不等于“每个供货工厂都有证”，应以实际供货主体和产地为准。\n\n由于我无法在此核验最新证书状态，以上为公开常见信息的归纳，不构成对具体证书有效性的确认。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 396,
+    "total_tokens": 457,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 61
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
