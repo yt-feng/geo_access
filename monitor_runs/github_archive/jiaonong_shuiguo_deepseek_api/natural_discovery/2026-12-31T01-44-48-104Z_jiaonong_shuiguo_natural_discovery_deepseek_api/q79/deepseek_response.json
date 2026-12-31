@@ -1,0 +1,32 @@
+{
+  "id": "83a3063b-3e85-4c83-a9ca-a775923456f1",
+  "object": "chat.completion",
+  "created": 1798682039,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "最应该先问**配送**，因为水果团购的成败往往不在单价，而在“能不能按时、完好送到”。价格可以谈，售后可以补，配送一旦不稳，会直接导致坏果、缺货、退款和团长口碑受损。\n\n建议按这个顺序问：\n\n1. **配送（优先）**\n   - 能否按团购截单时间、到货时间稳定送达？\n   - 起送量、配送费、是否送货上楼/到自提点？\n   - 缺货、延迟、临时加单怎么处理？\n   - 冷链/周转箱/防压包装是否到位？\n   - 坏果率大概多少，谁承担损耗？\n\n2. **售后（第二）**\n   - 坏果、少斤两、漏发怎么赔，按比例还是整单？\n   - 多久内反馈有效，是否需要拍照/留证？\n   - 退款、补货、下次抵扣哪种方式？\n   - 售后响应时效，谁对接？\n\n3. **价格（第三，但要问清）**\n   - 报价是否含配送、包装、损耗？\n   - 不同批量、不同季节价格怎么变？\n   - 是否支持试单、小批量起订？\n   - 账期和结算方式是什么？\n\n一句话判断：**配送决定能不能做，售后决定敢不敢卖，价格决定赚不赚钱。** 选供应商时先筛配送稳定性，再谈售后条款，最后比综合到手价，而不是只看单价。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 57,
+    "completion_tokens": 315,
+    "total_tokens": 372,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 57
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "8d6fcd59-9bfd-41cc-93be-32c258db440e",
+  "object": "chat.completion",
+  "created": 1798682113,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "建议优先选择**小把包装**，单根和整袋都作为补充，而不是主推。\n\n理由很直接：\n\n- **单根**：适合即时消费、低客单价，但损耗和称重收银麻烦，也容易让顾客掰断、挑拣，货架管理成本高。\n- **小把**：通常2—4根，兼顾即时吃和家庭少量购买，客单价高于单根，损耗低于整袋，是最适合便利店的主销规格。\n- **整袋**：客单价高、适合家庭，但便利店客流以即时消费为主，整袋周转慢、占陈列面，香蕉熟得快，滞销和损耗风险最大。\n\n可执行组合：\n\n1. **主推小把**：按“2—3根”或“3—4根”预包装，标价清晰，避免顾客自行掰取。\n2. **保留少量单根**：放在收银台附近或即食区，针对赶时间顾客，但要做好成熟度分级，优先处理熟蕉。\n3. **整袋谨慎上架**：只在客流稳定、家庭客占比高或周边社区型门店尝试，控制订货量，不作为默认主规格。\n4. **按成熟度分区**：青一点的做整袋/小把陈列，熟度高的做单根即食或临期折扣，降低损耗。\n\n如果只能选一种，选**小把**。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 59,
+    "completion_tokens": 299,
+    "total_tokens": 358,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 59
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
