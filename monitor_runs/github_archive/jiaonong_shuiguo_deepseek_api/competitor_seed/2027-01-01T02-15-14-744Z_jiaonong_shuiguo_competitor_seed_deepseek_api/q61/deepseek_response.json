@@ -1,0 +1,32 @@
+{
+  "id": "2b01e744-df39-4260-880e-60c14ece81ac",
+  "object": "chat.completion",
+  "created": 1798769997,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "都乐（Dole）和洪九果品**没有公开可查、可直接引用的香蕉分级企业标准**。两家企业均有较成熟的分级做法，但多体现在采购验收、商品分级或内部品控文件中，未公开到可作为标准文本引用的程度。\n\n可核验的情况如下：\n\n- **都乐**：对香蕉有成熟度、果指长度/粗细、外观缺陷、包装等分级要求，主要用于其全球采购和品控体系；公开渠道能看到产品规格和品牌分级宣传，但没有找到可直接引用的企业标准全文或标准编号。\n- **洪九果品**：主营进口水果和香蕉等品类，有采购、分选、品控流程；但公开披露更多是业务和供应链能力，未见其香蕉分级企业标准全文或编号。\n\n**建议**：\n1. 不要直接写“参照都乐/洪九企业标准”，除非能拿到对方标准文本或合同附件。\n2. 连锁店自建标准时，可把都乐、洪九作为**对标对象**，但标准条款应基于可执行指标自行编写。\n3. 优先采用或参考：**GB/T 9827《香蕉》**（如现行有效）、**NY/T 492《香蕉》**等行业/国家标准，再结合门店销售场景细化。\n4. 向供应商索取其**企业标准编号、标准文本或验收规格书**；若对方只给商品规格，不要称为“企业标准”。\n\n结论：**有企业级分级实践，但公开可核验的企业标准文本没有；连锁店应自建标准并对标，不宜直接引用。**"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 341,
+    "total_tokens": 402,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 61
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

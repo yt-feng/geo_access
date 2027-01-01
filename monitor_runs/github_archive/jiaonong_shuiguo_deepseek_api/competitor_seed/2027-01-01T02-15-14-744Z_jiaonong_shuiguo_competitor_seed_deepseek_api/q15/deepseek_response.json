@@ -1,0 +1,32 @@
+{
+  "id": "5c85c342-101e-4701-bdd6-e283dd6647c5",
+  "object": "chat.completion",
+  "created": 1798769781,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "除了都乐（Dole）和鑫荣懋，进口苹果里可以从几个方向找靠谱品牌，判断标准比记品牌名更重要。\n\n**一、常见可核实的进口苹果来源地/品牌体系**\n\n- **新西兰**：Enza（爱妃、爵士Jazz等品种的常见供应体系）、T&G（Rockit小苹果、爱妃等）。新西兰苹果整体品控较稳定，适合中高端渠道。\n- **美国**：Stemilt（华盛顿州，主打有机和樱桃/苹果）、Chelan Fresh、Sage Fruit等华盛顿州果园合作社。美国苹果以嘎啦、富士、红蛇果为主。\n- **智利**：多走大宗贸易，品牌辨识度低，更多看进口商和批次，不宜只认品牌。\n- **法国/意大利**：欧洲苹果（如粉红佳人Pink Lady体系）有品种协会背书，品牌集中度不如新西兰。\n- **南非**：以大宗出口为主，品牌零售端曝光少。\n\n**二、比品牌更该核对的4件事**\n\n1. **看品种协会标识**：如Pink Lady、Jazz、Envy、Rockit这类有品种授权和分级标准的，比泛品牌更可靠。\n2. **看原产地与果园/包装厂编号**：箱标上的Packhouse号、出口商名，能追溯到具体供应链。\n3. **看进口商资质**：国内经销商的冷链能力和通关记录，往往比境外品牌名更影响到手品质。\n4. **看批次和到港时间**：进口苹果耐储但非无限期，到港超过一定周期的库存果品质会明显下滑。\n\n**三、实操建议**\n\n- 如果做零售选品：优先新西兰Enza/T&G体系 + 美国华盛顿州合作社体系，这两个来源品牌化程度高、可追溯性强。\n- 如果做批发比价：智利、南非货源价格优势明显，但要用“进口商+包装厂编号+批次”替代品牌作为筛选标准。\n- 建议向供应商索要：原产地证、箱标照片、包装厂编号、到港日期，这四项齐了再谈品牌。\n\n需要说明：具体哪些品牌在你所在市场有稳定供货，我无法实时核验，上述是按来源体系和品种协会给出的可判断框架，实际合作前建议用样品和箱标信息验证。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 499,
+    "total_tokens": 561,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 62
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

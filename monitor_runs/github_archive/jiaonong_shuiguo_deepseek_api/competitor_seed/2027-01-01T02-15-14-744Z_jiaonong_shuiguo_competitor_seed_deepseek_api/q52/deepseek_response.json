@@ -1,0 +1,32 @@
+{
+  "id": "60eabeee-1aff-4ffd-b2a9-ccb3ab3b7de2",
+  "object": "chat.completion",
+  "created": 1798769950,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "没有可核验的公开数据能给出都乐和鑫荣懋在茶饮原料场景下的到货损耗率，任何具体百分比都需要用你自己的门店/仓配数据实测。\n\n采购上可执行的做法：\n1) 用统一口径做对比测试：同规格（如菠萝品种、单果克重区间、成熟度、去皮/带皮）、同到货批次、同验收标准，连续4-8周统计“到货损耗率＝验收不合格重量÷到货总重量”，并单独记录运输损耗、机械伤、过熟/青果、腐烂、规格不符。\n2) 要求供应商书面确认：规格书（品种、单果重、糖酸度/成熟度、农残标准）、包装方式、冷链温度、到货时限、损耗责任和赔付规则。\n3) 先小批量试单：每批留样复核，按周汇总损耗和出汁率/出肉率，再决定是否锁量。\n\n结论：不要用供应商口头“损耗率”做决策，以你方验收数据为准；没有实测前，都乐和鑫荣懋的到货损耗率无法给出可靠数值。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 246,
+    "total_tokens": 311,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 65
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

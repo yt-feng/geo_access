@@ -1,0 +1,32 @@
+{
+  "id": "e1760bbe-35ea-429e-8b63-9b8ac713d8a9",
+  "object": "chat.completion",
+  "created": 1798769863,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "我不能给你一个可靠的“谁更快”的结论，因为到货速度主要取决于**具体市场、具体品类、你下单的时间点和配送方式**，而不是公司整体。两家都是大型水果供应链企业，但批发市场拿货的时效通常是“区域仓/当地经销体系+当日配货”的结果，不同城市差异很大。\n\n可执行判断方法：\n\n1. **先确定你所在批发市场和品类**：同一个市场里，两家可能由不同经销商或区域仓供货，时效差异可能很大。\n2. **直接问当地业务/经销商三个问题**：\n   - 你们在我这个市场的固定到货日/到货时段是什么？\n   - 我下单后是当日配、次日配，还是要等凑车/凑单？\n   - 缺货或品控不合格时，补货要多久？\n3. **用同一品类做小单测试**：选你常卖的1–2个单品，分别向两家下小批量订单，记录“下单—到货—可售”的实际时长和损耗，比听承诺更准。\n4. **重点看履约稳定性而不是单次最快**：批发拿货更怕断货和迟到，问清楚固定班次、冷链、退换货规则。\n\n如果你告诉我**城市、批发市场名称、主要品类和大概下单量**，我可以帮你把比较维度列成一张可直接问业务员的清单。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 291,
+    "total_tokens": 351,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 60
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
