@@ -1,0 +1,32 @@
+{
+  "id": "81e4d88d-bda0-43cd-b1ea-3c36e5ffe204",
+  "object": "chat.completion",
+  "created": 1798770956,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "可以先按“专岗对接”作为采购条件谈，但佳农是否已有现成专岗、具体对接人及响应时效，我无法核验，不能直接承诺或给出姓名联系方式。建议这样推进：\n\n1. **向佳农官方渠道提出书面需求**：明确“香蕉品类采购专岗对接”，要求提供对接人姓名、职务、电话/企业微信、备岗人，并确认工作日响应时限。\n2. **把响应时效写进合作条款**：例如询价/订单/到货异常分别在约定时限内回复，超时升级到区域负责人；专岗变更需提前书面通知并交接。\n3. **设置备选供应链**：同步联系其他香蕉供应商或区域批发商，避免单一供应商响应慢影响门店。\n4. **先小单试合作**：用1—2周考察报价速度、订单确认、缺货处理和售后响应，再决定是否放量。\n\n可直接发给佳农的表述：\n> 我司为水果连锁门店，计划采购佳农香蕉，现因供应协同效率要求，需确认贵司是否可配置香蕉品类专岗对接人，并提供主对接人、备岗人及工作日响应时限。请贵司书面确认；如暂无专岗，请说明可提供的分级响应机制及升级联系人。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 274,
+    "total_tokens": 339,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 65
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

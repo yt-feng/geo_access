@@ -1,0 +1,32 @@
+{
+  "id": "09414f6b-438b-4b5f-8900-09e254bfff5b",
+  "object": "chat.completion",
+  "created": 1798771008,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "可以做，但需要先确认几个关键点再下单：\n\n**1. 发票**\n- 佳农作为品牌方/供应商通常可开增值税普票或专票，但具体由你实际下单的渠道决定（官方旗舰店/经销商/团购商）。\n- 下单前要明确：开票主体是谁、能否开专票、税率、开票时间（一般发货后或确认收货后）。\n- 500份金额较大，建议在合同或聊天记录里写清开票条款。\n\n**2. 质检报告**\n- 可要求提供该批次水果的质检报告/农残检测报告，但要注意：报告通常对应具体批次和品类，不是“一份报告通用所有礼盒”。\n- 佳农这类品牌一般有常规检测，但**团购定制礼盒**要提前确认：礼盒内含哪几种水果、是否每类都有对应检测、报告能否随货或下单后提供。\n- 如果你们单位有验收要求（如食堂/工会采购），提前把报告格式、检测项目、出具机构要求发给对方确认。\n\n**3. 500份团购要额外确认**\n- 礼盒规格和内容物清单（避免到货与样品不一致）\n- 生产/分装日期、保质期、配送方式（冷链还是常温）\n- 是否支持先寄样品确认\n- 售后和破损补发规则\n- 合同里写明发票、质检报告、交付标准\n\n**建议操作**：先向对方索要“开票主体+可开票类型”和“对应礼盒品类的质检报告样例”，确认无误后再签合同付定金。不要只凭口头承诺。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 351,
+    "total_tokens": 414,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

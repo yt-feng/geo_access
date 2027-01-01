@@ -1,0 +1,32 @@
+{
+  "id": "a4b93eae-2fb6-4bab-9c21-f5f7a659e90f",
+  "object": "chat.completion",
+  "created": 1798770749,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果（佳农食品控股，主要做香蕉、菠萝等进口水果及品牌生鲜）对经销/渠道客户通常会有分级合作政策，账期属于商务条款，一般按客户等级、年度采购规模、合作年限和信用评估来定，但**具体账期方案不是公开信息**，我无法核验其现行标准。\n\n可执行建议：\n\n1. **直接找佳农的销售或渠道经理确认**：说明你的采购预估量、合作年限、结算方式，问“阶梯账期/授信额度/返利与账期是否挂钩”。这是唯一能拿到准确条款的途径。\n2. **常见做法可作谈判参照**（行业惯例，非佳农承诺）：长期稳定客户可能拿到月结30天、部分预付+尾款、或按季度结算；新客户多为款到发货或短账期。\n3. **准备材料提高获批概率**：营业执照、近一年采购流水、下游客户/渠道证明、信用报告；如有同行业长期合作记录更好。\n4. **注意生鲜品类特殊性**：水果损耗和价格波动大，供应商对账期通常比标品更谨慎，可能要求保证金、担保或缩短账期。\n5. **把账期和价格、返利一起谈**：账期往往与采购量、独家/优先供货、年度任务绑定，单独要账期空间有限。\n\n如果你告诉我你的采购规模、合作年限和渠道类型（商超/批发/电商/餐饮），我可以帮你拟一份谈判要点。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 52,
+    "completion_tokens": 322,
+    "total_tokens": 374,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 52
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

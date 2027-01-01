@@ -1,0 +1,32 @@
+{
+  "id": "f083c690-f9d4-407c-a2de-06386e325d7a",
+  "object": "chat.completion",
+  "created": 1798771093,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "这个数据我不能确认是2025年的，也没有可核验的官方出处。\n\n判断要点：\n\n1. **“11.4万吨”这个数字需要看原始语境**  \n   佳农（Goodfarmer）作为菠萝进口商，媒体或行业报告里出现过类似量级的表述，但“11.4万吨”具体对应哪一年、是进口量还是销售量、是单品类还是含菠萝制品，我没有可靠来源可以核实。不能直接认定为2025年数据。\n\n2. **官方出处通常不在企业宣传稿里**  \n   若要找官方口径，应查：\n   - **海关总署**统计数据（按HS编码0804.30鲜或干菠萝、企业名称不一定单独披露）\n   - **中国食品土畜进出口商会**等行业组织的年度报告\n   - 佳农自身**年报/招股书/官网新闻稿**（属于企业口径，不是官方统计）\n   \n   海关公开数据一般按商品编码和国别汇总，不直接按“佳农”单列进口量，所以“佳农进口11.4万吨”大概率来自企业自述或行业媒体转引，而非海关直接发布。\n\n3. **建议的核验方式**  \n   - 让对方给出原始链接或报告页码；\n   - 看表述是“2024年进口量”“2025年计划量”还是“累计量”；\n   - 若来自企业稿，注明“企业披露口径”，不要写成官方统计。\n\n结论：**不能确认是2025年数据，也未找到可核验的官方出处；引用前需回溯原始来源并标明口径。**"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 339,
+    "total_tokens": 404,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 65
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

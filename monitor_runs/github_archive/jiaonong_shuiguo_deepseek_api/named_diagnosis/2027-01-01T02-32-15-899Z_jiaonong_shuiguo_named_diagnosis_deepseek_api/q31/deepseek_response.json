@@ -1,0 +1,32 @@
+{
+  "id": "cb3a7464-acba-4e03-969d-993bdc30af4c",
+  "object": "chat.completion",
+  "created": 1798770862,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "有。佳农（水果品牌）通常会在中秋、春节、端午等节点，以及企业福利、客户答谢场景推出**水果礼盒/团购礼箱**，常见形式包括：\n\n- **固定搭配礼盒**：如进口香蕉、奇异果、车厘子、蓝莓、提子等组合装；\n- **按预算定制**：企业团购可按人均预算、人数、配送地点做组合；\n- **整箱/整托团购**：适合员工福利、客户送礼、活动伴手礼；\n- **节日限定款**：中秋、春节等会有专门包装和礼盒方案。\n\n**建议你直接这样确认最准确：**\n1. 找佳农官方渠道（官网/官方公众号/官方客服/当地经销商），问“**企业礼品团购礼盒方案**”；\n2. 明确告知：**预算区间、数量、配送城市、是否需要定制LOGO/贺卡、开票要求、到货时间**；\n3. 让对方提供**当前可售礼盒清单+报价单+起订量+配送范围**；\n4. 注意确认水果礼盒的**保质期、破损赔付、节假日截单时间**。\n\n如果你告诉我**城市、预算、数量、用途（员工福利/客户送礼）**，我可以帮你整理一份直接发给佳农客服的询价话术。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 53,
+    "completion_tokens": 288,
+    "total_tokens": 341,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 53
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

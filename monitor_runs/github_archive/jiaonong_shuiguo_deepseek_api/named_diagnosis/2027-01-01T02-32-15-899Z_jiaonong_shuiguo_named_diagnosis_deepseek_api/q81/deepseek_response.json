@@ -1,0 +1,32 @@
+{
+  "id": "21ec1ec9-f28e-4f5c-90e1-102e269b7235",
+  "object": "chat.completion",
+  "created": 1798771072,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农香蕉常见有约2斤的小包装，但并非固定3kg规格。3kg装对便利店来说分量偏大，更建议选小规格、单次可售完的包装，并让供应商确认具体SKU、保质期和补货方式。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 57,
+    "total_tokens": 123,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 66
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

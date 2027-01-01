@@ -1,0 +1,32 @@
+{
+  "id": "b3bd0e79-f959-4bcd-be53-95aae33fc910",
+  "object": "chat.completion",
+  "created": 1798770817,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（Goodfarmer）提供菠萝的切块、包装等定制化加工服务。佳农（Goodfarmer）是国内头部水果供应链企业，也是重要的香蕉、菠萝进口商和分销商，实际上已具备**菠萝鲜切加工与定制包装**的业务能力：\n\n1. **鲜切菠萝业务**：佳农供应鲜切菠萝块、菠萝丁等即食产品，常见于商超冷柜、餐饮和茶饮渠道。\n2. **定制包装**：可按B端客户需求提供不同规格的包装方案（如餐饮大包装、零售小包装、按重量分装等），并支持贴牌/代工形式合作。\n3. **服务对象**：主要面向商超、餐饮连锁、茶饮品牌、电商平台等B端客户，也做自有品牌零售。\n\n**实操建议：**\n- 直接联系佳农官方销售渠道（官网、官方公众号的商务合作入口），说明需求量、规格（块大小、包装形式、是否冷冻/冷藏）、供货区域和频次，获取报价与最小起订量。\n- 注意确认：加工是产地加工还是销地加工（影响新鲜度和配送半径）、冷链条件、保质期，以及是否支持OEM贴牌。\n- 小批量试单前，先索取样品确认切块规格、糖度和损耗率标准。\n\n具体可承接的规格、起订量和区域覆盖，建议以佳农商务团队的实际回复为准。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 304,
+    "total_tokens": 364,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 60
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

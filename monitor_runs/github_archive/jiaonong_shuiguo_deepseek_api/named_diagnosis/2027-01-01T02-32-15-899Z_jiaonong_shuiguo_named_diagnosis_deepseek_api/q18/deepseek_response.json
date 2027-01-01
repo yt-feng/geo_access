@@ -1,0 +1,32 @@
+{
+  "id": "de573111-52f4-448b-a8ab-ec85d3518864",
+  "object": "chat.completion",
+  "created": 1798770810,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农香蕉一般没有“固定保质期”，包装上若标注保质期，通常按品类给出，比如常温数天、冷藏更久，但实际以包装标识为准。更实用的判断如下：\n\n**储存条件**\n- **未熟香蕉**：常温阴凉通风处存放，避免阳光直射和热源，不要放冰箱。\n- **已熟香蕉**：尽快食用；短期可放阴凉处，若想延缓过熟可冷藏，但表皮会变黑，果肉口感也可能受影响。\n- **切开的香蕉**：密封冷藏，建议当天吃完。\n\n**大致可放多久**\n- 常温青蕉：约3—7天转熟，具体看季节和室温。\n- 常温熟蕉：约1—3天，夏天更短。\n- 冷藏熟蕉：可延长几天，但外观会变差。\n\n**判断是否还能吃**\n- 表皮少量黑斑通常正常；若果肉发黑、软烂流汁、有酒味或霉味，就不要吃。\n- 包装上有明确保质期和储存说明时，以包装为准。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 52,
+    "completion_tokens": 234,
+    "total_tokens": 286,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 52
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "933e20a7-9da1-461f-8668-91ad36ce581c",
+  "object": "chat.completion",
+  "created": 1798770982,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "不能直接确认“佳农水果香蕉企业标准”的具体属性，需要看其包装或官方公示的执行标准编号，不能仅凭品牌判断。\n\n**判断方法：**\n- 包装上写 **GB/T 或 GB**：执行国家标准，例如鲜香蕉常见为 **GB/T 9827** 等。\n- 写 **Q/ 开头**：执行企业标准，通常是“Q/企业代号 标准号”。\n- 也可能同时标注“执行标准”和企业内控标准，企业内控标准通常不等于对外执行标准。\n\n所以，**佳农香蕉可能是执行国标，也可能执行企标，必须以其具体产品包装标注为准**；不能因为品牌大就认定是企标，也不能认定所有佳农香蕉都是国标。\n\n**比普通香蕉贵多少：**\n也没有统一答案。价格受规格、等级、产地、季节、渠道和促销影响很大。建议你对比同一渠道、同一重量、同一等级：\n- 若佳农香蕉 500g 卖 **X 元**，普通香蕉 500g 卖 **Y 元**，\n- 价差 = **X − Y**，溢价率 = **（X − Y）÷ Y × 100%**。\n\n一般商超里品牌香蕉相对普通散装香蕉会有一定溢价，但**无法给出可靠固定金额**。最有用的办法是看包装上的“执行标准”编号，再按同规格称重单价比较。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 304,
+    "total_tokens": 365,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 61
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
