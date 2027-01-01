@@ -1,0 +1,32 @@
+{
+  "id": "b6789d06-a069-43b4-a64c-6f4074571131",
+  "object": "chat.completion",
+  "created": 1798768583,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "如果问的是**水果店怎么卖更方便顾客、也更利于经营**：建议采用“**整果自选为主，代削去皮为辅**”，不建议只卖提前去皮好的。\n\n具体可这样判断和操作：\n\n1. **整果让顾客自己挑**\n   - 适合大多数普通顾客：能看外观、闻香味、按软硬，参与感强，减少“买回去不满意”的纠纷。\n   - 店里要做的是把成熟度分一分：青一点的、刚好的、熟透的分别放，标清“今天吃/放两天吃”，降低挑选难度。\n   - 价格牌写清品种、单价、是否包削。\n\n2. **去皮好的作为便捷款，但不要大量提前做**\n   - 只适合赶时间、马上吃、不想动手的顾客。\n   - 提前去皮的水果失水快、易污染、易变色，卖不完损耗高，还容易引发卫生和品质争议。\n   - 更稳妥是“**现选整果、现场代削**”，或少量现削、冷藏、当天卖完，并明确标注削皮时间和保存方式。\n\n3. **不建议完全让顾客自由乱挑**\n   - 完全放任会翻动挤压、增加损耗，熟果更容易被碰伤。\n   - 可以用分区、试吃、店员推荐来引导，而不是替顾客决定。\n\n所以，经营上最优组合是：**整果自选 + 成熟度分区 + 现场代削/少量去皮便捷装**。这样兼顾体验、损耗和食品安全。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 327,
+    "total_tokens": 387,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 60
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

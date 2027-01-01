@@ -1,0 +1,32 @@
+{
+  "id": "d6d5dbf9-1060-44ce-80fc-98beea248fb2",
+  "object": "chat.completion",
+  "created": 1798769119,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "优先关注**包装**，但三者要分主次：\n\n1. **包装（第一位）**\n   - 菠萝切块是即食鲜切水果，最大风险是微生物污染和汁液渗漏。\n   - 重点看：是否密封、是否冷藏陈列、包装是否破损胀气、标签是否完整（切配时间、保质期、贮存条件）。\n   - 包装不合格，保质期标得再短也不安全。\n\n2. **保质期（第二位）**\n   - 鲜切菠萝保质期通常很短，必须看“切配时间/到期时间”，不能只看日期。\n   - 超过保质期或临期且冷藏条件不明，直接下架。\n   - 保质期是结果指标，包装和冷链才是原因控制。\n\n3. **配送频次（第三位，但影响大）**\n   - 频次高、冷链稳定，能缩短陈列时间、降低损耗。\n   - 但频次不能替代包装和保质期管理；频次再高，包装破损或断链照样出问题。\n\n**执行建议：**\n- 收货先查包装完整性和冷藏温度，再核切配时间与保质期。\n- 陈列按“先进先出”，临期及时处理。\n- 配送频次作为供应商考核项，不作为门店验收的唯一依据。\n\n一句话：**包装是底线，保质期是红线，配送频次是保障条件。**"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 297,
+    "total_tokens": 355,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 58
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

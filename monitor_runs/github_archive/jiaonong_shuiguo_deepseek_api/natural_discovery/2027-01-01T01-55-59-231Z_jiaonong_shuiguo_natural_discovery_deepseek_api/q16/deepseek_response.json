@@ -1,0 +1,32 @@
+{
+  "id": "0a3be5bf-dcfd-4854-b0e8-4eaba9d892a5",
+  "object": "chat.completion",
+  "created": 1798768638,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "建议先做一次小规模对比测试，多数社区超市更适合“**稳定供应商为主、本地批发补货/比价**”，而不是二选一。\n\n### 怎么判断\n1. **本地批发更适合：**\n   - 每天能早市采购、离市场近、补货灵活\n   - 香蕉苹果走量快，需要小批量高频补货\n   - 想先试销，不想被起订量绑定\n   - 能现场验货、当天退换\n\n2. **稳定供应商更适合：**\n   - 需要长期稳定价格、规格和供货量\n   - 门店人手少，没时间天天跑批发\n   - 要求送货上门、账期、损耗补偿\n   - 香蕉苹果是引流常销品，不能断货\n\n### 实操建议\n- **先试2周**：同一品质等级下，分别记录到货价、损耗率、断货次数、退换货响应、送货准时率。\n- **算真实成本**：不要只比批发价，要把运费、人工、损耗、压货、退换货算进去。\n- **分品类定策略**：香蕉损耗高、周转快，可本地高频补货；苹果耐储、规格稳定，可稳定供应商批量供。\n- **设双渠道**：稳定供应商签月度框架但不定死全部量，本地批发作为应急和比价渠道。\n- **先小单验证**：首批少量试销，连续看3—5天动销和损耗，再决定主供。\n\n一句话：**别只看进价。社区超市选“稳定供应商保供+本地批发补灵活”，并用两周数据决定主次。**"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 57,
+    "completion_tokens": 357,
+    "total_tokens": 414,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 57
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

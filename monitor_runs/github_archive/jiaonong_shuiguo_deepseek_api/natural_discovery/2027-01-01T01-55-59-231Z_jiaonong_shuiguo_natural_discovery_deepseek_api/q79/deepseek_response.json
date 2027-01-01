@@ -1,0 +1,32 @@
+{
+  "id": "675c3e48-531e-45c8-8d02-f31f10da71b5",
+  "object": "chat.completion",
+  "created": 1798769032,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "最应该先问**售后**，但要带着**配送条款一起问**；价格放最后，因为价格只有在这三项明确后才有可比性。\n\n**优先顺序：售后 ＞ 配送 ＞ 价格**\n\n1. **先问售后（最优先）**\n   水果损耗、烂果、缺斤少两最常见，团购团长直接面对邻里，售后兜不住会自己贴钱、丢口碑。必须问清：\n   - 烂果、压伤、缺重怎么赔：按颗、按比例、补货还是退款\n   - 报损时限：到货几小时内可报，需不需要拍照\n   - 谁承担补货/退货运费\n   - 同一批次大面积坏果怎么处理，有没有兜底\n   - 售后响应时效\n\n2. **再问配送**\n   水果有时效和温控要求，配送不稳会直接变成售后。问清：\n   - 到货时间能否固定，晚到怎么赔\n   - 送到团购点还是团长自提，卸货谁负责\n   - 冷链/保温条件，夏季高温怎么保障\n   - 缺货、少送能否及时通知并补送\n   - 起送量、配送费、临时加单规则\n\n3. **最后比价格**\n   价格必须建立在“同品质、同规格、同售后、同配送”上才有意义。要问：\n   - 是否含税、含运费、含损耗\n   - 不同采购量阶梯价\n   - 账期和结算方式\n   - 涨价是否提前通知\n\n**实操建议：**  \n先让供应商书面确认售后和配送条款，再拿两三家在同条件下的报价对比。**价格最低但售后模糊、配送不保的，往往总成本最高。** 首次合作先小批量试单，专门测试一次坏果报损和一次晚到处理，比只听承诺可靠。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 57,
+    "completion_tokens": 409,
+    "total_tokens": 466,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 57
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

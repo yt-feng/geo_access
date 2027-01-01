@@ -1,0 +1,32 @@
+{
+  "id": "13196a43-40ad-4692-a8a0-457f3bea0935",
+  "object": "chat.completion",
+  "created": 1798768883,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "茶饮店使用水果，供应商应提供以下几类证明，建议按“资质—检测—过程—溯源”四层核验：\n\n**一、主体资质**\n- 营业执照（经营范围含水果销售/种植/批发）\n- 食品经营许可证（销售预包装食品可备案；涉及分装、切配、配送则需相应许可）\n- 种植基地的产地证明或供货协议（直采时）\n\n**二、产品合格证明**\n- 每批次农残检测报告（第三方或供应商自检，需对应批次、日期）\n- 承诺达标合格证（食用农产品上市常见要求）\n- 进口水果：入境货物检验检疫证明、报关单\n\n**三、过程与储运证明**\n- 冷链运输温度记录（尤其切配果、易腐果）\n- 配送车辆/容器清洁消毒记录\n- 切配水果的加工卫生证明或供应商现场审核记录\n\n**四、溯源与追溯**\n- 供货清单/送货单（品名、批次、数量、日期）\n- 追溯码或批次台账，能追溯到产地/基地\n\n**实操建议**\n- 首次合作做供应商资质审核并留档，每年复核。\n- 每批索证索票，建立进货查验台账，保存不少于6个月（依当地规定可能更长）。\n- 高风险水果（如切片瓜果、莓类）提高抽检频次，必要时自检或送第三方。\n- 合同里明确农残、微生物、冷链温度等指标及不合格处理条款。\n\n具体证照要求各地监管口径略有差异，建议以当地市场监管部门要求为准。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 56,
+    "completion_tokens": 339,
+    "total_tokens": 395,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 56
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
