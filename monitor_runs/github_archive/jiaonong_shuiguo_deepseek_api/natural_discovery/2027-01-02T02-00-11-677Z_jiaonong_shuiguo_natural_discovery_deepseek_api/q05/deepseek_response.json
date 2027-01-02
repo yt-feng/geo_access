@@ -1,0 +1,32 @@
+{
+  "id": "de006f37-18c5-4697-a0f9-e49256a2a431",
+  "object": "chat.completion",
+  "created": 1798855249,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "水果店卖菠萝，**最好卖整果，同时提供“现场挑+现场去皮”**；不要提前大量卖去皮好的。分场景：\n\n**1. 默认卖整果，让顾客自己挑，店员给建议**\n- 整果耐放、损耗低，顾客也更有“挑到好果”的参与感。\n- 店员别只说“随便挑”，给简单标准：看果眼大而浅、果身饱满、表皮黄中带绿、底部干燥不霉、闻起来有淡淡果香；按压略软即可。\n- 可设“小果/中果/大果”分区和标价，减少顾客犹豫。\n\n**2. 去皮服务现挑现削，不提前削好摆卖**\n- 菠萝去皮后失水快、易发黏变色，提前削好损耗和食品安全风险都高。\n- 正确做法：顾客挑好整果后，按需现场去皮，装盒或套袋，提醒当天吃完。\n- 如需方便上班族，可少量做“现削试吃/半只装”，但必须冷链/冰柜、当天清完，不适合当主力。\n\n**3. 不建议让顾客完全自助乱挑**\n- 顾客自己挑可以，但要有导购和分区，否则翻动大、磕碰多，整果损耗反而上升。\n- 可让顾客挑，店员最后帮忙检查底部和软硬，避免把坏果带走引发售后。\n\n**结论：**\n- **主推整果+顾客自选+店员把关+现场去皮服务。**\n- **去皮菠萝只做少量即时服务，不提前大量削好。**\n- 这样兼顾损耗、体验和食品安全，比单纯卖整果或提前去皮都更合适。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 60,
+    "completion_tokens": 374,
+    "total_tokens": 434,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 60
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

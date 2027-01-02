@@ -1,0 +1,32 @@
+{
+  "id": "f6f53051-043f-4ed9-813d-f1de62e5bdcf",
+  "object": "chat.completion",
+  "created": 1798855844,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "不一定。产地直采“省掉中间环节”只是理论上更便宜，实际价格取决于采购量、品类、物流和损耗。\n\n**通常更便宜的情况**\n- 采购量大且稳定，能直接对接产地合作社或基地\n- 品类集中、标准化程度高（如苹果、柑橘、土豆等大宗单品）\n- 运输距离和冷链条件可控，损耗率低\n- 供应商本身有仓储、分选和配送能力\n\n**可能不便宜甚至更贵的情况**\n- 小批量、多品类、多频次采购：直采的物流和起订量成本会摊高单价\n- 需要频繁补货或临时调货：产地直采响应慢，反而要加价从批发市场补\n- 品质分级不统一：直采价看着低，但次果率高、损耗大，实际综合成本更高\n- 供应商把“产地直采”当营销标签，价格并未减少中间环节\n\n**判断方法**\n1. 要求供应商报“到货价”，不要只看产地采购价，包含运费、损耗、分选、包装、账期成本。\n2. 对比同一规格、同一品质标准的批发市场价和直采到货价。\n3. 核算综合成本：单价 ×（1+损耗率）+ 物流 + 退换货成本。\n4. 小批量先试单，验证实际到货品质和损耗，再谈长期价格。\n\n**结论**：产地直采能力是压价的一个条件，但不是价格保证。采购量大、品类集中、标准统一时更可能便宜；小批量、多品类、高频次场景下，未必比批发市场或区域经销商更划算。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 56,
+    "completion_tokens": 354,
+    "total_tokens": 410,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 56
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
