@@ -1,0 +1,32 @@
+{
+  "id": "0c99c382-5dfe-4e6a-8263-6783444bc337",
+  "object": "chat.completion",
+  "created": 1798857359,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果有针对礼品团购的水果礼盒，但具体在售款式、规格和团购政策会随季节和渠道变化，建议按下面方式确认：\n\n**1. 常见礼盒方向**\n- 佳农主打进口香蕉、菠萝、椰青、车厘子等单品，也有组合装礼盒/礼篮，节庆期间（中秋、春节、端午等）会推出团购定制款。\n- 礼盒通常分“单品类整箱装”和“多品类组合装”，企业团购多走整箱/定制组合。\n\n**2. 购买和询价渠道**\n- 佳农官方微信小程序/公众号的“佳农优选”类商城，节庆档期会挂礼盒专区。\n- 京东、天猫“佳农”官方旗舰店，搜“礼盒”“团购”，可看现货规格。\n- 线下商超（山姆、盒马、永辉等）节庆堆头。\n- 企业团购建议直接联系佳农官方客服或当地经销商，问“团购定制、起订量、配送、发票、LOGO/贺卡定制”这几项。\n\n**3. 需要重点确认的事项**\n- 起订量和是否支持企业定制（外箱、贺卡、提货券）。\n- 配送范围、时效（水果易损，是否冷链/分仓发货）。\n- 节庆档期是否需提前预订，礼盒是否支持提货券/兑换码。\n- 发票类型和售后破损赔付规则。\n\n如果你告诉我所在城市、采购数量和预算档位，我可以帮你把询价时要问的问题列成清单。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 53,
+    "completion_tokens": 348,
+    "total_tokens": 401,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 53
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

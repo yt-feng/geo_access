@@ -1,0 +1,32 @@
+{
+  "id": "46f0d2bd-61df-487f-8131-00878eeae7dc",
+  "object": "chat.completion",
+  "created": 1798857471,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果的香蕉通常执行的是**企业标准（企标）**，不是单纯国标。电商详情页或包装上可能标注“Q/”开头的标准号，这类属于企业标准；若标注“GB/T”等才是国标或推荐性国标。具体以该批次包装/详情页标注为准。\n\n至于**比普通香蕉贵多少**，没有统一固定值，受品种（如佳农常见帝王蕉/超甜蕉）、规格、渠道和促销影响很大。一般线下商超同规格对比，佳农香蕉常比普通散装香蕉贵 **20%～50%** 左右，精品装或帝王蕉可达 **50%以上**；线上大促时价差会缩小。要准确判断，建议直接对比同一渠道、同一重量、同一品种的单价（元/500g）。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 179,
+    "total_tokens": 240,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 61
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

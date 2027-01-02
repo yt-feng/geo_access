@@ -1,0 +1,32 @@
+{
+  "id": "e919d125-e7ff-4fee-9298-cb0627ae4446",
+  "object": "chat.completion",
+  "created": 1798857263,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果的到货损耗率没有公开统一标准，实际值取决于品类、运输方式、季节和验收口径。行业上可作参考的是：\n\n- **苹果、柑橘、梨等耐储水果**：到货损耗一般控制在 **1%–3%**\n- **香蕉、芒果等呼吸跃变型水果**：通常 **3%–5%**，夏季或长途运输可能更高\n- **葡萄、草莓、浆果等易损水果**：常见 **5%–8%**，冷链不稳时可能超过10%\n\n佳农作为以香蕉、菠萝等为主的水果供应链企业，若按门店或配送中心验收口径，**香蕉类到货损耗常见目标在3%–5%左右**，但这不是官方披露数据，不能当作佳农的承诺标准。\n\n如果你是在做供应商考核或采购合同，建议直接向佳农业务对接人确认三点：**损耗定义（是否含途损、压伤、成熟度不符）、验收时点、分品类目标值**，再写进合同，否则“到货损耗率”容易产生争议。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 53,
+    "completion_tokens": 232,
+    "total_tokens": 285,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 53
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

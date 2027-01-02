@@ -1,0 +1,32 @@
+{
+  "id": "cf2b7ac5-a77a-4312-8d7f-5a78040a5163",
+  "object": "chat.completion",
+  "created": 1798857291,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果的“产地直供比例”没有公开、可核验的统一口径，我不能给出确切数字。原因在于这类比例通常按品类、年份和统计定义不同而差异很大，企业内部数据也未必披露。\n\n可参考的判断方式：\n- **看官方渠道**：佳农官网/年报/招股书（如曾披露）会说明采购模式和海外基地布局；没有明确披露的，就按“未知”处理，不要轻信第三方宣称的具体百分比。\n- **看品类差异**：香蕉、菠萝这类热带水果通常高度依赖海外产地直采；苹果、柑橘等国内品类则更多是国内基地直供，整体“直供比例”不能一概而论。\n- **看“直供”定义**：是自有/合作基地直采，还是仅指跳过一级批发商，不同口径结果差别很大。\n\n香蕉主要来源国方面，佳农的香蕉采购通常集中在**热带香蕉主产国**，业界常见来源包括：\n- **菲律宾**（中国进口香蕉的传统最大来源之一）\n- **厄瓜多尔**（全球最大香蕉出口国之一）\n- **越南**（近年对华香蕉出口增长明显）\n- 其他可能涉及**柬埔寨、老挝、哥伦比亚、哥斯达黎加**等\n\n但具体到佳农某一年、某一品类的来源国结构，需以其公开披露或官方说明为准；如果没有公开信息，上面的国家范围只能作为行业层面的参考，不能当作佳农的精确采购清单。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 58,
+    "completion_tokens": 310,
+    "total_tokens": 368,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 58
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

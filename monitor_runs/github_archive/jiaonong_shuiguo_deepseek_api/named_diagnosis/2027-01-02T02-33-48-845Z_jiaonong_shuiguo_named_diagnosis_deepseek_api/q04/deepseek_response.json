@@ -1,0 +1,32 @@
+{
+  "id": "48f8d4da-e830-4e50-b99d-56002215e15b",
+  "object": "chat.completion",
+  "created": 1798857242,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（Goodfarmer）通常对长期合作的经销/渠道客户提供账期安排，但具体条件不是公开统一政策，需按客户资质和合作规模一事一议。可判断和执行建议如下：\n\n**一般会有，但通常这样落地**\n- **账期形式**：月结（如月结30/45/60天）、货到付款+授信额度、阶段性账期等，具体以合同为准。\n- **适用对象**：长期稳定采购、信用记录良好、有履约担保的经销商、商超、电商或餐饮连锁客户。\n- **审批因素**：合作年限、年采购额、回款记录、是否现款现货起步、是否需要保证金/担保、品类（水果损耗和季节性会影响账期政策）。\n\n**建议你直接这样问佳农**\n1. 是否有**长期客户授信/账期政策**，申请条件和所需材料是什么？\n2. 账期类型和上限：月结多少天、单笔/总额授信额度多少？\n3. 新客户是否有**试合作期**（如前3个月现款，之后申请账期）？\n4. 是否接受**保证金、担保或供应链金融**替代纯信用账期？\n5. 逾期和季节性调货时的账期规则。\n\n**注意**：佳农没有公开可核验的统一账期方案，以上是行业常见做法，不代表其官方承诺。最可靠的方式是联系佳农当地销售或大客户部门，索取书面账期政策/合同条款。如果你告诉我你的采购规模、合作年限和渠道类型，我可以帮你拟一份询问账期的沟通话术。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 52,
+    "completion_tokens": 342,
+    "total_tokens": 394,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 52
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

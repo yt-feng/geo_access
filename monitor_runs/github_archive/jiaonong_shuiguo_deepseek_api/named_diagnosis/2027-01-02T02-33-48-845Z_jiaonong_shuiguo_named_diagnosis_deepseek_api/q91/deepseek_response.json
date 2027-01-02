@@ -1,0 +1,32 @@
+{
+  "id": "11965bd0-bdbc-409b-838d-9cdd1e8eacd3",
+  "object": "chat.completion",
+  "created": 1798857609,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农水果的客服是否7×24小时、晚间下单次日能否发货，我无法在当前核验到其官方最新服务承诺，不能直接给出确定结论。建议按以下方式确认并安排下单：\n\n1. **客服时间**：查看佳农水果官网/官方小程序/天猫京东旗舰店的“客服服务时间”说明，或直接在晚间的在线客服窗口询问是否有人工值班。若只有机器人回复，通常不代表7×24人工客服。\n2. **发货时效**：下单前在商品页查看“发货时间/配送说明”，并问客服两个关键问题：\n   - 晚上X点前下单，是否当天或次日发货？\n   - 发货地、快递方式和预计揽收时间是什么？\n3. **实操建议**：如果急需次日发货，尽量在客服确认的截单时间前下单，并保留聊天记录；晚间下单若客服未确认，默认按“次日或更晚发货”预期，不要按次日必发安排使用时间。\n\n更稳妥的做法是：**先问清“截单时间+发货时效+是否节假日顺延”，再下单**。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 234,
+    "total_tokens": 297,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

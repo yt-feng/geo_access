@@ -1,0 +1,32 @@
+{
+  "id": "c5415ab8-a9d5-44aa-a961-ff81403d1dcf",
+  "object": "chat.completion",
+  "created": 1798857381,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "无法直接判断“比市场均价高还是低”，因为缺少可比口径和核验数据。佳农香蕉价格会随渠道、规格、产地、促销和时点变化：\n\n- 电商/商超零售价通常包含包装、冷链和平台费用，不能直接和批发市场均价比较。\n- “市场均价”需明确是批发价、农贸市场价还是商超零售价，以及是否同规格（如每斤、每公斤、单根/把）。\n\n可执行判断方法：\n1. 选同一城市、同一时点、同一规格（如500g或1kg）的佳农香蕉。\n2. 对比2–3个本地主流商超/电商的同类普通香蕉零售价，取中位数作为“市场均价”。\n3. 若佳农价格高于该中位数10%以上，可视为偏高；低于10%以上为偏低；±10%内视为基本持平。\n\n如果你提供城市、渠道和当前价格，我可以帮你具体判断。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 54,
+    "completion_tokens": 208,
+    "total_tokens": 262,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 54
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "b1e5f036-9af9-4d29-b87d-ade22938d092",
+  "object": "chat.completion",
+  "created": 1798857422,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "佳农（Goodfarmer）的苹果产地和GAP认证情况，我没有可核验的官方信息，不能给你确定答案。苹果是分品类、分批次采购的，同一品牌不同SKU的产地和认证可能不同，笼统回答容易误导你的溯源审核。\n\n建议你按以下方式核实，拿到可用于溯源的材料：\n\n**1. 产地核实**\n- 直接向佳农官方（官网/客服/销售对接人）索取该批次苹果的**产地证明**或**供货基地清单**，确认具体产区（如山东、陕西、新疆或进口等）。\n- 要求提供**包装箱/标签上的产地标识**照片，与合同约定产地比对。\n- 若为进口苹果，需核对**原产地证书**和**入境货物检验检疫证明**。\n\n**2. GAP认证核实**\n- 向供应商索要**GAP证书复印件**，重点看：证书编号、认证机构、认证范围（是否覆盖该品类/基地）、有效期。\n- 到**认证机构官网或认监委（CNCA）认证认可信息公共服务平台**按证书编号查询真伪和状态，不要只看供应商发的图片。\n- 注意区分：GAP认证通常针对**具体生产基地**，不是品牌整体；品牌有证不等于你这个批次的果有证。\n\n**3. 生鲜电商溯源建议**\n- 在采购合同中明确要求供应商提供：产地证明、GAP证书（如宣称）、批次检测报告、进货凭证。\n- 建立**批次级溯源档案**，把证书与具体批次绑定，避免“一证多用”。\n- 对宣称GAP的商品，上架前做一次证书平台核验并留痕。\n\n如果你能提供具体SKU、包装上的产地信息或供应商给的证书编号，我可以帮你判断接下来该重点核哪一项。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 384,
+    "total_tokens": 447,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 63
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
