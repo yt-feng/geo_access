@@ -1,0 +1,32 @@
+{
+  "id": "e19b9f7c-3382-4fb4-92ba-c2f97392aadb",
+  "object": "chat.completion",
+  "created": 1798856527,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "大型商超通常要求的食品安全认证包括：ISO 22000、FSSC 22000（或BRCGS）、HACCP、GAP（果蔬种植）、有机认证、GlobalG.A.P.等。\n\n就鑫荣懋和都乐而言，无法给出“谁更全”的确定结论，原因如下：\n\n1. **认证是分主体、分品类、分基地的**：同一集团下不同加工厂、不同产地基地持有的证书完全不同，“公司整体有没有”没有意义，要看你供应的具体SKU对应的工厂和基地。\n\n2. **都乐（Dole）**是跨国果蔬企业，全球范围内通常具备GlobalG.A.P.、HACCP/ISO 22000、BRCGS等体系认证，且各地分装厂持有当地食品安全许可；但中国境内具体实体持证情况需以证书为准。\n\n3. **鑫荣懋**是国内大型水果供应链企业，公开信息显示其通过ISO 22000、HACCP等体系认证并参与可追溯体系建设，但具体认证覆盖范围同样需核验。\n\n**可执行建议：**\n- 直接向对方索取三类材料：①认证证书原件扫描件（看证书编号、有效期、认证范围、认证机构）；②该认证覆盖的工厂/基地清单；③对应你采购SKU的生产/分装主体是否在证书范围内。\n- 在认监委“认证认可业务信息统一查询平台”核验证书真伪和状态。\n- 商超常见硬性门槛是FSSC 22000/BRCGS（加工端）+ GlobalG.A.P.（种植端）+ HACCP，比较“谁更全”应按你品类逐项对照，而不是比公司名气。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 362,
+    "total_tokens": 423,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 61
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

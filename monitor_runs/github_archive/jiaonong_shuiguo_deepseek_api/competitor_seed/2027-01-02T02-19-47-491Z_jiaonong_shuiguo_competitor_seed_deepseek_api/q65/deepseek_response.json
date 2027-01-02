@@ -1,0 +1,32 @@
+{
+  "id": "a183db2b-a444-49e8-bdb3-ba5fd093b96b",
+  "object": "chat.completion",
+  "created": 1798856682,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "都乐（Dole）和洪九果品都没有公开、统一对外承诺的“锁价周期”，更常见的是按订单/批次、季节和采购量单独议价；因此不能给出一个确定的“锁多久”数字。\n\n可判断的情况：\n- **都乐**：以品牌商/进口商体系为主，锁价通常体现在具体合同或年度/产季采购协议里，公开资料查不到统一锁价周期。实际要看鲜果品项（如菠萝/凤梨品种）、产地、是否进口、交付节奏和合同条款。\n- **洪九果品**：以水果供应链和批发分销为主，可能有批次价、阶段性定价或大客户协议价，但同样没有公开的统一锁价时长。锁价往往与单笔采购量、付款条件、提货周期绑定。\n\n建议你直接这样问供应商，拿到可核验答案：\n1. 锁价是**固定单价**还是**价格区间+调价上限**？\n2. 锁价周期按**天/周/月/产季**，从下单日、发货日还是到港日算？\n3. 锁价期间若产地涨价、汇率波动、运费变化，是否调价？触发条件是什么？\n4. 锁价是否要求预付、最低采购量或违约补偿？\n5. 能否给**书面报价单/合同条款**，并注明有效期。\n\n如果目的是做采购比价，建议同时向都乐、洪九果品及其一级经销商询价，要求分别报“7天/15天/30天/整产季”锁价方案。没有书面条款前，不要按“锁价周期多长”做库存或定价决策。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 357,
+    "total_tokens": 422,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 65
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

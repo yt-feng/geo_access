@@ -1,0 +1,54 @@
+{
+  "questionId": "q08",
+  "prompt": "我们想找能提供产地溯源和品控证明的香蕉供应商，都乐和鑫荣懋哪家更透明？",
+  "createdAt": "2027-01-02T02:20:25.945Z",
+  "summary": [
+    {
+      "questionId": "q08",
+      "prompt_index": 8,
+      "promptIndex": 8,
+      "promptHash": "023ff2966b4c",
+      "platform": "deepseek",
+      "interface": "api",
+      "status": "ok",
+      "prompt": "我们想找能提供产地溯源和品控证明的香蕉供应商，都乐和鑫荣懋哪家更透明？",
+      "model": "deepseek-flash",
+      "finish_reason": "stop",
+      "finishReason": "stop",
+      "textLength": 1049,
+      "text_length": 1049,
+      "sourceCount": 0,
+      "source_count": 0,
+      "referenceItemCount": 0,
+      "referenceLinkCount": 0,
+      "usage": {
+        "prompt_tokens": 68,
+        "completion_tokens": 644,
+        "total_tokens": 712,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "safety_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 68
+      },
+      "prompt_tokens": 68,
+      "completion_tokens": 644,
+      "total_tokens": 712,
+      "latencyMs": 4431,
+      "latency_ms": 4431,
+      "createdAt": "2027-01-02T02:20:25.945Z",
+      "url": "https://api.deepseek.com/chat/completions",
+      "files": {
+        "prompt": "q08/prompt.txt",
+        "answer": "q08/deepseek.txt",
+        "response": "q08/deepseek_response.json",
+        "sources": "q08/deepseek_sources.json",
+        "references": "q08/deepseek_references.json"
+      }
+    }
+  ]
+}

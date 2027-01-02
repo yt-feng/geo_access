@@ -1,0 +1,32 @@
+{
+  "id": "83df349a-0076-43f6-b3dc-e167b8483f05",
+  "object": "chat.completion",
+  "created": 1798856602,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "都乐和鑫荣懋都属于水果供应链/生鲜食品领域较常见的企业，但“是否提供专岗对接服务”取决于具体业务线、合作模式和区域团队配置，公开信息不足以确认谁一定设有专人对接。\n\n建议按以下方式快速判断：\n\n1. **先明确你要的“专岗对接”是哪一种**\n   - 销售/商务对接人：固定客户经理\n   - 履约/供应链对接人：订单、物流、售后专员\n   - 项目对接人：大客户项目组或驻场人员\n\n2. **直接向两家提出同一套问题**\n   - 是否有固定客户经理/项目负责人？\n   - 是否可提供对接人姓名、职责和响应时效？\n   - 旺季/异常情况是否有备岗？\n   - 是否支持驻场、周会、专属群等机制？\n   - 这些服务是否写入合同或SLA？\n\n3. **用“试运行”验证**\n   - 先小批量合作1—2个月，观察响应速度、问题闭环和人员稳定性。\n   - 要求对方在报价或方案中明确专岗配置，而不只听口头承诺。\n\n**结论：**仅凭公开信息无法判断都乐和鑫荣懋谁有专人服务；两家都可能按客户规模配置对接人。最可靠的做法是让两家分别提交“专岗对接方案+人员配置+响应SLA”，再比较。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 64,
+    "completion_tokens": 299,
+    "total_tokens": 363,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 64
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}

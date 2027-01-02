@@ -1,0 +1,32 @@
+{
+  "id": "2e55a064-d321-4502-867a-92932439a431",
+  "object": "chat.completion",
+  "created": 1798856708,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "都乐（Dole）和洪九果品都不是“只在某个基地种菠萝”的模式，更偏全球/全国多产区采购与分选供应。就菠萝而言：\n\n- **都乐（Dole）**：菠萝核心产区在**菲律宾**（棉兰老岛等），这是其全球菠萝供应链的重要来源；在中国市场也有进口及国内分选/配送体系。具体到中国境内某个“菠萝基地”并不稳定公开，采购时建议直接向都乐中国确认当季发货产区、规格和到港/分选仓。\n- **洪九果品**：总部在**重庆**，做的是东南亚及国内水果的全国采购分销，菠萝主要涉及**泰国、菲律宾等进口来源**，并在国内有分选加工和配送布局；它并非以自有单一菠萝种植基地为主。具体基地/合作产区需以其当季采购方案为准。\n\n**采购建议**：不要按“基地名”锁供应商，而要按“产区+季节+规格+到货仓+周供应量”锁合同。可要求两家提供：当季菠萝产区证明、周可供量、果径/糖度/黑心病控制标准、到货口岸或分选仓、异常补货时效。若追求稳定，建议都乐与洪九并行，再补1家国内产区供应商做季节替补。"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 61,
+    "completion_tokens": 284,
+    "total_tokens": 345,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "safety_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 61
+  },
+  "system_fingerprint": "73542ed2c8053d571c85d712aa4ac397"
+}
